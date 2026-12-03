@@ -69,6 +69,7 @@ label ch2_ask_mom:
     mom normal "以后再看到这种「动动手指就赚钱」的，直接划走，拿不准就问家长和老师。"
 
     police laugh "你虽然一开始对兼职动了心，但懂得主动求助家长，在反诈宣传的佐证下彻底认清骗局。拿不准就求助长辈，是最靠谱的反诈方式！"
+    police laugh "想明白了就好。记住这句顺口溜——「[l2_tip]」"
 
     $ clear_chapter(2, 2)
     $ quick_menu = False
@@ -84,6 +85,7 @@ label ch2_skip:
     think serious "哪有这么轻松就能赚钱的事，一看就是骗人的，还是老老实实看视频吧。"
 
     police laugh "你从一开始就识破了诈骗噱头，全程没有接触骗局，反诈意识非常强，从源头守住了财产安全！"
+    police laugh "满分！这句顺口溜，比兼职攻略管用——「[l2_tip]」"
 
     $ clear_chapter(2, 3)
     $ quick_menu = False
@@ -124,6 +126,7 @@ label ch2_ask_teacher:
     n "阿狐立刻拉黑了客服，删掉了所有相关链接。"
 
     police laugh "你在即将转账前及时求助老师，成功止损，掌握了基础的反诈辨别方法！"
+    police laugh "想明白了就好。记住这句顺口溜——「[l2_tip]」"
 
     $ clear_chapter(2, 2)
     $ quick_menu = False
@@ -144,6 +147,7 @@ label ch2_refuse:
     n "阿狐始终没有动摇，见对方一直骚扰，直接一键拉黑了客服，删掉了所有任务链接。"
 
     police laugh "你在已经拿到小额返利的情况下，依然能识破垫付陷阱，顶住诱惑果断终止任务，反诈判断十分精准，牢牢守住了自己的财产安全！"
+    police laugh "满分！这句顺口溜，比兼职攻略管用——「[l2_tip]」"
 
     $ clear_chapter(2, 3)
     $ quick_menu = False
@@ -163,6 +167,7 @@ label ch2_hide:
     mom normal "孩子，被骗了要第一时间说，藏着掖着不仅找不回钱，还容易憋出心事。"
 
     police serious "你因贪小便宜落入骗局，造成了财产损失，还选择隐瞒逃避。被骗不可怕，可怕的是不敢说、不会维权。记住：第一时间告诉家长老师，拨打 110 或 96110！"
+    police serious "这堂课不便宜，换成一句顺口溜记住它——「[l2_tip]」"
 
     $ quick_menu = False
     call screen level_fail(2, l2_tip)
@@ -174,7 +179,7 @@ label ch2_hide:
         jump select_level
 
 
-# ============ 分支3-2：告知父母报警 · 失败 ============
+# ============ 分支3-2：告知父母报警 · 一星（被骗但处置正确）============
 label ch2_report:
     scene l2_mom_comfort
     n "阿狐深吸一口气，低着头找到妈妈，小声承认了自己被骗的事，把聊天记录和转账凭证都拿给妈妈看。"
@@ -188,18 +193,16 @@ label ch2_report:
     think serious "虽然损失了零花钱，但知道骗子被抓了，我报警是有意义的。"
 
     police laugh "你不慎落入骗局造成财产损失，但能主动告知家长、及时报警维权，既配合了警方工作，也彻底认清了诈骗套路，学会了正确的处理方式！"
+    police serious "这堂课不便宜，换成一句顺口溜记住它——「[l2_tip]」"
 
+    $ clear_chapter(2, 1)
     $ quick_menu = False
-    call screen level_fail(2, l2_tip)
+    call screen level_clear(2, 1, l2_tip)
     $ quick_menu = True
-    if _return == "retry":
-        $ _history_list = []
-        jump ch2
-    else:
-        jump select_level
+    jump select_level
 
 
-# ============ 分支3-3：告诉班主任 · 失败 ============
+# ============ 分支3-3：告诉班主任 · 一星（被骗但处置正确）============
 label ch2_tell_teacher:
     scene l2_voice_teacher
     n "阿狐慌了神，不知道该怎么办，第一时间给班主任发了语音，声音还有点发颤。"
@@ -211,12 +214,10 @@ label ch2_tell_teacher:
     think normal "虽然被骗了钱，但因为老师的帮助，我很快就稳住了情绪，也记住了这次教训。"
 
     police serious "你被骗后没有独自慌乱，而是主动求助老师，在师长的指导下正确处理了问题。虽然有财产损失，但学会了遇到问题及时求助的正确方式！"
+    police serious "这堂课不便宜，换成一句顺口溜记住它——「[l2_tip]」"
 
+    $ clear_chapter(2, 1)
     $ quick_menu = False
-    call screen level_fail(2, l2_tip)
+    call screen level_clear(2, 1, l2_tip)
     $ quick_menu = True
-    if _return == "retry":
-        $ _history_list = []
-        jump ch2
-    else:
-        jump select_level
+    jump select_level

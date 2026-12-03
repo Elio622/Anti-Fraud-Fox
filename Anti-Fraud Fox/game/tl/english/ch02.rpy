@@ -427,3 +427,47 @@ translate english strings:
     # game/ch02.rpy:113
     old "先告诉班主任老师，问问老师该怎么办"
     new "Tell my head teacher first and ask what to do"
+# TODO: Translation updated at 2026-12-03 17:34
+
+# game/ch02.rpy:72
+translate english ch2_ask_mom_3de22b55:
+
+    # police laugh "想明白了就好。记住这句顺口溜——「[l2_tip]」"
+    police laugh "Good that you figured it out. Remember this jingle — \"Paid likes are all a trap — a little sweet first, then your own money; any online job that charges first: block it and tell your parents!\""
+
+# game/ch02.rpy:88
+translate english ch2_skip_b89d2171:
+
+    # police laugh "满分！这句顺口溜，比兼职攻略管用——「[l2_tip]」"
+    police laugh "Perfect! This jingle beats any part-time job guide — \"Paid likes are all a trap — a little sweet first, then your own money; any online job that charges first: block it and tell your parents!\""
+
+# game/ch02.rpy:129
+translate english ch2_ask_teacher_3de22b55:
+
+    # police laugh "想明白了就好。记住这句顺口溜——「[l2_tip]」"
+    police laugh "Good that you figured it out. Remember this jingle — \"Paid likes are all a trap — a little sweet first, then your own money; any online job that charges first: block it and tell your parents!\""
+
+# game/ch02.rpy:150
+translate english ch2_refuse_b89d2171:
+
+    # police laugh "满分！这句顺口溜，比兼职攻略管用——「[l2_tip]」"
+    police laugh "Perfect! This jingle beats any part-time job guide — \"Paid likes are all a trap — a little sweet first, then your own money; any online job that charges first: block it and tell your parents!\""
+
+# game/ch02.rpy:170
+translate english ch2_hide_c3d95366:
+
+    # police serious "这堂课不便宜，换成一句顺口溜记住它——「[l2_tip]」"
+    police serious "That lesson wasn't cheap — turn it into a jingle and remember it — \"Paid likes are all a trap — a little sweet first, then your own money; any online job that charges first: block it and tell your parents!\""
+
+# game/ch02.rpy:196
+translate english ch2_report_c3d95366:
+
+    # police serious "这堂课不便宜，换成一句顺口溜记住它——「[l2_tip]」"
+    police serious "That lesson wasn't cheap — turn it into a jingle and remember it — \"Paid likes are all a trap — a little sweet first, then your own money; any online job that charges first: block it and tell your parents!\""
+
+# game/ch02.rpy:220
+translate english ch2_tell_teacher_c3d95366:
+
+    # police serious "这堂课不便宜，换成一句顺口溜记住它——「[l2_tip]」"
+    police serious "That lesson wasn't cheap — turn it into a jingle and remember it — \"Paid likes are all a trap — a little sweet first, then your own money; any online job that charges first: block it and tell your parents!\""
+

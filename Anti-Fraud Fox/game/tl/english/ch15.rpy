@@ -402,18 +402,8 @@ translate english ch15_R2b_fb56a977:
     # mc serious "老师，费用不是小事，容我考虑一下，4点半前一定答复您。"
     mc serious "Mr. Wang, a fee is no small matter. Let me think it over — I'll give you my answer by 4:30 for sure."
 
-# game/ch15.rpy:154
-translate english ch15_R2b_7d7351b9:
-
-    # l15_teacher serious "行，我等你。不过老师把话说在前头——财务处4点半统一上报，到时候没交的，名字会直接报到德育处去。"
-    l15_teacher serious "Fine, I'll wait. But let me say this up front: the finance office reports everything at 4:30. Anyone who hasn't paid goes straight to the Moral Education Office."
 
 # game/ch15.rpy:155
-translate english ch15_R2b_1bb55681:
-
-    # n "紧接着，对方又甩来一张「未交费名单」，阿狐的名字被红笔圈了出来，后面跟着一行刺眼的小字：逾期不交，记录在案。"
-    n "Right after, he fired over an \"unpaid list\" with Ahu's name circled in red, followed by a line of glaring small print: overdue, on the record."
-
 # game/ch15.rpy:156
 translate english ch15_R2b_163f6e11:
 
@@ -895,11 +885,6 @@ translate english ch15_end2_9aa97ae1:
     mc sad "One verification code, and my whole account was handed over..."
 
 # game/ch15.rpy:331
-translate english ch15_end2_45337d9e:
-
-    # n "转给「王老师」的那200元，被层层拆进了十几个陌生账户，最终没能追回。"
-    n "The 200 yuan sent to \"Mr. Wang\" was split layer by layer into a dozen strange accounts, and in the end could not be recovered."
-
 # game/ch15.rpy:332
 translate english ch15_end2_d5763a15:
 
@@ -955,11 +940,6 @@ translate english ch15_end1_674c1d75:
     n "The game account didn't escape either: with the account and password phished from the \"gift pack page\", the scammer logged in more smoothly than Ahu himself, and the skins and vouchers were wiped out overnight."
 
 # game/ch15.rpy:356
-translate english ch15_end1_6ed0fcab:
-
-    # n "那笔200元「资料费」，连同幻想中的跑腿费，一起进了骗子的口袋。"
-    n "That 200-yuan \"materials fee\", along with the fantasy errand fee, went straight into the scammer's pocket."
-
 # game/ch15.rpy:358
 translate english ch15_end1_fece5024:
 
@@ -1101,4 +1081,98 @@ translate english strings:
     # game/ch15.rpy:261
     old "「妈妈」都说结案了——把短信验证码报给「李警官」"
     new "Even \"Mom\" says the case is closed — read the verification codes to \"Officer Li\""
+
+# TODO: Translation updated at 2026-12-03 17:34
+
+# game/ch15.rpy:315
+translate english ch15_end3_461825c8:
+
+    # police laugh "最后，把这句总口诀送给你，也是我这一年最想说的话——「[l15_tip]」"
+    police laugh "And last — take this master jingle with you. It is what I most wanted to say this year — \"In a chain of scams stay calm — hang up and call back; verify only with numbers you own, share your safe word only with real people; group echoes can be faked, and screen sharing is a tiger mouth!\""
+
+# game/ch15.rpy:338
+translate english ch15_end2_67bc589b:
+
+    # police laugh "星多星少都能重来，这句总口诀一定要带走——「[l15_tip]」"
+    police laugh "Stars can be earned again — but take this master jingle with you — \"In a chain of scams stay calm — hang up and call back; verify only with numbers you own, share your safe word only with real people; group echoes can be faked, and screen sharing is a tiger mouth!\""
+
+# game/ch15.rpy:364
+translate english ch15_end1_b33bb108:
+
+    # police serious "星多星少都能重来，这句总口诀一定要带走——「[l15_tip]」"
+    police serious "Stars can be earned again — but take this master jingle with you — \"In a chain of scams stay calm — hang up and call back; verify only with numbers you own, share your safe word only with real people; group echoes can be faked, and screen sharing is a tiger mouth!\""
+
+# game/ch15.rpy:389
+translate english ch15_R4fail_174a295e:
+
+    # police serious "最后这句总口诀，是这整套连环局的解药——「[l15_tip]」"
+    police serious "And this last master jingle is the antidote to the whole chain — \"In a chain of scams stay calm — hang up and call back; verify only with numbers you own, share your safe word only with real people; group echoes can be faked, and screen sharing is a tiger mouth!\""
+
+# TODO: Translation updated at 2026-12-03 20:50
+
+# game/ch15.rpy:119
+translate english ch15_R2_fd503339:
+
+    # l15_teacher serious "阿狐，看清了吧？老师本人，假不了。资料费老师收到了，不过学校刚补发通知，还差500元试卷印刷费，今天下午4点半前一并交齐。"
+    l15_teacher serious "Ahu, you see me clearly, right? It's really me — I did receive the material fee. But the school just sent a supplementary notice: another 500 yuan for printing test papers, due together before 4:30 this afternoon."
+
+# game/ch15.rpy:159
+translate english ch15_R2b_2a71cd3f:
+
+    # l15_teacher serious "行，我等你。不过老师把话说在前头——财务处4点半统一上报，到时候没结清的，名字会直接报到德育处去。"
+    l15_teacher serious "Fine, I'll wait. But let me say this up front: the finance office reports everything at 4:30. Anyone who hasn't settled up goes straight to the Moral Education Office."
+
+# game/ch15.rpy:160
+translate english ch15_R2b_d3024bfb:
+
+    # n "紧接着，对方又甩来一张「费用清单」，阿狐的名字被红笔圈了出来，后面跟着一行刺眼的小字：未结清，逾期上报。"
+    n "A moment later, a \"fee statement\" popped up — Ahu's name circled in red, with a small line beside it: unsettled, overdue, reported."
+
+# game/ch15.rpy:180
+translate english ch15_R2c2_1d55e820:
+
+    # n "「王老师」的脸、声音、办公室的窗帘，全都对得上。阿狐想着资料费都交了，索性把这500元也一并转了过去。"
+    n "Mr. Wang's face, voice, and office curtains all matched. Ahu figured the material fee was already paid, so he sent the 500 yuan as well."
+
+# game/ch15.rpy:181
+translate english ch15_R2c2_822ccd2d:
+
+    # think laugh "视频都打了，还能有假？这下总该结清了吧。"
+    think laugh "We even did a video call — how could it be fake? Now it should all be settled."
+
+# game/ch15.rpy:182
+translate english ch15_R2c2_6778ceb9:
+
+    # l15_teacher serious "收到！老师都给你记着呢，明天就发到班里。"
+    l15_teacher serious "Got it! I've noted it down for you — the materials go out to the class tomorrow."
+
+# game/ch15.rpy:183
+translate english ch15_R2c2_e58b1fe5:
+
+    # n "对面挂得很快。阿狐盯着那句「明天就发」，心里莫名空了一下——他连资料长什么样都没见过。"
+    n "The call ended fast. Ahu stared at the words \"out tomorrow\" and felt oddly hollow — he had never even seen what the materials looked like."
+
+# game/ch15.rpy:184
+translate english ch15_R2c2_e9c1f046:
+
+    # n "下午一点半，还没等他缓过神，一通陌生来电打了进来。"
+    n "At half past one, before he could collect himself, an unknown number called."
+
+# game/ch15.rpy:347
+translate english ch15_end2_a4592719:
+
+    # n "转给「王老师」的那笔钱，被层层拆进了十几个陌生账户，最终没能追回。"
+    n "The money he sent to \"Mr. Wang\" was split across a dozen strange accounts and never recovered."
+
+# game/ch15.rpy:373
+translate english ch15_end1_9d3455f8:
+
+    # n "那笔「资料费」，连同幻想的跑腿费，一起进了骗子的口袋。"
+    n "That \"material fee\", along with the imaginary handling bonus, went straight into the scammer's pocket."
+
+translate english strings:
+
+    # game/ch15.rpy:132
+    old "音容笑貌都对得上，视频总不会有假——把500元印刷费也转过去"
+    new "Face and voice both check out — a video can't be faked. Transfer the 500-yuan printing fee too"
 
