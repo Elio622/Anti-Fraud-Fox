@@ -21,14 +21,21 @@ define police = Character("反诈警察", who_color="#ffffff", who_outlines=[(2,
 define n = Character(None)
 
 
-## 背景与全屏图像（fit="cover" 自动缩放铺满屏幕）
+## 背景与全屏图像（统一缩放到 1280×720 虚拟分辨率）
+## 注意：这里必须显式缩放。Ren'Py 不会把大于虚拟分辨率的图片自动缩小，
+## 未缩放的图会按 1:1 绘制并裁掉超出舞台的部分。
 image bg title = Transform("images/title.jpg", xsize=1280, ysize=720)
 image bg clear1 = Transform("images/clear1.png", xsize=1280, ysize=720)
 image bg clear2 = Transform("images/clear2.png", xsize=1280, ysize=720)
 image bg clear3 = Transform("images/clear3.png", xsize=1280, ysize=720)
 image bg fail = Transform("images/fail.png", xsize=1280, ysize=720)
-image bg bedroom = Transform("images/bg_bedroom.png", xsize=1280, ysize=720)
-image bg living = Transform("images/bg_living.png", xsize=1280, ysize=720)
+
+## 日常场景背景：源图为 2560×1440（2 倍图），需要缩放到 1280×720 才能看到完整房间。
+## 图名用下划线（bg_bedroom / bg_living），因为 ch04/09/10/13/14/15 写的是
+## `scene bg_bedroom`；Ren'Py 里 `bg bedroom` 与 `bg_bedroom` 是两个不同的图名，
+## 写成空格不会覆盖 images/ 目录自动注册的那一份。
+image bg_bedroom = Transform("images/bg_bedroom.png", xsize=1280, ysize=720)
+image bg_living = Transform("images/bg_living.png", xsize=1280, ysize=720)
 
 ## 关卡1 剧情插图 / 手机界面
 image l1_find_mom = Transform("images/l1_find_mom.jpg", xsize=1280, ysize=720)
@@ -78,6 +85,11 @@ image l3_blocked_account = Transform("images/l3_blocked_account.png", xsize=1280
 image l3_final_summary = Transform("images/l3_final_summary.png", xsize=1280, ysize=720)
 image rabbit_full_normal = Transform("images/rabbit_full_normal.png", xsize=1280, ysize=720)
 image rabbit_full_cute = Transform("images/rabbit_full_cute.png", xsize=1280, ysize=720)
+
+## 这两张源图是 1672×941（非 1280×720），同样必须显式缩放，
+## 否则会按 1:1 绘制并裁掉约 23% 的画面（左右各切一块）。
+image l3_rabbit_borrow = Transform("images/l3_rabbit_borrow.png", xsize=1280, ysize=720)
+image l3_rabbit_qrcode = Transform("images/l3_rabbit_qrcode.png", xsize=1280, ysize=720)
 
 ## 关卡5 剧情分镜
 image l5_homework = Transform("images/l5_00_homework.png", xsize=1280, ysize=720)

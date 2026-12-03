@@ -243,5 +243,12 @@ init python:
 define build.itch_project = "renpytom/the-question"
 
 
-# Enable the console.
-define config.console = True
+## 控制台（按 Shift+O 打开的 Python 控制台，按键绑见 renpy/common/00keymap.rpy）
+##
+## 发布版必须关闭：控制台可以直接执行任意 Python、修改 persistent，
+## 一行 `persistent.unlocked = 15` 就能跳过全部关卡。
+## 设为 False 后，控制台只在 config.developer 为真的环境下可用
+## （即从 SDK / 启动器运行工程时），打包出的安装包里不再存在。
+##
+## 若连开发环境也要禁死，另加 define config.developer = False。
+define config.console = False
