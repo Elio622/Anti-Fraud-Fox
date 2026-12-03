@@ -42,6 +42,7 @@ label ch4_A:
 
     scene bg_bedroom
     police laugh "做得好！「快递刮刮卡中奖」是骗子混进物流环节的老套路，卡片人人「中奖」，专门骗「运费」「保证金」。凡是领奖先交钱，一律是诈骗！"
+    police laugh "满分！这句顺口溜带回家，也念给爸妈听——「[l4_tip]」"
 
     $ clear_chapter(4, 3)
     $ quick_menu = False
@@ -78,6 +79,7 @@ label ch4_B1:
 
     scene bg_bedroom
     police laugh "遇到可疑的中奖先停一停、问家长，你们做得非常棒！记住：正规奖品从不需要中奖人先付费！"
+    police laugh "满分！这句顺口溜带回家，也念给爸妈听——「[l4_tip]」"
 
     $ clear_chapter(4, 3)
     $ quick_menu = False
@@ -96,6 +98,7 @@ label ch4_B2:
 
     scene bg_living
     police serious "你坚持「先验货、后付款」，让骗子无处下手！记住：一听到货到付款就翻脸、逼你「先交钱」的，都是骗子。"
+    police laugh "处理得不错。把这句顺口溜记住——「[l4_tip]」"
 
     $ clear_chapter(4, 2)
     $ quick_menu = False
@@ -115,6 +118,7 @@ label ch4_B3:
 
     scene bg_living
     police serious "虽然没付钱，但姓名、电话、住址已经泄露！骗子可能实施「快递理赔」「冒充客服」等二次诈骗，以后收到陌生电话短信一定要多个心眼。"
+    police serious "这句顺口溜，专治「你中奖了」——「[l4_tip]」"
 
     $ clear_chapter(4, 1)
     $ quick_menu = False
@@ -150,6 +154,7 @@ label ch4_C1:
 
     scene bg_living
     police serious "面对「到手的奖品」还能保持清醒，非常了不起！记住：所有中奖诈骗都是拿「大奖」当诱饵，骗你先交「小钱」。"
+    police laugh "满分！这句顺口溜带回家，也念给爸妈听——「[l4_tip]」"
 
     $ clear_chapter(4, 3)
     $ quick_menu = False
@@ -170,6 +175,7 @@ label ch4_C2:
 
     scene bg_living
     police serious "骗子的收费名目永远「还差最后一项」！只要付了第一笔，就会被一步步套牢。中奖缴费，一分都不能出！"
+    police serious "这句顺口溜，专治「你中奖了」——「[l4_tip]」"
 
     $ clear_chapter(4, 1)
     $ quick_menu = False
@@ -191,6 +197,7 @@ label ch4_C3:
 
     scene bg_bedroom
     police serious "小朋友记住！「快递刮刮卡中奖」专骗中小学生：先用假大奖让你心动，再用运费、公证费、关税层层收钱。领奖先交钱，就是诈骗！"
+    police serious "把这次的教训，压成一句顺口溜——「[l4_tip]」"
 
     $ quick_menu = False
     call screen level_fail(4, l4_tip)

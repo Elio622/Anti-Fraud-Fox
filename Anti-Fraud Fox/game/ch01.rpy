@@ -47,6 +47,7 @@ label ch1_A:
     play music "audio/bgm_relief.mp3" fadein 1.0 fadeout 1.0
     scene l1_police
     police laugh "小朋友太棒了！正规游戏官方的所有福利，只会发布在游戏官方活动页面，任何私人私信、陌生客服私聊送皮肤、送点券，全部都是诈骗陷阱。不贪心、不搭理、直接举报，就是保护自己最好的方式！"
+    police laugh "满分！这句顺口溜你收好——「[l1_tip]」"
 
     $ clear_chapter(1, 3)
     $ quick_menu = False
@@ -92,6 +93,7 @@ label ch1_B1:
     play music "audio/bgm_relief.mp3" fadein 1.0 fadeout 1.0
     scene l1_police
     police laugh "遇到陌生福利不慌张，先停顿、不操作、问家长，这是中小学生最靠谱的反诈方式！你做得非常优秀！"
+    police laugh "满分！这句顺口溜你收好——「[l1_tip]」"
 
     $ clear_chapter(1, 3)
     $ quick_menu = False
@@ -116,6 +118,7 @@ label ch1_B2:
     play music "audio/bgm_relief.mp3" fadein 1.0 fadeout 1.0
     scene l1_police
     police serious "陌生外链都是骗子制作的钓鱼假页面，专门盗取小朋友的账号和个人信息。你能够及时发现异常、立刻停止操作，成功守住了自己的账号安全！"
+    police laugh "反应不慢。把这句顺口溜带上——「[l1_tip]」"
 
     $ clear_chapter(1, 2)
     $ quick_menu = False
@@ -144,6 +147,7 @@ label ch1_B3:
     play music "audio/bgm_relief.mp3" fadein 1.0 fadeout 1.0
     scene l1_police
     police serious "随意填写账号和手机号，会造成个人信息泄露，引来后续诈骗和骚扰。好在你及时醒悟、终止操作，没有造成更大的损失！"
+    police serious "这句顺口溜，你得背下来——「[l1_tip]」"
 
     $ clear_chapter(1, 1)
     $ quick_menu = False
@@ -192,6 +196,7 @@ label ch1_C1:
     play music "audio/bgm_relief.mp3" fadein 1.0 fadeout 1.0
     scene l1_police
     police serious "面对唾手可得的诱惑，能够坚守底线、及时止损，是非常优秀的反诈素养！所有诈骗，都是从贪图小便宜开始的！"
+    police laugh "满分！这句顺口溜你收好——「[l1_tip]」"
 
     $ clear_chapter(1, 3)
     $ quick_menu = False
@@ -219,6 +224,7 @@ label ch1_C2:
     play music "audio/bgm_relief.mp3" fadein 1.0 fadeout 1.0
     scene l1_police
     police serious "没有「只填一点信息没事」的骗局！只要泄露个人信息，就会给骗子留下可乘之机，引来二次诈骗和无休止骚扰。"
+    police serious "这句顺口溜，你得背下来——「[l1_tip]」"
 
     $ clear_chapter(1, 1)
     $ quick_menu = False
@@ -253,6 +259,7 @@ label ch1_C3:
     play music "audio/bgm_relief.mp3" fadein 1.0 fadeout 1.0
     scene l1_police
     police serious "小朋友一定要记住！任何索要游戏密码、手机验证码的免费福利，百分百是诈骗！游戏官方永远不会私下索要你的私密账号信息。贪图免费道具，最后只会丢失账号和个人信息。"
+    police serious "别急着难过，把这句话背熟，下次就骗不到你了——「[l1_tip]」"
 
     $ quick_menu = False
     stop music fadeout 0.5

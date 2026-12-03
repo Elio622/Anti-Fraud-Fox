@@ -37,6 +37,7 @@ label ch8_A:
     n "阿狐截图举报了这家小店，把想法告诉了妈妈。妈妈帮他设置了到货提醒，一周后官方店真的补了货。"
 
     police laugh "警惕性满分！「限量缺货+超低价」是假店的经典诱饵。记住：价格明显低于行情的「现货」，要么是假货，要么是骗局，下单务必走官方平台！"
+    police laugh "满分！这句顺口溜，下单前默念一遍——「[l8_tip]」"
 
     $ clear_chapter(8, 3)
     $ quick_menu = False
@@ -72,6 +73,7 @@ label ch8_B1:
     n "妈妈陪阿狐举报了店铺，带他在官方平台预约了补货通知。"
 
     police laugh "做得对！网购认准官方平台，交易全程有保障。让你「绕开平台私下转账」的，十个有十个是骗子！"
+    police laugh "满分！这句顺口溜，下单前默念一遍——「[l8_tip]」"
 
     $ clear_chapter(8, 3)
     $ quick_menu = False
@@ -89,6 +91,7 @@ label ch8_B2:
     n "阿狐不再理会。两周后，班级里有同学在同款小店私下转账600元，钱转过去立刻被拉黑。"
 
     police serious "你守住了「平台交易」这条底线！平台担保就是你网购的「安全气囊」，谁劝你跳过平台，谁就想拆掉你的安全气囊！"
+    police laugh "没被低价带跑。记住这句顺口溜——「[l8_tip]」"
 
     $ clear_chapter(8, 2)
     $ quick_menu = False
@@ -111,6 +114,7 @@ label ch8_B3:
     n "阿狐把事情告诉妈妈，妈妈帮他向平台举报了店铺。"
 
     police serious "50元买了个教训！骗子先骗「定金」再逼「全款」，就是为了层层收割。记住：私下转账没有售后，出了事维权都难！"
+    police serious "这句顺口溜，专防「超低价」——「[l8_tip]」"
 
     $ clear_chapter(8, 1)
     $ quick_menu = False
@@ -146,6 +150,7 @@ label ch8_C1:
     n "阿狐截图保留证据，向平台和市场监管渠道举报了这家店，并把经过告诉妈妈。妈妈补上了官方店的到货提醒。"
 
     police serious "及时止损、保留证据、依法举报，三步全对！记住：正常的网购，付款一次就结束，后面不停要钱的，全是骗局！"
+    police laugh "满分！这句顺口溜，下单前默念一遍——「[l8_tip]」"
 
     $ clear_chapter(8, 3)
     $ quick_menu = False
@@ -165,6 +170,7 @@ label ch8_C2:
     n "阿狐把事情告诉妈妈，妈妈判断是连环骗局，那150元已无法追回。"
 
     police serious "骗子的收费永远「还差最后一步」！对付连环骗局只有一招：一分钱都不要再付，马上止损、保留证据、告诉家长！"
+    police serious "这句顺口溜，专防「超低价」——「[l8_tip]」"
 
     $ clear_chapter(8, 1)
     $ quick_menu = False
@@ -186,6 +192,7 @@ label ch8_C3:
     mom normal "记住这次教训：买东西宁可多等等，也绝不私下转账。"
 
     police serious "小朋友记住！「虚假网购」两板斧：超低价引你上钩，绕开平台骗你转账。认准官方店铺，钱货两清走平台，私下转账都是坑！"
+    police serious "钱花了要长记性，把这句话记住——「[l8_tip]」"
 
     $ quick_menu = False
     call screen level_fail(8, l8_tip)

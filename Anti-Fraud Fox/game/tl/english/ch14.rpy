@@ -398,3 +398,47 @@ translate english strings:
     old "输入密码，转出全部2万"
     new "Enter the password and transfer all 20,000"
 
+# TODO: Translation updated at 2026-12-03 17:34
+
+# game/ch14.rpy:42
+translate english ch14_A_e5a85561:
+
+    # police laugh "满分！这句顺口溜，是给「眼见为实」打的补丁——「[l14_tip]」"
+    police laugh "Perfect! This jingle patches up 'seeing is believing' — \"Seeing is not believing — AI can fake a face; hang up, call back, verify again, and agree on a family safe word!\""
+
+# game/ch14.rpy:79
+translate english ch14_B1_e5a85561:
+
+    # police laugh "满分！这句顺口溜，是给「眼见为实」打的补丁——「[l14_tip]」"
+    police laugh "Perfect! This jingle patches up 'seeing is believing' — \"Seeing is not believing — AI can fake a face; hang up, call back, verify again, and agree on a family safe word!\""
+
+# game/ch14.rpy:100
+translate english ch14_B2_dd877a86:
+
+    # police laugh "核实得对。记住这句顺口溜——「[l14_tip]」"
+    police laugh "Right to verify. Remember this jingle — \"Seeing is not believing — AI can fake a face; hang up, call back, verify again, and agree on a family safe word!\""
+
+# game/ch14.rpy:120
+translate english ch14_B3_7a08d2bd:
+
+    # police serious "这句顺口溜，专破「眼见为实」——「[l14_tip]」"
+    police serious "This jingle breaks 'seeing is believing' — \"Seeing is not believing — AI can fake a face; hang up, call back, verify again, and agree on a family safe word!\""
+
+# game/ch14.rpy:159
+translate english ch14_C1_e5a85561:
+
+    # police laugh "满分！这句顺口溜，是给「眼见为实」打的补丁——「[l14_tip]」"
+    police laugh "Perfect! This jingle patches up 'seeing is believing' — \"Seeing is not believing — AI can fake a face; hang up, call back, verify again, and agree on a family safe word!\""
+
+# game/ch14.rpy:179
+translate english ch14_C2_7a08d2bd:
+
+    # police serious "这句顺口溜，专破「眼见为实」——「[l14_tip]」"
+    police serious "This jingle breaks 'seeing is believing' — \"Seeing is not believing — AI can fake a face; hang up, call back, verify again, and agree on a family safe word!\""
+
+# game/ch14.rpy:200
+translate english ch14_C3_f5f33c44:
+
+    # police serious "脸能造假、声音能造假，这句话造不了假——「[l14_tip]」"
+    police serious "Faces can be faked, voices can be faked — this line cannot — \"Seeing is not believing — AI can fake a face; hang up, call back, verify again, and agree on a family safe word!\""
+

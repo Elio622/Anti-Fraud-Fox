@@ -39,6 +39,7 @@ label ch5_A:
 
     # 延续“向妈妈求助”分镜，承接核实结果与警察总结
     police laugh "太棒了！「主动退费」是骗子最爱用的诱饵：先冒充客服送钱，再把家长引进假平台收割。主动找上门的「退费」，一律先官方核实！"
+    police laugh "满分！这句顺口溜专治「退费」——「[l5_tip]」"
 
     $ clear_chapter(5, 3)
     $ quick_menu = False
@@ -77,6 +78,7 @@ label ch5_B1:
 
     # 延续“向妈妈展示证据”分镜，承接警察总结
     police laugh "做得好！凡是「先做任务、先买证券」才能退费的，都是把退费当鱼饵的诈骗！求助家长，你就赢了大多数骗子。"
+    police laugh "满分！这句顺口溜专治「退费」——「[l5_tip]」"
 
     $ clear_chapter(5, 3)
     $ quick_menu = False
@@ -96,6 +98,7 @@ label ch5_B2:
 
     # 延续“拒绝陌生APP”分镜，承接警察总结
     police serious "你识破了「野鸡APP」的套路！非官方渠道的APP，往往内藏木马，专门盗取银行卡信息。能拦住这一步，银行账户就安全了！"
+    police laugh "识破得及时。记住这句顺口溜——「[l5_tip]」"
 
     $ clear_chapter(5, 2)
     $ quick_menu = False
@@ -118,6 +121,7 @@ label ch5_B3:
 
     # 延续“及时告诉妈妈”分镜，承接警察总结
     police serious "好险！姓名、身份证号已经泄露，骗子随时可能冒用。记住：要你先交钱的「退费」全是诈骗，身份证号更不能随便填！"
+    police serious "这句顺口溜，往后遇到「退费」先念一遍——「[l5_tip]」"
 
     $ clear_chapter(5, 1)
     $ quick_menu = False
@@ -159,6 +163,7 @@ label ch5_C1:
 
     # 延续“及时告诉妈妈”分镜，承接警察总结
     police serious "临「钱」不乱，识破连环套，好样的！记住：所有「做任务才能退费」的，都是披着退费外衣的刷单诈骗！"
+    police laugh "满分！这句顺口溜专治「退费」——「[l5_tip]」"
 
     $ clear_chapter(5, 3)
     $ quick_menu = False
@@ -180,6 +185,7 @@ label ch5_C2:
 
     # 延续“及时告诉妈妈”分镜，承接警察总结
     police serious "骗子的规则永远是「还差一步」！刷单垫资就像无底洞，越填越深。追不回的600元，是给你的深刻一课。"
+    police serious "这句顺口溜，往后遇到「退费」先念一遍——「[l5_tip]」"
 
     $ clear_chapter(5, 1)
     $ quick_menu = False
@@ -202,6 +208,7 @@ label ch5_C3:
 
     # 延续“母亲安慰”分镜，承接警察总结
     police serious "小朋友记住！「网课退费」骗局的三板斧：假冒客服送钱、拉群晒假截图、做任务垫资金。凡是让你先交钱才能退费的，百分之百是诈骗！"
+    police serious "「退费」两个字最会骗人，记住这句顺口溜——「[l5_tip]」"
 
     $ quick_menu = False
     call screen level_fail(5, l5_tip)

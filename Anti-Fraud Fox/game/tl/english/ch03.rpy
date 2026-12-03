@@ -476,3 +476,47 @@ translate english ch3_B1_c9ef398d:
     # teacher serious "遇到网上借钱，自己拿不准的，不要回复、不要操作，第一时间告诉爸爸妈妈！"
     teacher serious "If someone asks to borrow money online and you're not sure — don't reply, don't act. Tell your mom and dad right away!"
 
+# TODO: Translation updated at 2026-12-03 17:34
+
+# game/ch03.rpy:51
+translate english ch3_A_ccbd7cd8:
+
+    # police laugh "满分！下次「同学」开口借钱，先想这句顺口溜——「[l3_tip]」"
+    police laugh "Perfect! Next time a 'classmate' asks for money online, think of this jingle first — \"When someone online asks for money, call and check face to face — no advance payment, no scanning codes, no codes or passwords to anyone!\""
+
+# game/ch03.rpy:93
+translate english ch3_B1_ccbd7cd8:
+
+    # police laugh "满分！下次「同学」开口借钱，先想这句顺口溜——「[l3_tip]」"
+    police laugh "Perfect! Next time a 'classmate' asks for money online, think of this jingle first — \"When someone online asks for money, call and check face to face — no advance payment, no scanning codes, no codes or passwords to anyone!\""
+
+# game/ch03.rpy:114
+translate english ch3_B2_8d019070:
+
+    # police laugh "稳住了一半。这句顺口溜要背熟——「[l3_tip]」"
+    police laugh "You held half the line. Memorize this jingle — \"When someone online asks for money, call and check face to face — no advance payment, no scanning codes, no codes or passwords to anyone!\""
+
+# game/ch03.rpy:136
+translate english ch3_B3_9793ce43:
+
+    # police serious "这句顺口溜，网上有人借钱先念一遍——「[l3_tip]」"
+    police serious "This jingle — say it whenever someone online asks to borrow money — \"When someone online asks for money, call and check face to face — no advance payment, no scanning codes, no codes or passwords to anyone!\""
+
+# game/ch03.rpy:175
+translate english ch3_C1_ccbd7cd8:
+
+    # police laugh "满分！下次「同学」开口借钱，先想这句顺口溜——「[l3_tip]」"
+    police laugh "Perfect! Next time a 'classmate' asks for money online, think of this jingle first — \"When someone online asks for money, call and check face to face — no advance payment, no scanning codes, no codes or passwords to anyone!\""
+
+# game/ch03.rpy:200
+translate english ch3_C2_9793ce43:
+
+    # police serious "这句顺口溜，网上有人借钱先念一遍——「[l3_tip]」"
+    police serious "This jingle — say it whenever someone online asks to borrow money — \"When someone online asks for money, call and check face to face — no advance payment, no scanning codes, no codes or passwords to anyone!\""
+
+# game/ch03.rpy:228
+translate english ch3_C3_2a83e1ce:
+
+    # police serious "同一个坑别栽第二次，记住这句顺口溜——「[l3_tip]」"
+    police serious "Don't fall into the same hole twice — remember this jingle — \"When someone online asks for money, call and check face to face — no advance payment, no scanning codes, no codes or passwords to anyone!\""
+

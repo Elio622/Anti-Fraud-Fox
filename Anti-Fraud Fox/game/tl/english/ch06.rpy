@@ -364,3 +364,47 @@ translate english ch6_fce73724:
     # fraud laugh "周年庆福利来啦！扫码进抽奖群，免费抽签名周边、限量手办、生日会门票，100%%中奖，仅限今天！"
     fraud laugh "Anniversary benefits are here! Scan to join the giveaway group — free draw for signed merch, limited figures, and event tickets! 100%% win rate, today only!"
 
+# TODO: Translation updated at 2026-12-03 17:34
+
+# game/ch06.rpy:42
+translate english ch6_A_d691d406:
+
+    # police laugh "满分！追星可以，这句顺口溜得先背熟——「[l6_tip]」"
+    police laugh "Perfect! Chasing stars is fine — memorize this jingle first — \"Fan giveaways run deep — beware of scan-to-win; never hand over your ID or your face, and any prize that costs money is a trap!\""
+
+# game/ch06.rpy:81
+translate english ch6_B1_d691d406:
+
+    # police laugh "满分！追星可以，这句顺口溜得先背熟——「[l6_tip]」"
+    police laugh "Perfect! Chasing stars is fine — memorize this jingle first — \"Fan giveaways run deep — beware of scan-to-win; never hand over your ID or your face, and any prize that costs money is a trap!\""
+
+# game/ch06.rpy:100
+translate english ch6_B2_da4a99dc:
+
+    # police laugh "守得不错。这句顺口溜记住——「[l6_tip]」"
+    police laugh "Well guarded. Remember this jingle — \"Fan giveaways run deep — beware of scan-to-win; never hand over your ID or your face, and any prize that costs money is a trap!\""
+
+# game/ch06.rpy:122
+translate english ch6_B3_f6259868:
+
+    # police serious "这句顺口溜，追星之前先念一遍——「[l6_tip]」"
+    police serious "This jingle — say it before you chase any star — \"Fan giveaways run deep — beware of scan-to-win; never hand over your ID or your face, and any prize that costs money is a trap!\""
+
+# game/ch06.rpy:161
+translate english ch6_C1_d691d406:
+
+    # police laugh "满分！追星可以，这句顺口溜得先背熟——「[l6_tip]」"
+    police laugh "Perfect! Chasing stars is fine — memorize this jingle first — \"Fan giveaways run deep — beware of scan-to-win; never hand over your ID or your face, and any prize that costs money is a trap!\""
+
+# game/ch06.rpy:183
+translate english ch6_C2_f6259868:
+
+    # police serious "这句顺口溜，追星之前先念一遍——「[l6_tip]」"
+    police serious "This jingle — say it before you chase any star — \"Fan giveaways run deep — beware of scan-to-win; never hand over your ID or your face, and any prize that costs money is a trap!\""
+
+# game/ch06.rpy:205
+translate english ch6_C3_bc029764:
+
+    # police serious "喜欢偶像没错，错在没先记住这句顺口溜——「[l6_tip]」"
+    police serious "Loving an idol is fine; forgetting this jingle is not — \"Fan giveaways run deep — beware of scan-to-win; never hand over your ID or your face, and any prize that costs money is a trap!\""
+

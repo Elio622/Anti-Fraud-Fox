@@ -410,3 +410,47 @@ translate english strings:
     old "全部如实填写，等待皮肤到账"
     new "Fill in everything honestly and wait for the skin to arrive"
 
+# TODO: Translation updated at 2026-12-03 17:34
+
+# game/ch01.rpy:50
+translate english ch1_A_0340bac3:
+
+    # police laugh "满分！这句顺口溜你收好——「[l1_tip]」"
+    police laugh "Perfect score! Keep this jingle — \"Free game perks are bait and trap — never give a password, never scan a code; when something feels wrong, go find your parents!\""
+
+# game/ch01.rpy:96
+translate english ch1_B1_0340bac3:
+
+    # police laugh "满分！这句顺口溜你收好——「[l1_tip]」"
+    police laugh "Perfect score! Keep this jingle — \"Free game perks are bait and trap — never give a password, never scan a code; when something feels wrong, go find your parents!\""
+
+# game/ch01.rpy:121
+translate english ch1_B2_6cd644aa:
+
+    # police laugh "反应不慢。把这句顺口溜带上——「[l1_tip]」"
+    police laugh "Quick thinking. Take this jingle with you — \"Free game perks are bait and trap — never give a password, never scan a code; when something feels wrong, go find your parents!\""
+
+# game/ch01.rpy:150
+translate english ch1_B3_e14299be:
+
+    # police serious "这句顺口溜，你得背下来——「[l1_tip]」"
+    police serious "This is a jingle you need to memorize — \"Free game perks are bait and trap — never give a password, never scan a code; when something feels wrong, go find your parents!\""
+
+# game/ch01.rpy:199
+translate english ch1_C1_0340bac3:
+
+    # police laugh "满分！这句顺口溜你收好——「[l1_tip]」"
+    police laugh "Perfect score! Keep this jingle — \"Free game perks are bait and trap — never give a password, never scan a code; when something feels wrong, go find your parents!\""
+
+# game/ch01.rpy:227
+translate english ch1_C2_e14299be:
+
+    # police serious "这句顺口溜，你得背下来——「[l1_tip]」"
+    police serious "This is a jingle you need to memorize — \"Free game perks are bait and trap — never give a password, never scan a code; when something feels wrong, go find your parents!\""
+
+# game/ch01.rpy:262
+translate english ch1_C3_d7c7d731:
+
+    # police serious "别急着难过，把这句话背熟，下次就骗不到你了——「[l1_tip]」"
+    police serious "Don't be too hard on yourself — memorize this line, and they won't fool you next time — \"Free game perks are bait and trap — never give a password, never scan a code; when something feels wrong, go find your parents!\""
+

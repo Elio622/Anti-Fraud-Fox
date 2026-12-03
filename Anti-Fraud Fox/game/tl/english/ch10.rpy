@@ -384,3 +384,47 @@ translate english strings:
 translate english strings:
     old "小雨"
     new "Xiaoyu"
+# TODO: Translation updated at 2026-12-03 17:34
+
+# game/ch10.rpy:44
+translate english ch10_A_fc46ab8f:
+
+    # police laugh "满分！处理得很稳，这句顺口溜记牢——「[l10_tip]」"
+    police laugh "Perfect! Steady handling. Remember this jingle — \"Never film your private body, never send private photos out; if someone threatens you, do not be afraid — tell your parents first!\""
+
+# game/ch10.rpy:81
+translate english ch10_B1_fc46ab8f:
+
+    # police laugh "满分！处理得很稳，这句顺口溜记牢——「[l10_tip]」"
+    police laugh "Perfect! Steady handling. Remember this jingle — \"Never film your private body, never send private photos out; if someone threatens you, do not be afraid — tell your parents first!\""
+
+# game/ch10.rpy:99
+translate english ch10_B2_b56df460:
+
+    # police laugh "拒绝得对。记住这句顺口溜——「[l10_tip]」"
+    police laugh "Right to refuse. Remember this jingle — \"Never film your private body, never send private photos out; if someone threatens you, do not be afraid — tell your parents first!\""
+
+# game/ch10.rpy:120
+translate english ch10_B3_79e2bf0c:
+
+    # police serious "这句顺口溜，遇到威胁先念一遍——「[l10_tip]」"
+    police serious "This jingle — say it when someone threatens you — \"Never film your private body, never send private photos out; if someone threatens you, do not be afraid — tell your parents first!\""
+
+# game/ch10.rpy:159
+translate english ch10_C1_fc46ab8f:
+
+    # police laugh "满分！处理得很稳，这句顺口溜记牢——「[l10_tip]」"
+    police laugh "Perfect! Steady handling. Remember this jingle — \"Never film your private body, never send private photos out; if someone threatens you, do not be afraid — tell your parents first!\""
+
+# game/ch10.rpy:179
+translate english ch10_C2_79e2bf0c:
+
+    # police serious "这句顺口溜，遇到威胁先念一遍——「[l10_tip]」"
+    police serious "This jingle — say it when someone threatens you — \"Never film your private body, never send private photos out; if someone threatens you, do not be afraid — tell your parents first!\""
+
+# game/ch10.rpy:199
+translate english ch10_C3_04b9aab0:
+
+    # police serious "这句话不是吓你，是护着你——「[l10_tip]」"
+    police serious "This line is not meant to scare you — it is meant to protect you — \"Never film your private body, never send private photos out; if someone threatens you, do not be afraid — tell your parents first!\""
+

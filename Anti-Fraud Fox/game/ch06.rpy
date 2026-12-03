@@ -39,6 +39,7 @@ label ch6_A:
 
     # 延续“识破并举报”分镜，承接警察总结
     police laugh "警惕性满分！假冒「官方福利君」的骗子，最爱在粉丝群里用「免费抽奖」钓鱼。记住：真福利走官方渠道，群里扫码抽奖，一律是陷阱！"
+    police laugh "满分！追星可以，这句顺口溜得先背熟——「[l6_tip]」"
 
     $ clear_chapter(6, 3)
     $ quick_menu = False
@@ -77,6 +78,7 @@ label ch6_B1:
 
     # 延续“向妈妈求助”分镜，承接警察总结
     police laugh "问得及时！身份证号和人脸信息是身份的「钥匙」，谁要都不能给。你守住了最重要的信息，非常棒！"
+    police laugh "满分！追星可以，这句顺口溜得先背熟——「[l6_tip]」"
 
     $ clear_chapter(6, 3)
     $ quick_menu = False
@@ -95,6 +97,7 @@ label ch6_B2:
 
     # 延续“拒绝提交身份信息”分镜，承接警察总结
     police serious "守住身份证号和扫脸这一关，你就守住了身份安全！骗子拿不到你的身份信息，后面的骗局就演不下去了。"
+    police laugh "守得不错。这句顺口溜记住——「[l6_tip]」"
 
     $ clear_chapter(6, 2)
     $ quick_menu = False
@@ -116,6 +119,7 @@ label ch6_B3:
 
     # 延续“向妈妈求助”分镜，承接警察总结
     police serious "好险！身份证号和手机号已经泄露，骗子可能拿去注册账号甚至网贷。个人信息是底线，再心爱的奖品也不能拿信息去换！"
+    police serious "这句顺口溜，追星之前先念一遍——「[l6_tip]」"
 
     $ clear_chapter(6, 1)
     $ quick_menu = False
@@ -154,6 +158,7 @@ label ch6_C1:
 
     # 延续“识破并举报”分镜，承接警察总结
     police serious "用行动保护了全班同学，好样的！记住：天上不会掉手办，「免费抽奖」的背后，永远等着你先交钱。"
+    police laugh "满分！追星可以，这句顺口溜得先背熟——「[l6_tip]」"
 
     $ clear_chapter(6, 3)
     $ quick_menu = False
@@ -175,6 +180,7 @@ label ch6_C2:
 
     # 延续“向妈妈求助”分镜，承接警察总结
     police serious "「免费抽奖」实为「付费陷阱」：会费、邮费、清关费……名目层出不穷。记住：凡是中奖后还要交钱的，果断抽身别恋战！"
+    police serious "这句顺口溜，追星之前先念一遍——「[l6_tip]」"
 
     $ clear_chapter(6, 1)
     $ quick_menu = False
@@ -196,6 +202,7 @@ label ch6_C3:
 
     # 延续“妈妈安慰并报警”分镜，承接警察总结
     police serious "小朋友记住！「粉丝福利」骗局专挑喜欢明星动画的同学下手：假官方、假抽奖、假中奖，最后全是真收钱。追星要理智，掏钱要三思！"
+    police serious "喜欢偶像没错，错在没先记住这句顺口溜——「[l6_tip]」"
 
     $ quick_menu = False
     call screen level_fail(6, l6_tip)

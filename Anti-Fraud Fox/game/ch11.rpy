@@ -38,6 +38,7 @@ label ch11_A:
     n "几天后，同桌说班里有同学做这个「兼职」，垫进去两百多块全没了。"
 
     police laugh "清醒！「刷单兼职」是明令禁止的违法行为，更是诈骗重灾区。记住：动动手指就日赚百元的好事，都是冲着你的本金来的！"
+    police laugh "满分！这句顺口溜专防「动动手指就赚钱」——「[l11_tip]」"
 
     $ clear_chapter(11, 3)
     $ quick_menu = False
@@ -73,6 +74,7 @@ label ch11_B1:
     n "妈妈陪阿狐举报了广告和账号，还给他讲了邻居家孩子刷单被骗上万元的新闻。"
 
     police laugh "问得及时！刷单诈骗的铁律：小单返利是诱饵，大单垫资是收割。凡是让你先垫钱的「兼职」，一律是诈骗！"
+    police laugh "满分！这句顺口溜专防「动动手指就赚钱」——「[l11_tip]」"
 
     $ clear_chapter(11, 3)
     $ quick_menu = False
@@ -91,6 +93,7 @@ label ch11_B2:
     n "阿狐收手退群。一周后，群里另一个「兼职学生」按同样的话术垫了2000元，再也没能提现。"
 
     police serious "拿小钱、停大坑，止损及时！记住：骗子先让你赚5元，是为了后面骗你5000元。见好就收，是聪明，更是清醒！"
+    police laugh "收手及时。记住这句顺口溜——「[l11_tip]」"
 
     $ clear_chapter(11, 2)
     $ quick_menu = False
@@ -110,6 +113,7 @@ label ch11_B3:
     n "客服不再理会。阿狐把事情告诉妈妈，妈妈立刻报警备案，但那100元早已无法追回。"
 
     police serious "「连续做单才能提现」就是刷单诈骗的核心套路！100元买个教训：刷单兼职碰不得，垫付资金有去无回！"
+    police serious "这句顺口溜，专防「垫资兼职」——「[l11_tip]」"
 
     $ clear_chapter(11, 1)
     $ quick_menu = False
@@ -143,6 +147,7 @@ label ch11_C1:
     n "阿狐卸载APP、举报账号，把完整经过告诉妈妈。妈妈夸奖了他，还把案例分享到了家长群。"
 
     police serious "能从小甜头里看出大陷阱，这就是反诈的火眼金睛！记住：刷单返利是诱饵，垫资大单是收割，一步都不要踏进去！"
+    police laugh "满分！这句顺口溜专防「动动手指就赚钱」——「[l11_tip]」"
 
     $ clear_chapter(11, 3)
     $ quick_menu = False
@@ -162,6 +167,7 @@ label ch11_C2:
     n "阿狐把事情告诉妈妈，妈妈立刻报警。500元垫付款和「解冻违约金」，一分都没能追回。"
 
     police serious "骗子的话术永远「差一单」「差一步」，目的只有一个：让你不停转钱。记住：刷单垫资，进去了就别想全身而退！"
+    police serious "这句顺口溜，专防「垫资兼职」——「[l11_tip]」"
 
     $ clear_chapter(11, 1)
     $ quick_menu = False
@@ -183,6 +189,7 @@ label ch11_C3:
     mom normal "压岁钱没了可以再攒，教训必须记住：想赚快钱的念头一起，骗子的钩子就到嘴边了。"
 
     police serious "小朋友记住！刷单诈骗三部曲：小利诱惑、任务加码、垫资收割。所有让你垫钱的「兼职」都是诈骗，踏实学习、合理攒钱，才是真正的「日赚100」！"
+    police serious "这句顺口溜，是拿真金白银换来的——「[l11_tip]」"
 
     $ quick_menu = False
     call screen level_fail(11, l11_tip)

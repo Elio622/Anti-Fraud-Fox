@@ -368,3 +368,47 @@ translate english strings:
     old "拿不准，先去问问妈妈"
     new "Not sure — go ask Mom first"
 
+# TODO: Translation updated at 2026-12-03 17:34
+
+# game/ch08.rpy:40
+translate english ch8_A_338ebc5a:
+
+    # police laugh "满分！这句顺口溜，下单前默念一遍——「[l8_tip]」"
+    police laugh "Perfect! Say this jingle before you place any order — \"Shop only in official stores — a price that low is always a trick; private transfers have no protection; pay-first deals are all traps!\""
+
+# game/ch08.rpy:76
+translate english ch8_B1_338ebc5a:
+
+    # police laugh "满分！这句顺口溜，下单前默念一遍——「[l8_tip]」"
+    police laugh "Perfect! Say this jingle before you place any order — \"Shop only in official stores — a price that low is always a trick; private transfers have no protection; pay-first deals are all traps!\""
+
+# game/ch08.rpy:94
+translate english ch8_B2_615a2b9a:
+
+    # police laugh "没被低价带跑。记住这句顺口溜——「[l8_tip]」"
+    police laugh "You didn't chase the low price. Remember this jingle — \"Shop only in official stores — a price that low is always a trick; private transfers have no protection; pay-first deals are all traps!\""
+
+# game/ch08.rpy:117
+translate english ch8_B3_cef8520a:
+
+    # police serious "这句顺口溜，专防「超低价」——「[l8_tip]」"
+    police serious "This jingle guards against 'unbelievably cheap' — \"Shop only in official stores — a price that low is always a trick; private transfers have no protection; pay-first deals are all traps!\""
+
+# game/ch08.rpy:153
+translate english ch8_C1_338ebc5a:
+
+    # police laugh "满分！这句顺口溜，下单前默念一遍——「[l8_tip]」"
+    police laugh "Perfect! Say this jingle before you place any order — \"Shop only in official stores — a price that low is always a trick; private transfers have no protection; pay-first deals are all traps!\""
+
+# game/ch08.rpy:173
+translate english ch8_C2_cef8520a:
+
+    # police serious "这句顺口溜，专防「超低价」——「[l8_tip]」"
+    police serious "This jingle guards against 'unbelievably cheap' — \"Shop only in official stores — a price that low is always a trick; private transfers have no protection; pay-first deals are all traps!\""
+
+# game/ch08.rpy:195
+translate english ch8_C3_56d83100:
+
+    # police serious "钱花了要长记性，把这句话记住——「[l8_tip]」"
+    police serious "Money spent should buy a memory — keep this line — \"Shop only in official stores — a price that low is always a trick; private transfers have no protection; pay-first deals are all traps!\""
+

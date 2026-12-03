@@ -400,3 +400,47 @@ translate english strings:
 
 # TODO: Translation updated at 2026-09-07 11:03
 
+# TODO: Translation updated at 2026-12-03 17:34
+
+# game/ch05.rpy:42
+translate english ch5_A_4e36578b:
+
+    # police laugh "满分！这句顺口溜专治「退费」——「[l5_tip]」"
+    police laugh "Perfect! This jingle cures every 'refund' — \"A real refund never costs you money — if they ask you to pay, it is a scam; never install their app, let your parents handle refunds!\""
+
+# game/ch05.rpy:81
+translate english ch5_B1_4e36578b:
+
+    # police laugh "满分！这句顺口溜专治「退费」——「[l5_tip]」"
+    police laugh "Perfect! This jingle cures every 'refund' — \"A real refund never costs you money — if they ask you to pay, it is a scam; never install their app, let your parents handle refunds!\""
+
+# game/ch05.rpy:101
+translate english ch5_B2_053e98f1:
+
+    # police laugh "识破得及时。记住这句顺口溜——「[l5_tip]」"
+    police laugh "You saw through it in time. Remember this jingle — \"A real refund never costs you money — if they ask you to pay, it is a scam; never install their app, let your parents handle refunds!\""
+
+# game/ch05.rpy:124
+translate english ch5_B3_f9006d26:
+
+    # police serious "这句顺口溜，往后遇到「退费」先念一遍——「[l5_tip]」"
+    police serious "This jingle — say it next time you hear 'refund' — \"A real refund never costs you money — if they ask you to pay, it is a scam; never install their app, let your parents handle refunds!\""
+
+# game/ch05.rpy:166
+translate english ch5_C1_4e36578b:
+
+    # police laugh "满分！这句顺口溜专治「退费」——「[l5_tip]」"
+    police laugh "Perfect! This jingle cures every 'refund' — \"A real refund never costs you money — if they ask you to pay, it is a scam; never install their app, let your parents handle refunds!\""
+
+# game/ch05.rpy:188
+translate english ch5_C2_f9006d26:
+
+    # police serious "这句顺口溜，往后遇到「退费」先念一遍——「[l5_tip]」"
+    police serious "This jingle — say it next time you hear 'refund' — \"A real refund never costs you money — if they ask you to pay, it is a scam; never install their app, let your parents handle refunds!\""
+
+# game/ch05.rpy:211
+translate english ch5_C3_e0f86c69:
+
+    # police serious "「退费」两个字最会骗人，记住这句顺口溜——「[l5_tip]」"
+    police serious "'Refund' is the smoothest word a scammer owns — remember this jingle — \"A real refund never costs you money — if they ask you to pay, it is a scam; never install their app, let your parents handle refunds!\""
+

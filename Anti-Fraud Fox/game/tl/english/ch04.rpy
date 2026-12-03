@@ -398,3 +398,47 @@ translate english strings:
     old "运费、公证费全部付清，坐等平板"
     new "Pay shipping and notary fees in full, and wait for the tablet"
 
+# TODO: Translation updated at 2026-12-03 17:34
+
+# game/ch04.rpy:45
+translate english ch4_A_1bf92fbb:
+
+    # police laugh "满分！这句顺口溜带回家，也念给爸妈听——「[l4_tip]」"
+    police laugh "Perfect! Take this jingle home and read it to your parents too — \"A surprise package is a red flag, a scratch-card prize is a trap — anyone who asks you to pay before you claim is a scammer!\""
+
+# game/ch04.rpy:82
+translate english ch4_B1_1bf92fbb:
+
+    # police laugh "满分！这句顺口溜带回家，也念给爸妈听——「[l4_tip]」"
+    police laugh "Perfect! Take this jingle home and read it to your parents too — \"A surprise package is a red flag, a scratch-card prize is a trap — anyone who asks you to pay before you claim is a scammer!\""
+
+# game/ch04.rpy:101
+translate english ch4_B2_f3cc34c1:
+
+    # police laugh "处理得不错。把这句顺口溜记住——「[l4_tip]」"
+    police laugh "Well handled. Remember this jingle — \"A surprise package is a red flag, a scratch-card prize is a trap — anyone who asks you to pay before you claim is a scammer!\""
+
+# game/ch04.rpy:121
+translate english ch4_B3_e24b95fa:
+
+    # police serious "这句顺口溜，专治「你中奖了」——「[l4_tip]」"
+    police serious "This jingle is the cure for 'you have won a prize' — \"A surprise package is a red flag, a scratch-card prize is a trap — anyone who asks you to pay before you claim is a scammer!\""
+
+# game/ch04.rpy:157
+translate english ch4_C1_1bf92fbb:
+
+    # police laugh "满分！这句顺口溜带回家，也念给爸妈听——「[l4_tip]」"
+    police laugh "Perfect! Take this jingle home and read it to your parents too — \"A surprise package is a red flag, a scratch-card prize is a trap — anyone who asks you to pay before you claim is a scammer!\""
+
+# game/ch04.rpy:178
+translate english ch4_C2_e24b95fa:
+
+    # police serious "这句顺口溜，专治「你中奖了」——「[l4_tip]」"
+    police serious "This jingle is the cure for 'you have won a prize' — \"A surprise package is a red flag, a scratch-card prize is a trap — anyone who asks you to pay before you claim is a scammer!\""
+
+# game/ch04.rpy:200
+translate english ch4_C3_a4112754:
+
+    # police serious "把这次的教训，压成一句顺口溜——「[l4_tip]」"
+    police serious "Turn this lesson into a jingle — \"A surprise package is a red flag, a scratch-card prize is a trap — anyone who asks you to pay before you claim is a scammer!\""
+

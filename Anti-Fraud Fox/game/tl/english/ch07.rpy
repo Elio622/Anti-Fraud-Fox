@@ -382,3 +382,47 @@ translate english ch7_C2_e4a37a31:
     # police serious "骗子的「解冻进度」永远差最后一截！止损最好的时机，就是识破骗局的那一刻。多交的150元，买了个教训。"
     police serious "A scammer's \"unfreezing progress\" is always short of the end! The best time to cut losses is the moment you see through the scam. The extra 150 yuan bought a lesson."
 
+# TODO: Translation updated at 2026-12-03 17:34
+
+# game/ch07.rpy:39
+translate english ch7_A_93e0e134:
+
+    # police laugh "满分！账号是你的家当，这句顺口溜就是那把锁——「[l7_tip]」"
+    police laugh "Perfect! Your account is your property — this jingle is the lock — \"Your account and password are property — renting or selling them is risky; unfreeze fees and deposits are lies; official channels only!\""
+
+# game/ch07.rpy:75
+translate english ch7_B1_93e0e134:
+
+    # police laugh "满分！账号是你的家当，这句顺口溜就是那把锁——「[l7_tip]」"
+    police laugh "Perfect! Your account is your property — this jingle is the lock — \"Your account and password are property — renting or selling them is risky; unfreeze fees and deposits are lies; official channels only!\""
+
+# game/ch07.rpy:93
+translate english ch7_B2_eb279f8d:
+
+    # police laugh "守住了关键。记住这句顺口溜——「[l7_tip]」"
+    police laugh "You protected the key. Remember this jingle — \"Your account and password are property — renting or selling them is risky; unfreeze fees and deposits are lies; official channels only!\""
+
+# game/ch07.rpy:114
+translate english ch7_B3_5d6240ab:
+
+    # police serious "这句顺口溜，专管账号安全——「[l7_tip]」"
+    police serious "This jingle is all about account safety — \"Your account and password are property — renting or selling them is risky; unfreeze fees and deposits are lies; official channels only!\""
+
+# game/ch07.rpy:153
+translate english ch7_C1_93e0e134:
+
+    # police laugh "满分！账号是你的家当，这句顺口溜就是那把锁——「[l7_tip]」"
+    police laugh "Perfect! Your account is your property — this jingle is the lock — \"Your account and password are property — renting or selling them is risky; unfreeze fees and deposits are lies; official channels only!\""
+
+# game/ch07.rpy:173
+translate english ch7_C2_5d6240ab:
+
+    # police serious "这句顺口溜，专管账号安全——「[l7_tip]」"
+    police serious "This jingle is all about account safety — \"Your account and password are property — renting or selling them is risky; unfreeze fees and deposits are lies; official channels only!\""
+
+# game/ch07.rpy:195
+translate english ch7_C3_a0657189:
+
+    # police serious "账号交出去就收不回，记住这句顺口溜——「[l7_tip]」"
+    police serious "Once an account is handed over, it never comes back — remember this jingle — \"Your account and password are property — renting or selling them is risky; unfreeze fees and deposits are lies; official channels only!\""
+

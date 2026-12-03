@@ -380,3 +380,47 @@ translate english strings:
     old "怕列入失信名单，赶紧缴税"
     new "Afraid of the blacklist — pay the tax quickly"
 
+# TODO: Translation updated at 2026-12-03 17:34
+
+# game/ch13.rpy:42
+translate english ch13_A_29c840e4:
+
+    # police laugh "满分！这句顺口溜专治「你中奖了」——「[l13_tip]」"
+    police laugh "Perfect! This jingle cures 'you have won a prize' — \"Phones do not fall from the sky, paying to claim a prize is a scam, winner lists can be faked — pay no attention to pop-up links!\""
+
+# game/ch13.rpy:79
+translate english ch13_B1_29c840e4:
+
+    # police laugh "满分！这句顺口溜专治「你中奖了」——「[l13_tip]」"
+    police laugh "Perfect! This jingle cures 'you have won a prize' — \"Phones do not fall from the sky, paying to claim a prize is a scam, winner lists can be faked — pay no attention to pop-up links!\""
+
+# game/ch13.rpy:98
+translate english ch13_B2_fd4492d5:
+
+    # police laugh "没被大奖晃花眼。记住这句顺口溜——「[l13_tip]」"
+    police laugh "You didn't let the big prize dazzle you. Remember this jingle — \"Phones do not fall from the sky, paying to claim a prize is a scam, winner lists can be faked — pay no attention to pop-up links!\""
+
+# game/ch13.rpy:119
+translate english ch13_B3_ef3bc0a6:
+
+    # police serious "这句顺口溜，下次弹窗跳出来就念它——「[l13_tip]」"
+    police serious "This jingle — say it next time a pop-up appears — \"Phones do not fall from the sky, paying to claim a prize is a scam, winner lists can be faked — pay no attention to pop-up links!\""
+
+# game/ch13.rpy:155
+translate english ch13_C1_29c840e4:
+
+    # police laugh "满分！这句顺口溜专治「你中奖了」——「[l13_tip]」"
+    police laugh "Perfect! This jingle cures 'you have won a prize' — \"Phones do not fall from the sky, paying to claim a prize is a scam, winner lists can be faked — pay no attention to pop-up links!\""
+
+# game/ch13.rpy:175
+translate english ch13_C2_ef3bc0a6:
+
+    # police serious "这句顺口溜，下次弹窗跳出来就念它——「[l13_tip]」"
+    police serious "This jingle — say it next time a pop-up appears — \"Phones do not fall from the sky, paying to claim a prize is a scam, winner lists can be faked — pay no attention to pop-up links!\""
+
+# game/ch13.rpy:196
+translate english ch13_C3_8b1aab1a:
+
+    # police serious "下次弹窗再跳出来，先想想这句顺口溜——「[l13_tip]」"
+    police serious "Next time a pop-up jumps out, think of this jingle first — \"Phones do not fall from the sky, paying to claim a prize is a scam, winner lists can be faked — pay no attention to pop-up links!\""
+

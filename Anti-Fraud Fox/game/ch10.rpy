@@ -41,6 +41,7 @@ label ch10_A:
 
     scene bg_living
     police laugh "警惕性满分！索要私密照片的都是坏人，不管他说得多好听、是不是「同龄人」。不发、不拍、马上告诉家长，你就是最安全的孩子！"
+    police laugh "满分！处理得很稳，这句顺口溜记牢——「[l10_tip]」"
 
     $ clear_chapter(10, 3)
     $ quick_menu = False
@@ -77,6 +78,7 @@ label ch10_B1:
 
     scene bg_bedroom
     police laugh "做得棒！用「绝交」「礼物」逼你发隐私照片的，不管是谁，都是坏人。守住底线，马上告诉家长，你做得非常好！"
+    police laugh "满分！处理得很稳，这句顺口溜记牢——「[l10_tip]」"
 
     $ clear_chapter(10, 3)
     $ quick_menu = False
@@ -94,6 +96,7 @@ label ch10_B2:
 
     scene bg_living
     police serious "拒绝得干脆，做得对！不过下次记住：遇到这种骚扰，第一时间告诉家长和老师，让大人帮你处理，比你一个人硬扛更稳妥。"
+    police laugh "拒绝得对。记住这句顺口溜——「[l10_tip]」"
 
     $ clear_chapter(10, 2)
     $ quick_menu = False
@@ -114,6 +117,7 @@ label ch10_B3:
 
     scene bg_living
     police serious "照片已经泄露，但你的处理非常正确：不害怕、不妥协、马上告诉大人！记住，被威胁时，老师和警察永远是你的后盾。"
+    police serious "这句顺口溜，遇到威胁先念一遍——「[l10_tip]」"
 
     $ clear_chapter(10, 1)
     $ quick_menu = False
@@ -152,6 +156,7 @@ label ch10_C1:
 
     scene bg_living
     police serious "处理堪称教科书！遇到「私密照勒索」：不转钱、不删证据、立刻报告家长和警察。记住：被威胁不是你的错，妥协才会让坏人得寸进尺！"
+    police laugh "满分！处理得很稳，这句顺口溜记牢——「[l10_tip]」"
 
     $ clear_chapter(10, 3)
     $ quick_menu = False
@@ -171,6 +176,7 @@ label ch10_C2:
 
     scene bg_living
     police serious "记住：给勒索者转钱，就像往无底洞里填土，永远不会填满。被骗照片威胁，唯一正确的做法就是：不转钱、留证据、报告家长和警察！"
+    police serious "这句顺口溜，遇到威胁先念一遍——「[l10_tip]」"
 
     $ clear_chapter(10, 1)
     $ quick_menu = False
@@ -190,6 +196,7 @@ label ch10_C3:
 
     scene bg_living
     police serious "小朋友记住！私密照被勒索，瞒着大人是最大的错误。你越害怕、越妥协，坏人越嚣张。第一时间告诉爸妈和警察，天塌不下来，大人一定能帮你！"
+    police serious "这句话不是吓你，是护着你——「[l10_tip]」"
 
     $ quick_menu = False
     call screen level_fail(10, l10_tip)

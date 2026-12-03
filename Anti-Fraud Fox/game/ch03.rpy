@@ -48,6 +48,7 @@ label ch3_A:
 
     scene l3_final_summary
     police laugh "太棒了！骗子盗取或高仿同学账号冒充本人借钱，是中小学生最容易上当的骗局之一。记住：凡是网上开口要钱的「同学」，一律先打电话、当面核实！"
+    police laugh "满分！下次「同学」开口借钱，先想这句顺口溜——「[l3_tip]」"
 
     $ clear_chapter(3, 3)
     $ quick_menu = False
@@ -89,6 +90,7 @@ label ch3_B1:
 
     scene l3_final_summary
     police laugh "求助家长做对了！遇到网上借钱，先停一停、问一问，和家长一起核实，骗子立刻现出原形！"
+    police laugh "满分！下次「同学」开口借钱，先想这句顺口溜——「[l3_tip]」"
 
     $ clear_chapter(3, 3)
     $ quick_menu = False
@@ -109,6 +111,7 @@ label ch3_B2:
 
     scene l3_final_summary
     police serious "视频核实是识破冒充骗局的法宝！骗子最怕「见真人」，一要求视频就找各种借口推脱的，十有八九是骗子。"
+    police laugh "稳住了一半。这句顺口溜要背熟——「[l3_tip]」"
 
     $ clear_chapter(3, 2)
     $ quick_menu = False
@@ -130,6 +133,7 @@ label ch3_B3:
 
     scene l3_final_summary
     police serious "好险！验证码和支付密码就是钱包的钥匙，任何索要验证码的「同学」「老师」「客服」都是骗子。你能及时刹住车，守住了妈妈的钱包！"
+    police serious "这句顺口溜，网上有人借钱先念一遍——「[l3_tip]」"
 
     $ clear_chapter(3, 1)
     $ quick_menu = False
@@ -168,6 +172,7 @@ label ch3_C1:
     mom laugh "你能在「帮朋友」的大事面前冷静核实，做得太棒了！"
     scene l3_final_summary
     police serious "临「钱」不乱，先核实再决定，这就是反诈的高手！记住：网友、同学网上借钱，一律电话、当面核实后再说。"
+    police laugh "满分！下次「同学」开口借钱，先想这句顺口溜——「[l3_tip]」"
 
     $ clear_chapter(3, 3)
     $ quick_menu = False
@@ -192,6 +197,7 @@ label ch3_C2:
     mc sad "唉，我不该抱着侥幸心理先转钱的……"
     scene l3_final_summary
     police serious "骗子的套路就是一步步试探你的底线！只要转出第一笔钱，骗子就会得寸进尺。网上借钱不核实，一分钱都不能转！"
+    police serious "这句顺口溜，网上有人借钱先念一遍——「[l3_tip]」"
 
     $ clear_chapter(3, 1)
     $ quick_menu = False
@@ -219,6 +225,7 @@ label ch3_C3:
 
     scene l3_final_summary
     police serious "小朋友一定要记住！盗号冒充熟人借钱，是针对中小学生最常见的诈骗。凡是涉及转账，一定要：一核实（电话、当面）、二报告（家长老师）、三拒绝（陌生收款码）。贪一时「讲义气」，损失的可能是全家的血汗钱！"
+    police serious "同一个坑别栽第二次，记住这句顺口溜——「[l3_tip]」"
 
     $ quick_menu = False
     call screen level_fail(3, l3_tip)

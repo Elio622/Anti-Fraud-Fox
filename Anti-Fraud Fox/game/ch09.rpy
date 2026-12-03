@@ -40,6 +40,7 @@ label ch9_A:
 
     scene bg_bedroom
     police laugh "反应非常快！真警察办案会当面出示证件、做笔录，绝不会电话里要求转账或「配合调查」。陌生电话谈案件，一律先挂断！"
+    police laugh "满分！这句顺口溜，关键时刻能保命——「[l9_tip]」"
 
     $ clear_chapter(9, 3)
     $ quick_menu = False
@@ -76,6 +77,7 @@ label ch9_B1:
 
     scene bg_bedroom
     police laugh "关键一步走对了！凡是让你「保密」「不许告诉家人」的「警察」，百分之百是骗子！反诈专线96110，随时帮您核实！"
+    police laugh "满分！这句顺口溜，关键时刻能保命——「[l9_tip]」"
 
     $ clear_chapter(9, 3)
     $ quick_menu = False
@@ -95,6 +97,7 @@ label ch9_B2:
 
     scene bg_living
     police serious "识破PS通缉令，干得漂亮！记住三个「绝不会」：公检法绝不会电话办案、绝不会发「安全账户」、绝不会让你瞒着家人。"
+    police laugh "挂断得对。这句顺口溜背下来——「[l9_tip]」"
 
     $ clear_chapter(9, 2)
     $ quick_menu = False
@@ -115,6 +118,7 @@ label ch9_B3:
 
     scene bg_bedroom
     police serious "好险！个人信息、银行卡号已经泄露，好在验证码没给出去。「屏幕共享」等于把银行卡摊在骗子眼皮底下，一个验证码都发不得！"
+    police serious "这句顺口溜，专认「真警察」——「[l9_tip]」"
 
     $ clear_chapter(9, 1)
     $ quick_menu = False
@@ -150,6 +154,7 @@ label ch9_C1:
 
     scene bg_bedroom
     police serious "反应出色！「安全账户」是冒充公检法骗局的核心话术——记住：让你转账的「警察」都是骗子，96110才是真正的反诈热线！"
+    police laugh "满分！这句顺口溜，关键时刻能保命——「[l9_tip]」"
 
     $ clear_chapter(9, 3)
     $ quick_menu = False
@@ -170,6 +175,7 @@ label ch9_C2:
 
     scene bg_living
     police serious "卡号、身份证号都会被骗子利用！面对冒充公检法，正确的动作只有一个：挂断电话，拨打96110，告诉家人。侥幸心理要不得！"
+    police serious "这句顺口溜，专认「真警察」——「[l9_tip]」"
 
     $ clear_chapter(9, 1)
     $ quick_menu = False
@@ -190,6 +196,7 @@ label ch9_C3:
 
     scene bg_bedroom
     police serious "小朋友记住！「冒充公检法」是损失最惨重的骗局：假警官、假通缉令、假安全账户，最后用屏幕共享掏空你的银行卡。真警察从不电话办案，96110永远为你核实！"
+    police serious "真警察假警察，一句顺口溜就能分清——「[l9_tip]」"
 
     $ quick_menu = False
     call screen level_fail(9, l9_tip)

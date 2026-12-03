@@ -372,3 +372,47 @@ translate english ch12_A_f00b7f3a:
     # teacher serious "「零门槛」「不用家长知道」的学生贷款，全是陷阱！借三千能滚成一万。记住：缺钱，就跟爸爸妈妈说！"
     teacher serious "\"Zero-threshold\" student loans that \"skip your parents\" are all traps! Borrow 3,000 and it snowballs past 10,000. Remember: if you're short on money, talk to your mom and dad!"
 
+# TODO: Translation updated at 2026-12-03 17:34
+
+# game/ch12.rpy:41
+translate english ch12_A_ee816990:
+
+    # police laugh "满分！这句顺口溜比任何「零门槛」都靠谱——「[l12_tip]」"
+    police laugh "Perfect! This jingle beats any 'zero threshold' offer — \"Minors cannot take loans, zero threshold is all a trap, fees before a loan are fraud — if you need money, talk to your parents!\""
+
+# game/ch12.rpy:77
+translate english ch12_B1_ee816990:
+
+    # police laugh "满分！这句顺口溜比任何「零门槛」都靠谱——「[l12_tip]」"
+    police laugh "Perfect! This jingle beats any 'zero threshold' offer — \"Minors cannot take loans, zero threshold is all a trap, fees before a loan are fraud — if you need money, talk to your parents!\""
+
+# game/ch12.rpy:95
+translate english ch12_B2_127bcd70:
+
+    # police laugh "底线守住了。记住这句顺口溜——「[l12_tip]」"
+    police laugh "You held the line. Remember this jingle — \"Minors cannot take loans, zero threshold is all a trap, fees before a loan are fraud — if you need money, talk to your parents!\""
+
+# game/ch12.rpy:114
+translate english ch12_B3_d7e6c85b:
+
+    # police serious "这句顺口溜，专防「零门槛」——「[l12_tip]」"
+    police serious "This jingle guards against 'zero threshold' — \"Minors cannot take loans, zero threshold is all a trap, fees before a loan are fraud — if you need money, talk to your parents!\""
+
+# game/ch12.rpy:148
+translate english ch12_C1_ee816990:
+
+    # police laugh "满分！这句顺口溜比任何「零门槛」都靠谱——「[l12_tip]」"
+    police laugh "Perfect! This jingle beats any 'zero threshold' offer — \"Minors cannot take loans, zero threshold is all a trap, fees before a loan are fraud — if you need money, talk to your parents!\""
+
+# game/ch12.rpy:167
+translate english ch12_C2_d7e6c85b:
+
+    # police serious "这句顺口溜，专防「零门槛」——「[l12_tip]」"
+    police serious "This jingle guards against 'zero threshold' — \"Minors cannot take loans, zero threshold is all a trap, fees before a loan are fraud — if you need money, talk to your parents!\""
+
+# game/ch12.rpy:188
+translate english ch12_C3_411cb7c3:
+
+    # police serious "缺钱不可怕，忘了这句话才可怕——「[l12_tip]」"
+    police serious "Being short of money is not scary — forgetting this line is — \"Minors cannot take loans, zero threshold is all a trap, fees before a loan are fraud — if you need money, talk to your parents!\""
+

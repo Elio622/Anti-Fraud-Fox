@@ -39,6 +39,7 @@ label ch14_A:
 
     scene bg_living
     police laugh "教科书级别的处理！AI能造假脸、造假声，但造假不了「回拨核实」。记住：涉及转账的视频电话，一律挂断，回拨本人号码确认！"
+    police laugh "满分！这句顺口溜，是给「眼见为实」打的补丁——「[l14_tip]」"
 
     $ clear_chapter(14, 3)
     $ quick_menu = False
@@ -75,6 +76,7 @@ label ch14_B1:
 
     scene bg_bedroom
     police laugh "先核实、再行动，满分！AI换脸骗得了眼睛，骗不了核实。凡是视频、电话里谈到钱的，挂断回拨，一个细节都别放过！"
+    police laugh "满分！这句顺口溜，是给「眼见为实」打的补丁——「[l14_tip]」"
 
     $ clear_chapter(14, 3)
     $ quick_menu = False
@@ -95,6 +97,7 @@ label ch14_B2:
 
     scene bg_living
     police serious "「安全暗号」用得好！假脸能造，假声音能仿，但骗子猜不出你家的秘密约定。建议每个家庭都设一个暗号，专门用来核实身份！"
+    police laugh "核实得对。记住这句顺口溜——「[l14_tip]」"
 
     $ clear_chapter(14, 2)
     $ quick_menu = False
@@ -114,6 +117,7 @@ label ch14_B3:
 
     scene bg_bedroom
     police serious "好险！幸好支付密码没试出来，不然两万块就没了。记住：AI换脸骗局的最后一步永远是「密码」和「转账」，这两道门谁也敲不开！"
+    police serious "这句顺口溜，专破「眼见为实」——「[l14_tip]」"
 
     $ clear_chapter(14, 1)
     $ quick_menu = False
@@ -152,6 +156,7 @@ label ch14_C1:
 
     scene bg_living
     police serious "面对「以假乱真」的视频还能悬崖勒马，了不起！AI换脸再逼真，也怕「挂断回拨」这一招。涉及转账，先核实身份，再谈其他！"
+    police laugh "满分！这句顺口溜，是给「眼见为实」打的补丁——「[l14_tip]」"
 
     $ clear_chapter(14, 3)
     $ quick_menu = False
@@ -171,6 +176,7 @@ label ch14_C2:
 
     scene bg_living
     police serious "「先转一部分」也是上当！AI骗局里，骗子要的不是应急，而是你的全部。被骗的第一时间就该挂断核实，而不是替骗子「凑钱」！"
+    police serious "这句顺口溜，专破「眼见为实」——「[l14_tip]」"
 
     $ clear_chapter(14, 1)
     $ quick_menu = False
@@ -191,6 +197,7 @@ label ch14_C3:
 
     scene bg_bedroom
     police serious "小朋友记住！AI换脸能偷走爸爸的脸和声音，但偷不走「挂断回拨」和「家庭暗号」。视频谈钱必核实，支付密码是底线，守住了，骗局就破产！"
+    police serious "脸能造假、声音能造假，这句话造不了假——「[l14_tip]」"
 
     $ quick_menu = False
     call screen level_fail(14, l14_tip)

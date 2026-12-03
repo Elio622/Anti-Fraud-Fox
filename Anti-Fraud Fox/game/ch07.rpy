@@ -36,6 +36,7 @@ label ch7_A:
     n "阿狐退出了群聊，还截图举报了这条收号广告。"
 
     police laugh "好样的！游戏账号绑着手机号、支付方式，卖号租号等于把「家门钥匙」交给别人。骗子还常用租来的账号实施诈骗、洗钱，账号主人也要担责任！"
+    police laugh "满分！账号是你的家当，这句顺口溜就是那把锁——「[l7_tip]」"
 
     $ clear_chapter(7, 3)
     $ quick_menu = False
@@ -71,6 +72,7 @@ label ch7_B1:
     n "爸爸陪阿狐举报了链接，还帮账号开启了更高级的安全验证。"
 
     police laugh "问家长问得好！游戏账号密码等于账号的「全部钥匙」，任何索要密码的「平台」「客服」，一律是骗子！"
+    police laugh "满分！账号是你的家当，这句顺口溜就是那把锁——「[l7_tip]」"
 
     $ clear_chapter(7, 3)
     $ quick_menu = False
@@ -88,6 +90,7 @@ label ch7_B2:
     n "阿狐不再理会。当晚，群里另一名同学按同款链接填了账号密码，高级号连同所有皮肤瞬间被盗，追悔莫及。"
 
     police serious "你的坚持救了自己！记住：所有「绕开官方」的私下交易链接，都是钓鱼网站。宁可少卖点钱，也绝不交出密码！"
+    police laugh "守住了关键。记住这句顺口溜——「[l7_tip]」"
 
     $ clear_chapter(7, 2)
     $ quick_menu = False
@@ -108,6 +111,7 @@ label ch7_B3:
     n "阿狐立刻退出页面，把事情告诉爸爸。爸爸马上修改了游戏密码、解绑了关联支付，账号保住了。"
 
     police serious "好险！密码已经泄露，好在改得及时。「解冻金」「保证金」是收号骗局的第一刀，再往下就是连环收费。账号密码，永远不给陌生人！"
+    police serious "这句顺口溜，专管账号安全——「[l7_tip]」"
 
     $ clear_chapter(7, 1)
     $ quick_menu = False
@@ -146,6 +150,7 @@ label ch7_C1:
     dad laugh "临「钱」不乱，还知道保留证据，儿子真棒！"
 
     police serious "识破「卖号反被收钱」的把戏，反应很快！记住：凡是让你交钱才能「提现」「解冻」的，都是骗局，交得越多陷得越深！"
+    police laugh "满分！账号是你的家当，这句顺口溜就是那把锁——「[l7_tip]」"
 
     $ clear_chapter(7, 3)
     $ quick_menu = False
@@ -165,6 +170,7 @@ label ch7_C2:
     n "阿狐把事情告诉爸爸。爸爸说这就是连环骗局，之前的钱都打了水漂，好在账号密码马上改掉，没被一锅端。"
 
     police serious "骗子的「解冻进度」永远差最后一截！止损最好的时机，就是识破骗局的那一刻。多交的150元，买了个教训。"
+    police serious "这句顺口溜，专管账号安全——「[l7_tip]」"
 
     $ clear_chapter(7, 1)
     $ quick_menu = False
@@ -186,6 +192,7 @@ label ch7_C3:
     dad normal "吃一堑长一智。账号和钱的事，以后一定先跟爸爸妈妈商量。"
 
     police serious "小朋友记住！「高价收号」骗局两步走：钓鱼链接骗走账号，解冻金骗走存款。账号密码不外传，私下交易不参与，官方渠道才可靠！"
+    police serious "账号交出去就收不回，记住这句顺口溜——「[l7_tip]」"
 
     $ quick_menu = False
     call screen level_fail(7, l7_tip)

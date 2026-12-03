@@ -392,3 +392,47 @@ translate english strings:
     old "为了600元佣金，垫付全部2000元"
     new "For the 600-yuan commission, advance all 2,000"
 
+# TODO: Translation updated at 2026-12-03 17:34
+
+# game/ch11.rpy:41
+translate english ch11_A_80947440:
+
+    # police laugh "满分！这句顺口溜专防「动动手指就赚钱」——「[l11_tip]」"
+    police laugh "Perfect! This jingle blocks 'easy money with your fingers' — \"Fake-order jobs are traps — sweet rewards first, then the harvest; never touch a task that needs your own money; saving is the safe way!\""
+
+# game/ch11.rpy:77
+translate english ch11_B1_80947440:
+
+    # police laugh "满分！这句顺口溜专防「动动手指就赚钱」——「[l11_tip]」"
+    police laugh "Perfect! This jingle blocks 'easy money with your fingers' — \"Fake-order jobs are traps — sweet rewards first, then the harvest; never touch a task that needs your own money; saving is the safe way!\""
+
+# game/ch11.rpy:96
+translate english ch11_B2_e8e0b672:
+
+    # police laugh "收手及时。记住这句顺口溜——「[l11_tip]」"
+    police laugh "Good that you stopped. Remember this jingle — \"Fake-order jobs are traps — sweet rewards first, then the harvest; never touch a task that needs your own money; saving is the safe way!\""
+
+# game/ch11.rpy:116
+translate english ch11_B3_e8f96042:
+
+    # police serious "这句顺口溜，专防「垫资兼职」——「[l11_tip]」"
+    police serious "This jingle guards against 'pay-first jobs' — \"Fake-order jobs are traps — sweet rewards first, then the harvest; never touch a task that needs your own money; saving is the safe way!\""
+
+# game/ch11.rpy:150
+translate english ch11_C1_80947440:
+
+    # police laugh "满分！这句顺口溜专防「动动手指就赚钱」——「[l11_tip]」"
+    police laugh "Perfect! This jingle blocks 'easy money with your fingers' — \"Fake-order jobs are traps — sweet rewards first, then the harvest; never touch a task that needs your own money; saving is the safe way!\""
+
+# game/ch11.rpy:170
+translate english ch11_C2_e8f96042:
+
+    # police serious "这句顺口溜，专防「垫资兼职」——「[l11_tip]」"
+    police serious "This jingle guards against 'pay-first jobs' — \"Fake-order jobs are traps — sweet rewards first, then the harvest; never touch a task that needs your own money; saving is the safe way!\""
+
+# game/ch11.rpy:192
+translate english ch11_C3_f9f776eb:
+
+    # police serious "这句顺口溜，是拿真金白银换来的——「[l11_tip]」"
+    police serious "This jingle was paid for with real money — \"Fake-order jobs are traps — sweet rewards first, then the harvest; never touch a task that needs your own money; saving is the safe way!\""
+

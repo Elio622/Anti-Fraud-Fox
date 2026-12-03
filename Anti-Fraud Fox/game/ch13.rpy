@@ -39,6 +39,7 @@ label ch13_A:
 
     scene bg_living
     police laugh "反应满分！游戏里的「幸运弹窗」是钓鱼广告，专门收集个人信息、骗取「手续费」。记住：没参加过的抽奖，永远不可能中奖！"
+    police laugh "满分！这句顺口溜专治「你中奖了」——「[l13_tip]」"
 
     $ clear_chapter(13, 3)
     $ quick_menu = False
@@ -75,6 +76,7 @@ label ch13_B1:
 
     scene bg_bedroom
     police laugh "带着证据问家长，做得漂亮！记住：所有「中奖名单」「兑奖凭证」都可以PS，唯一做不了假的，是「没参加过的抽奖不会中奖」！"
+    police laugh "满分！这句顺口溜专治「你中奖了」——「[l13_tip]」"
 
     $ clear_chapter(13, 3)
     $ quick_menu = False
@@ -93,6 +95,7 @@ label ch13_B2:
 
     scene bg_living
     police serious "不为「大奖」动摇，守住了信息和钱包！「弃奖恐吓」是骗子的最后通牒，识破了它，骗局就演不下去了。"
+    police laugh "没被大奖晃花眼。记住这句顺口溜——「[l13_tip]」"
 
     $ clear_chapter(13, 2)
     $ quick_menu = False
@@ -113,6 +116,7 @@ label ch13_B3:
 
     scene bg_living
     police serious "好险！姓名、身份证号、手机号已经打包泄露给骗子，后续可能收到各种「精准诈骗」。没交钱算万幸，信息防线一定要筑牢！"
+    police serious "这句顺口溜，下次弹窗跳出来就念它——「[l13_tip]」"
 
     $ clear_chapter(13, 1)
     $ quick_menu = False
@@ -148,6 +152,7 @@ label ch13_C1:
 
     scene bg_living
     police serious "「中奖纳税」的常识掌握得非常扎实！记住：所有让你先垫付税费、公证费的中奖，全是诈骗。骗子的每一步收费，都是为了掏空你的钱包！"
+    police laugh "满分！这句顺口溜专治「你中奖了」——「[l13_tip]」"
 
     $ clear_chapter(13, 3)
     $ quick_menu = False
@@ -167,6 +172,7 @@ label ch13_C2:
 
     scene bg_living
     police serious "骗子的收费名目会一直「变身」：公证费、税款、手续费……只要你在乎「已付的钱」，就会一直被牵着走。及时止损，才是保住钱包的唯一办法！"
+    police serious "这句顺口溜，下次弹窗跳出来就念它——「[l13_tip]」"
 
     $ clear_chapter(13, 1)
     $ quick_menu = False
@@ -187,6 +193,7 @@ label ch13_C3:
 
     scene bg_bedroom
     police serious "小朋友记住！「虚假中奖」三部曲：假弹窗、假名单、连环收费。没参加过的抽奖不会中奖，中奖先交钱必是诈骗，弹窗链接一律不理！"
+    police serious "下次弹窗再跳出来，先想想这句顺口溜——「[l13_tip]」"
 
     $ quick_menu = False
     call screen level_fail(13, l13_tip)

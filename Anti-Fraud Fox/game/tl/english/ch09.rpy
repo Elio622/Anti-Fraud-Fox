@@ -384,3 +384,47 @@ translate english strings:
 translate english strings:
     old "李警官"
     new "Officer Li"
+# TODO: Translation updated at 2026-12-03 17:34
+
+# game/ch09.rpy:43
+translate english ch9_A_24a24cd8:
+
+    # police laugh "满分！这句顺口溜，关键时刻能保命——「[l9_tip]」"
+    police laugh "Perfect! This jingle can save your life one day — \"Police never run a case over the phone, safe accounts are a lie, no warrant is served online — call 96110 and ask!\""
+
+# game/ch09.rpy:80
+translate english ch9_B1_24a24cd8:
+
+    # police laugh "满分！这句顺口溜，关键时刻能保命——「[l9_tip]」"
+    police laugh "Perfect! This jingle can save your life one day — \"Police never run a case over the phone, safe accounts are a lie, no warrant is served online — call 96110 and ask!\""
+
+# game/ch09.rpy:100
+translate english ch9_B2_5d9fe3f2:
+
+    # police laugh "挂断得对。这句顺口溜背下来——「[l9_tip]」"
+    police laugh "Right to hang up. Memorize this jingle — \"Police never run a case over the phone, safe accounts are a lie, no warrant is served online — call 96110 and ask!\""
+
+# game/ch09.rpy:121
+translate english ch9_B3_77abec5c:
+
+    # police serious "这句顺口溜，专认「真警察」——「[l9_tip]」"
+    police serious "This jingle tells a real officer from a fake one — \"Police never run a case over the phone, safe accounts are a lie, no warrant is served online — call 96110 and ask!\""
+
+# game/ch09.rpy:157
+translate english ch9_C1_24a24cd8:
+
+    # police laugh "满分！这句顺口溜，关键时刻能保命——「[l9_tip]」"
+    police laugh "Perfect! This jingle can save your life one day — \"Police never run a case over the phone, safe accounts are a lie, no warrant is served online — call 96110 and ask!\""
+
+# game/ch09.rpy:178
+translate english ch9_C2_77abec5c:
+
+    # police serious "这句顺口溜，专认「真警察」——「[l9_tip]」"
+    police serious "This jingle tells a real officer from a fake one — \"Police never run a case over the phone, safe accounts are a lie, no warrant is served online — call 96110 and ask!\""
+
+# game/ch09.rpy:199
+translate english ch9_C3_e42b4d05:
+
+    # police serious "真警察假警察，一句顺口溜就能分清——「[l9_tip]」"
+    police serious "Real cop or fake cop — one jingle sorts them out — \"Police never run a case over the phone, safe accounts are a lie, no warrant is served online — call 96110 and ask!\""
+
