@@ -1039,8 +1039,8 @@ translate english strings:
     new "The more \"accurate\" the info, the warier I get — set it aside, call the real teacher on my own saved number"
 
     # game/ch15.rpy:65
-    old "期中名次都说对了，肯定是真的——先领礼包，再交资料费"
-    new "He got my midterm rank right, so it must be real — claim the pack, then pay the fee"
+    old "期末名次都说对了，肯定是真的——先领礼包，再交资料费"
+    new "He got my final-exam rank right, so it must be real — claim the pack, then pay the fee"
 
     # game/ch15.rpy:124
     old "不转账也不撕破脸，先拖住：「我考虑一下，4点半前答复您」"

@@ -1434,16 +1434,18 @@ screen quick_menu():
 
     zorder 100
 
-    hbox:
-        style_prefix "quick"
+    if quick_menu:
 
-        xalign 0.5
-        yalign 1.0
+        hbox:
+            style_prefix "quick"
 
-        textbutton _("回退") action Rollback()
-        textbutton _("快进") action Skip() alternate Skip(fast=True, confirm=True)
-        textbutton _("自动") action Preference("auto-forward", "toggle")
-        textbutton _("菜单") action ShowMenu()
+            xalign 0.5
+            yalign 1.0
+
+            textbutton _("回退") action Rollback()
+            textbutton _("快进") action Skip() alternate Skip(fast=True, confirm=True)
+            textbutton _("自动") action Preference("auto-forward", "toggle")
+            textbutton _("菜单") action ShowMenu()
 
 
 style window:
@@ -1567,7 +1569,7 @@ screen level_select():
                     vbox:
                         xalign 0.5
                         yalign 0.5
-                        text "第 [i] 关":
+                        text _("第 [i] 关"):
                             xalign 0.5
                             size 23
                             color "#8a8a8a"

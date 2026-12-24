@@ -344,33 +344,53 @@ translate english strings:
 
     # game/screens.rpy:761
     old "语言"
-    new "语言"
+    new "Language"
 
     # game/screens.rpy:1512
     old "选择关卡"
-    new "选择关卡"
+    new "Select Level"
 
     # game/screens.rpy:1519
     old "已解锁至第 [persistent.unlocked] 关 · 通关越多星级越高"
-    new "已解锁至第 [persistent.unlocked] 关 · 通关越多星级越高"
+    new "Unlocked up to Level [persistent.unlocked] · Clear more for higher stars"
 
     # game/screens.rpy:1545
     old "第 [i] 关"
-    new "第 [i] 关"
+    new "Level [i]"
 
     # game/screens.rpy:1574
     old "未解锁"
-    new "未解锁"
+    new "Locked"
 
     # game/screens.rpy:1579
     old "返回主菜单"
-    new "返回主菜单"
+    new "Main Menu"
 
     # game/screens.rpy:1599
     old "返回选关"
-    new "返回选关"
+    new "Level Select"
 
     # game/screens.rpy:1619
     old "重新挑战"
-    new "重新挑战"
+    new "Retry"
+
+
+## English layout adjustments (prevent overflow for longer English UI & dialogue)
+
+translate english style menu_button_small:
+    xsize 210
+
+translate english style menu_button_small_text:
+    size 28
+
+translate english style say_dialogue:
+    xsize 920
+    ypos 42
+    size 19
+
+translate english style choice_button:
+    xsize 1040
+
+translate english style choice_button_text:
+    size 19
 

@@ -76,7 +76,6 @@ image l2_forward_req = Transform("images/l2_forward_req.png", xsize=1280, ysize=
 ## 关卡3 剧情插图（冒充同学诈骗）
 image l3_chat_msg = Transform("images/l3_chat_msg.png", xsize=1280, ysize=720)
 image l3_rabbit_800 = Transform("images/l3_rabbit_800.png", xsize=1280, ysize=720)
-image l3_qrcode_pay = Transform("images/l3_qrcode_pay.png", xsize=1280, ysize=720)
 image l3_payment_confirm = Transform("images/l3_payment_confirm.png", xsize=1280, ysize=720)
 image l3_payment_confirm_100 = Transform("images/l3_payment_confirm_100.png", xsize=1280, ysize=720)
 image l3_phone_verify = Transform("images/l3_phone_verify.png", xsize=1280, ysize=720)
@@ -152,6 +151,12 @@ image l8_activate = Transform("images/l8_07_activate.png", xsize=1280, ysize=720
 image l8_partial100 = Transform("images/l8_08_partial100.png", xsize=1280, ysize=720)
 image l8_fees650 = Transform("images/l8_09_fees650.png", xsize=1280, ysize=720)
 image l8_blocked = Transform("images/l8_10_blocked.png", xsize=1280, ysize=720)
+
+## 关卡15 剧情插图（终局五幕）
+## 源图约 1.78:1 与 1.79:1，缩放到 1280×720 后形变在 1% 以内，肉眼不可见。
+image l15_01_morning = Transform("images/l15_01_morning.png", xsize=1280, ysize=720)
+image l15_02_double = Transform("images/l15_02_double.jpg", xsize=1280, ysize=720)
+image l15_03_video = Transform("images/l15_03_video.png", xsize=1280, ysize=720)
 
 
 ## 角色立绘（共用 side 标签，show 时自动替换上一个角色）
@@ -248,6 +253,8 @@ init python:
 init python:
     if persistent.unlocked is None:
         persistent.unlocked = 1
+    else:
+        persistent.unlocked = min(max(int(persistent.unlocked), 1), len(CHAPTER_NAMES))
     if persistent.stars is None:
         persistent.stars = {}
     # 早期版本为 5 星制，旧存档可能存了 5 星；统一把星级修正到 3 星以内
@@ -257,7 +264,8 @@ init python:
 ## 通关记录函数：通关本关并记录最佳星级
 init python:
     def clear_chapter(ch, stars):
-        if persistent.unlocked <= ch:
+        max_ch = len(CHAPTER_NAMES)
+        if persistent.unlocked <= ch and ch < max_ch:
             persistent.unlocked = ch + 1
         d = dict(persistent.stars)
         key = str(ch)
