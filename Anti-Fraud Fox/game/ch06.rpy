@@ -8,9 +8,9 @@ define l6_tip = "粉丝福利套路深，扫码抽奖要当心，身份证脸不
 label ch6:
 
     # === 前置剧情 ===
-    scene l6_anniversary_night
+    scene l6_anniversary_night with scene_fade
     n "周五晚上，阿狐最喜欢的动画片周年庆，官方粉丝群炸开了锅。"
-    scene l6_fake_giveaway
+    scene l6_fake_giveaway with scene_dissolve
     n "一个头像是动画明星、昵称「官方福利君」的账号，在群里发起了「生日福利抽奖」。"
     fraud laugh "周年庆福利来啦！扫码进抽奖群，免费抽签名周边、限量手办、生日会门票，100%%中奖，仅限今天！"
     think laugh "签名手办！官方发的福利，不抽白不抽！"
@@ -33,7 +33,7 @@ label ch6_A:
     n "阿狐盯着「扫码进群」四个字，突然想起老师反诈课上的提醒。"
     think serious "老师说过，明星官方活动只会在官方账号和官方平台发布，群里突然冒出来的「官方福利」，多半是假的！"
     mc serious "真官方不会在粉丝群里拉人扫码抽奖，这个「福利君」是假冒的！"
-    scene l6_exit_and_report
+    scene l6_exit_and_report with scene_dissolve
     n "阿狐不仅退出群聊，还截图举报了该账号，提醒群里的小粉丝们别上当。"
     n "没过两天，群里真的有同学中了这种假抽奖的招，交了「邮费」却被拉黑。"
 
@@ -50,12 +50,12 @@ label ch6_A:
 
 # ============ 分支B：好奇试探 · 进入第二轮 ============
 label ch6_B:
-    scene l6_question_qr
+    scene l6_question_qr with scene_dissolve
     mc confused "官方抽奖不是在官方APP里吗？为什么要扫码加群呀？"
     fraud laugh "这次福利太火爆，官方APP抢不到，所以开设了「内部抽奖群」！你是第38位幸运粉丝，概率超高哦！"
-    scene l6_fake_proof
+    scene l6_fake_proof with scene_dissolve
     n "对方发来几张「粉丝中奖晒单」和仿官方的「活动海报」，看着像模像样。"
-    scene l6_identity_request
+    scene l6_identity_request with scene_dissolve
     fraud serious "登记抽奖资格需要：家长手机号、身份证号，再扫脸认证，防止黄牛冒领。信息绝对保密！"
 
     menu:
@@ -69,7 +69,7 @@ label ch6_B:
 
 # B1：求助家长 · 满分
 label ch6_B1:
-    scene l6_ask_mom
+    scene l6_ask_mom with scene_dissolve
     n "阿狐心里拿不准，拿着手机走到客厅找妈妈。"
     think worried "虽然好想要手办，但「扫脸认证」听起来有点吓人，还是先问问妈妈。"
     mc worried "妈妈，粉丝群有人办抽奖，要家长的手机号和身份证号，还要扫脸，是真的吗？"
@@ -89,7 +89,7 @@ label ch6_B1:
 
 # B2：拒绝提供信息 · 及时止损（2星）
 label ch6_B2:
-    scene l6_refuse_identity
+    scene l6_refuse_identity with scene_dissolve
     mc serious "抽个奖而已，凭什么要身份证号还要扫脸？这个我不参与。"
     fraud serious "不登记就等于放弃资格！多少人排队想要名额呢，错过今天就没有了！"
     think serious "越是不让犹豫、催得越紧的，越可疑。不填就是不填！"
@@ -108,13 +108,13 @@ label ch6_B2:
 
 # B3：登记信息 · 轻微泄露（1星）
 label ch6_B3:
-    scene l6_submit_information
+    scene l6_submit_information with scene_dissolve
     n "为了心爱的手办，阿狐按对方要求填了妈妈的手机号和自己的身份证号。"
-    scene l6_authentication_fee
+    scene l6_authentication_fee with scene_dissolve
     n "刚提交，对方又发来消息：扫脸认证失败，需缴纳30元「人工认证费」重新审核。"
     think serious "等等……怎么又冒出认证费？老师说过，抽奖要交钱就是诈骗！"
     mc serious "我不交钱了，你们是骗子！"
-    scene l6_ask_mom
+    scene l6_ask_mom with scene_dissolve
     n "阿狐立刻告诉妈妈。妈妈马上修改了手机号关联的账户密码，并叮嘱身份证信息泄露可不是小事。"
 
     # 延续“向妈妈求助”分镜，承接警察总结
@@ -130,10 +130,10 @@ label ch6_B3:
 
 # ============ 分支C：主动上钩 · 进入第三轮 ============
 label ch6_C:
-    scene l6_enter_lottery_group
+    scene l6_enter_lottery_group with scene_dissolve
     n "阿狐扫码进了「抽奖群」，满心期待。"
     think laugh "限量手办，我来了！"
-    scene l6_fake_winner
+    scene l6_fake_winner with scene_dissolve
     fraud laugh "恭喜！系统显示你中了三等奖：签名手办一套！价值588元哦！"
     fraud serious "领取只需支付88元「粉丝会费+保价邮费」，付完48小时内发货！"
 
@@ -148,11 +148,11 @@ label ch6_C:
 
 # C1：临危醒悟 · 逆风翻盘（3星）
 label ch6_C1:
-    scene l6_stop_before_payment
+    scene l6_stop_before_payment with scene_dissolve
     n "手指悬在付款按钮上方，阿狐心里突然咯噔一下。"
     think serious "不对！免费抽奖，怎么领奖反而要我交钱？老师说过，先交钱的奖全是坑！"
     mc serious "手办我不要了！假冒官方骗粉丝的钱，我要举报你！"
-    scene l6_exit_and_report
+    scene l6_exit_and_report with scene_dissolve
     n "阿狐退出群聊、举报账号，还把骗局的截图发进班级群，提醒同学们别上当。"
     n "老师特意在班会上表扬了他。"
 
@@ -169,13 +169,13 @@ label ch6_C1:
 
 # C2：侥幸试探 · 轻微受害（1星）
 label ch6_C2:
-    scene l6_fake_winner
+    scene l6_fake_winner with scene_dissolve
     n "阿狐舍不得到手的「手办」，决定先付88元邮费。"
     think laugh "88元换588元的手办，值！"
-    scene l6_customs_fee_trap
+    scene l6_customs_fee_trap with scene_dissolve
     n "付款成功，对方却又发来消息：手办是海外限量版，需再缴150元「清关费」，否则包裹销毁。"
     mc confused "又来一项收费？这手办到底还发不发货？"
-    scene l6_ask_mom
+    scene l6_ask_mom with scene_dissolve
     n "阿狐把事情告诉妈妈，妈妈判断这是连环收费骗局，88元已无法追回，账号也注销拉黑了。"
 
     # 延续“向妈妈求助”分镜，承接警察总结
@@ -191,12 +191,13 @@ label ch6_C2:
 
 # C3：完全轻信 · 标准被骗结局
 label ch6_C3:
-    scene l6_customs_fee_trap
+    scene l6_customs_fee_trap with scene_dissolve
     n "阿狐怕手办「飞了」，先付88元会费邮费，又付150元「清关费」，接着按对方要求交了200元「未成年认证解冻金」……"
-    scene l6_blocked_after_payments
+    scene l6_blocked_after_payments with shock_flash
+    with vpunch
     n "三天过去，手办毫无音讯。阿狐再去问，聊天框只剩刺眼的红色感叹号——他被拉黑，「抽奖群」也解散了。"
     mc sad "我的零花钱……全喂了骗子……"
-    scene l6_mom_comfort
+    scene l6_mom_comfort with scene_dissolve
     n "阿狐哭着向妈妈坦白，妈妈安慰他后立刻报警。"
     mom normal "手办以后还能攒钱买，教训记住了就好。真官方活动不收费，收费的「福利」都是骗局。"
 

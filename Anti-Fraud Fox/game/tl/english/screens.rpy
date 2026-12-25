@@ -374,6 +374,27 @@ translate english strings:
     old "重新挑战"
     new "Retry"
 
+    old "进度"
+    new "Progress"
+
+    old "重置进度"
+    new "Reset Progress"
+
+    old "确定要重置所有关卡解锁与星级记录吗？\n此操作无法撤销。"
+    new "Reset all unlocked levels and star records?\nThis cannot be undone."
+
+    old "进度已重置"
+    new "Progress has been reset."
+
+    old "已开启演示模式：全部 15 关已开放（不改写存档）"
+    new "Demo Mode ON: All 15 levels unlocked (saves unchanged)"
+
+    old "已关闭演示模式"
+    new "Demo Mode OFF"
+
+    old "演示模式已开启 · 全部 15 关已开放（不改写存档）"
+    new "Demo Mode Active · All 15 levels unlocked (saves unchanged)"
+
 
 ## English layout adjustments (prevent overflow for longer English UI & dialogue)
 

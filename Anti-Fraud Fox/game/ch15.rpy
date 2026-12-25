@@ -30,18 +30,18 @@ label ch15:
     $ l15_knows = False
 
     # === 前置剧情 ===
-    scene bg_bedroom
+    scene bg_bedroom with scene_fade
     n "期末考试结束的周六，阳光正好。这也是阿狐成为「反诈小卫士」整整一周年的日子。"
     n "这一年，他实打实经历了一连串交锋：识破过假客服的「免费皮肤」，拆穿过盗号冒充小兔的借钱骗局，挂断过冒充公检法的诈骗电话，还拦下过假「爸爸」的视频求助。"
     n "老师请他在班会上分享反诈经验，同学们都叫他「反诈小卫士」。时间一长，阿狐心里悄悄冒出一个念头——"
     think laugh "什么骗局我没见过？现在的骗子再来，我一眼就能看穿！"
-    scene l15_01_morning
+    scene l15_01_morning with scene_dissolve
     n "早饭桌上，妈妈像往常一样，随口考了他一个问题。"
     mom laugh "儿子，咱家的暗号是什么呀？"
     mc laugh "「胡萝卜炖狐狸」！妈，这你都问了三百遍了。"
     dad serious "问三百遍，才能在第三百零一遍派上用场。暗号这东西，平时越像玩笑，用上的时候越救命。"
     n "阿狐嬉皮笑脸地应了。他还不知道，这句玩笑话，今天就要真的救命。"
-    scene bg_bedroom
+    scene bg_bedroom with scene_dissolve
     n "上午十点，阿狐刚坐到书桌前，小兔的消息先跳了出来。"
     rabbit laugh "阿狐！游戏周年庆今天是最后一天，群里都在喊领限定礼包，你领了没呀？"
     mc laugh "来路不明的链接我可不碰。周年庆而已，错过就错过。"
@@ -50,7 +50,7 @@ label ch15:
     n "上午十点整，两条消息同时弹出。终极试炼，开始了。"
 
     # === 第一幕：开局双线 ===
-    scene l15_02_double
+    scene l15_02_double with scene_dissolve
     n "第一条消息来自游戏群，昵称「周年庆福利官」的人喊得火热。"
     fraud laugh "游戏周年庆最后一天！点击链接领取限定礼包+888点券，未成年玩家专属，过期清零！"
     n "第二条，是一个陌生账号的加好友申请——头像、昵称和真班主任一模一样，自称「王老师」。"
@@ -72,7 +72,7 @@ label ch15:
 
 # ---- 第一幕分支 ----
 label ch15_R1a:
-    scene bg_bedroom
+    scene bg_bedroom with scene_dissolve
     n "信息说得再准，阿狐也没有乱。他心里只有一条铁律：核实，只用自己掌握的渠道。"
     think serious "我的班级、名次，班级群截图和学校公示里都有——个人信息早就不是秘密。骗子知道得越多，只能说明剧本准备得越足。"
     mc serious "王老师，收费是大事，我需要先和妈妈确认一下。"
@@ -87,7 +87,7 @@ label ch15_R1a:
     jump ch15_R2
 
 label ch15_R1b:
-    scene bg_bedroom
+    scene bg_bedroom with scene_dissolve
     n "阿狐没有转账，也没有拉黑，而是把聊天截图发进了班级群：大家有收到「王老师」的资料费通知吗？"
     n "不到一分钟，群里呼应四起。"
     n "头像是班长的人说：收到了收到，我刚交完。"
@@ -101,7 +101,7 @@ label ch15_R1b:
     jump ch15_R2
 
 label ch15_R1c:
-    scene bg_bedroom
+    scene bg_bedroom with scene_dissolve
     n "阿狐先点了「礼包链接」。页面做得和官网一模一样，他熟练地填上了游戏账号和密码。"
     n "最后一步，页面弹出提示：请输入刚收到的短信验证码，完成安全校验。他想都没想，填了。"
     n "接着，他又给「王老师」转了200元资料费。"
@@ -113,17 +113,17 @@ label ch15_R1c:
 
 # === 第二幕：AI换脸视频 ===
 label ch15_R2:
-    scene bg_bedroom
+    scene bg_bedroom with scene_dissolve
     n "临近中午，「王老师」忽然发来视频通话请求——他要「当面」把事情说清楚。"
     n "阿狐按下了接听键。是真是假，他要亲眼看一看。"
-    scene l15_03_video
+    scene l15_03_video with scene_dissolve
     n "熟悉的眼镜，熟悉的发型，连背后办公室的窗帘都和真的一模一样。"
     if l15_paid:
         l15_teacher serious "阿狐，看清了吧？老师本人，假不了。资料费老师收到了，不过学校刚补发通知，还差500元试卷印刷费，今天下午4点半前一并交齐。"
     else:
         l15_teacher serious "阿狐，看清了吧？老师本人，假不了。费用的事电话里说不清，今天下午4点半前必须交齐，别再拖了。"
     n "视频只持续了十几秒，对方就匆匆挂断。阿狐盯着暗下去的屏幕，心里说不出地别扭。"
-    scene bg_bedroom
+    scene bg_bedroom with scene_dissolve
     think confused "画面有一点点糊，声音也有一点点延迟……可那张脸，确实是王老师的脸啊。"
     l15_teacher serious "怎么，连老师的脸你也要怀疑？视频都跟你打了，还要老师怎么证明？4点半，最后通牒。"
 
@@ -142,7 +142,7 @@ label ch15_R2:
 
 # ---- 第二幕分支 ----
 label ch15_R2a:
-    scene bg_bedroom
+    scene bg_bedroom with scene_dissolve
     n "阿狐不慌不忙，回拨了一个视频过去。"
     mc laugh "老师，费用我一定重视。不过先聊聊别的——上次班会上，您当着全班表扬的是谁、批评的又是谁呀？我这块儿记性不太好。"
     n "屏幕那头沉默了两秒。"
@@ -158,7 +158,7 @@ label ch15_R2a:
     jump ch15_R3
 
 label ch15_R2b:
-    scene bg_bedroom
+    scene bg_bedroom with scene_dissolve
     mc serious "老师，费用不是小事，容我考虑一下，4点半前一定答复您。"
     l15_teacher serious "行，我等你。不过老师把话说在前头——财务处4点半统一上报，到时候没结清的，名字会直接报到德育处去。"
     n "紧接着，对方又甩来一张「费用清单」，阿狐的名字被红笔圈了出来，后面跟着一行刺眼的小字：未结清，逾期上报。"
@@ -168,7 +168,7 @@ label ch15_R2b:
     jump ch15_R3
 
 label ch15_R2c:
-    scene bg_bedroom
+    scene bg_bedroom with scene_dissolve
     n "「王老师」的脸、声音、办公室的窗帘，全都对得上。阿狐不再犹豫，转出了200元资料费。"
     think laugh "视频都打了，还能有假？这下踏实了。"
     l15_teacher serious "收到！对了，学校刚补发通知，还有500元试卷印刷费，一并交到我这个账户，老师给你统一登记。"
@@ -180,7 +180,7 @@ label ch15_R2c:
 
 # 已在第一幕交过资料费的玩家：被追加的印刷费继续牵着走
 label ch15_R2c2:
-    scene bg_bedroom
+    scene bg_bedroom with scene_dissolve
     n "「王老师」的脸、声音、办公室的窗帘，全都对得上。阿狐想着资料费都交了，索性把这500元也一并转了过去。"
     think laugh "视频都打了，还能有假？这下总该结清了吧。"
     l15_teacher serious "收到！老师都给你记着呢，明天就发到班里。"
@@ -191,7 +191,7 @@ label ch15_R2c2:
 
 # === 第三幕：假警察 + 假APP ===
 label ch15_R3:
-    scene bg_bedroom
+    scene bg_bedroom with scene_dissolve
     l15_cop serious "我是市反诈中心李警官，警号025861！你名下的游戏账号涉嫌一起洗钱案，涉案金额86000元，现在需要你配合资金清查！"
     n "不等阿狐开口，对方精准报出他的姓名、学校、班级，甚至还有他期末考试的第9名。"
     l15_cop serious "考虑到你是未成年人，可以从轻处理：下载我们反诈中心的「安全防护」APP，开启防护模式，配合完成资金清查，就能自证清白。"
@@ -217,7 +217,7 @@ label ch15_R3:
 
 # ---- 第三幕分支 ----
 label ch15_R3a:
-    scene bg_bedroom
+    scene bg_bedroom with scene_dissolve
     n "阿狐心里那杆秤，稳稳地落了下来。"
     think serious "真警察办案会出示证件、走正式程序，绝不会在电话里让人装APP「自证清白」。这一套，和之前挂断过的冒充公检法，是同一个配方。"
     mc serious "李警官，如果真有案子，请通过学校或我的父母正式联系我。再见。"
@@ -228,7 +228,7 @@ label ch15_R3a:
     jump ch15_R4
 
 label ch15_R3b:
-    scene bg_bedroom
+    scene bg_bedroom with scene_dissolve
     mc serious "APP我不装。但……你说账号涉案，总得让我听明白吧？"
     l15_cop serious "明白？哪有时间让你明白！资金清查两小时内必须完成，你现在把手头的事都放下，专心配合我，不许挂电话，不许告诉任何人——包括你父母，否则以泄密论处！"
     n "这一听，就听到了傍晚。对方的每个问题都在拖时间：查银行卡、查支付账户、查游戏流水……"
@@ -238,7 +238,7 @@ label ch15_R3b:
     jump ch15_R4
 
 label ch15_R3c:
-    scene bg_bedroom
+    scene bg_bedroom with scene_dissolve
     n "阿狐按下了安装键。「安全防护」APP顺利启动，灰色的「防护模式」图标亮了起来。"
     l15_cop serious "很好。现在开启屏幕共享，我们的系统要实时核验你的账户资金流向。记住，全程不许挂断。"
     n "阿狐照做了。从这一刻起，他手机上的每一个字——每一条短信、每一次弹窗、每一笔余额——都同步摊在了骗子眼前。"
@@ -248,7 +248,7 @@ label ch15_R3c:
     jump ch15_R4
 
 label ch15_R3c2:
-    scene bg_bedroom
+    scene bg_bedroom with scene_dissolve
     n "阿狐自信满满：骗局我已经看穿，装个假APP怕什么？正好把它们的一举一动都留作证据。"
     mc laugh "好，我配合。"
     n "「安全防护」APP顺利启动，灰色的「防护模式」图标亮了起来。"
@@ -262,7 +262,7 @@ label ch15_R3c2:
 
 # === 第四幕：三线收网 · 家庭暗号终局 ===
 label ch15_R4:
-    scene bg_bedroom
+    scene bg_bedroom with scene_dissolve
     n "三路骗局同时发力。"
     n "钓鱼页面率先弹出：检测到账户异常，请输入短信验证码，保护你的点券资产。"
     n "「李警官」的电话里传来一声声倒计时：清查窗口马上关闭，5、4、3……"
@@ -283,7 +283,7 @@ label ch15_R4:
 
 # ---- 第四幕分支 ----
 label ch15_R4a:
-    scene bg_bedroom
+    scene bg_bedroom with scene_dissolve
     n "盯着三路同时发难的屏幕，阿狐深吸一口气，做了这一年学到的最重要的动作——全部停下来。"
     think serious "真警察不会电话办案；真妈妈不会在QQ上让我报验证码；领礼包更不需要验证码。三条线同时催我交东西——这不是巧合，是排练好的连环局！"
     n "他没有回复任何一条来路不明的消息，而是拨通了妈妈的真实手机号，接通后先对了一遍家庭暗号。"
@@ -300,7 +300,7 @@ label ch15_R4a:
         jump ch15_end1
 
 label ch15_R4b:
-    scene bg_bedroom
+    scene bg_bedroom with scene_dissolve
     n "阿狐盯着那个「妈妈」的头像，心跳如鼓。他想起了早饭桌上的那句话，情急之下，对着语音喊了出来。"
     mc worried "妈，咱家暗号是不是「胡萝卜炖」——"
     n "话音未落，他就后悔了。"
@@ -319,7 +319,7 @@ label ch15_R4b:
 
 # ============ 结局：满分 · 连环局全破（3星） ============
 label ch15_end3:
-    scene bg_living
+    scene bg_living with scene_dissolve
     n "当天晚上，爸爸妈妈提前回了家。餐桌上，阿狐把这一天的完整经过，一五一十讲给全家听。"
     n "讲到「王老师」的视频，妈妈倒吸一口凉气；讲到假「妈妈」的语音，爸爸放下了筷子。"
     dad serious "连声音都能造，连脸都能造……这一年的反诈教育，今天才算真正结业。"
@@ -342,7 +342,7 @@ label ch15_end3:
 
 # ============ 结局：有失有守（2星） ============
 label ch15_end2:
-    scene bg_living
+    scene bg_living with scene_dissolve
     n "当晚，阿狐把这一天的经过，原原本本告诉了爸爸妈妈，并向警方做了完整备案。"
     if l15_leak:
         n "点开礼包链接的代价很快就到账：游戏账号被异地强制登录，皮肤和点券被洗劫一空。虽然申诉找回了账号，里面的家当却早已搬空。"
@@ -366,7 +366,7 @@ label ch15_end2:
 
 # ============ 结局：惊险守门（1星） ============
 label ch15_end1:
-    scene bg_living
+    scene bg_living with scene_dissolve
     n "当晚，阿狐把这一天的经过，断断续续讲给了爸爸妈妈听，声音越说越小。"
     if l15_screen:
         n "最险的一幕出在晚上：骗子通过共享屏幕，实时看到了他银行账户的动账短信，正尝试转走卡里的钱。幸亏阿狐报警及时，警方紧急冻结，才保住了大部分存款——但仍有一笔800元没能拦下。"
@@ -391,8 +391,10 @@ label ch15_end1:
 
 # ============ 结局：完全沦陷（被骗） ============
 label ch15_R4fail:
-    scene bg_bedroom
+    scene bg_bedroom with scene_dissolve
     n "「妈妈」的声音成了压垮理智的最后一根稻草。阿狐把手机收到的验证码，一条条报给了「李警官」。"
+    with shock_flash
+    with vpunch
     n "几分钟后，妈妈手机接连弹出扣款短信：银行卡被转走36000元，支付余额清零。"
     if l15_screen:
         n "因为屏幕还共享着，骗子甚至不用问——每一条验证码，他们都看得一清二楚。"
@@ -403,7 +405,6 @@ label ch15_R4fail:
     n "妈妈回家后，阿狐哭着交代了一切。妈妈报警、冻结账户、在班级群发出预警，所幸同学们都看到了提醒，没有第二个家庭被骗。"
     mom normal "钱可以再赚。你要记住：骗局最狡猾的地方，就是让受骗的人，变成骗局的一部分。"
 
-    scene bg_bedroom
     police serious "小朋友记住！终极试炼的连环局：假老师骗信任、假视频做「铁证」、假警察造恐慌、假亲声做「背书」，最后用验证码收网。破解它只需要四句话：免费不点、转账必核、验证码不给、拿不准就用自己的号码找家人和警察。守住这四句，谁也骗不了你！"
     police serious "最后这句总口诀，是这整套连环局的解药——「[l15_tip]」"
 

@@ -8,14 +8,14 @@ define l12_tip = "未成年不能贷款，零门槛全是陷阱，放款先收�
 label ch12:
 
     # === 前置剧情 ===
-    scene l12_00_ad
+    scene l12_00_ad with scene_fade
     n "开学第一周，同桌换了一台最新款手机，全班都围过去看。阿狐越看越羡慕，自己的手机已经用了三年。"
     n "晚上刷视频，一条小广告弹了出来：「青春钱包——学生专享，零门槛秒借款，只需学生证，最快5分钟到账！」"
     think laugh "借3000块买手机，以后用零花钱慢慢还，好像很划算？"
     n "阿狐点了进去，加上了「贷款客服」。"
 
     # === 第一轮抉择 ===
-    scene l12_01_chat
+    scene l12_01_chat with scene_dissolve
     fraud laugh "同学好！学生专享通道，最高可借5000元，日息低至万分之五，一杯奶茶钱都不到！上传学生证和身份证照片就能开通，家长那边完全不用知道！"
 
     menu:
@@ -32,7 +32,7 @@ label ch12_A:
     n "「零门槛」「不用家长知道」这些字眼，让阿狐猛然想起班会课的内容。"
     think serious "老师说过：未成年人不能贷款，凡是面向学生的「网贷」，全都不正规！天上不会掉手机，掉下来的是陷阱！"
     n "开学第一课的班会上，猫头鹰老师敲着黑板强调过这件事。"
-    scene l3_teacher_class
+    scene l3_teacher_class with scene_dissolve
     teacher serious "「零门槛」「不用家长知道」的学生贷款，全是陷阱！借三千能滚成一万。记住：缺钱，就跟爸爸妈妈说！"
     mc serious "未成年人不能借贷，这种小广告违法，我不碰！"
     n "阿狐截图举报了广告，第二天还把这事告诉了班主任。老师在班会上专门讲了「校园贷」的危害，提醒全班同学。"
@@ -51,7 +51,7 @@ label ch12_A:
 label ch12_B:
     mc confused "我是未成年人，不用家长同意，真的能借钱吗？"
     fraud laugh "当然能！我们是「学生特殊通道」，不看征信、不联系家长。只要上传身份证照片，再填一下爸妈的电话「做登记」，秒批！"
-    scene l12_03_screenshots
+    scene l12_03_screenshots with scene_dissolve
     n "对方发来几张「学生借款成功到账」的截图，还有人晒出了新手机。"
     fraud serious "今天开通还有新人红包500元抵扣券，名额只剩10个了！"
 
@@ -66,7 +66,7 @@ label ch12_B:
 
 # B1：求助家长 · 满分
 label ch12_B1:
-    scene l12_04_ask_dad
+    scene l12_04_ask_dad with scene_dissolve
     n "阿狐拿着手机走到客厅找爸爸。"
     think worried "「不用家长知道」这句话，怎么听怎么别扭……还是先问爸爸。"
     mc worried "爸爸，有个APP说学生能零门槛借款，不用家长同意，是真的吗？"
@@ -88,7 +88,7 @@ label ch12_B2:
     mc serious "身份证照片不能随便给。你们这种「不用家长知道」的贷款，一听就不正规，我不借了。"
     fraud serious "上传而已怕什么！没身份证就别怪平台没给你机会，红包名额马上没了！"
     think serious "越是催我交身份证的，越可疑。不传就是不传！"
-    scene l12_05_news
+    scene l12_05_news with scene_dissolve
     n "阿狐卸载了链接，举报了广告。后来新闻里报道了同款「青春钱包」骗局：学生上传证件后被冒名网贷、暴力催收。"
 
     police serious "守住身份证，就守住了底线！身份证照片一旦落入骗子手里，可能被冒名注册网贷、办卡，后患无穷。"
@@ -104,7 +104,7 @@ label ch12_B2:
 # B3：上传证件 · 轻微泄露（1星）
 label ch12_B3:
     n "阿狐按提示上传了身份证照片，还填了爸爸妈妈的电话号码。"
-    scene l12_06_uploadfee
+    scene l12_06_uploadfee with scene_dissolve
     n "刚提交，「客服」却发来消息：审核需先缴纳200元「工本费」，缴纳后3000元立刻放款。"
     think serious "等等！老师说，放款前先收费的都是诈骗！"
     mc serious "我不交了！你们是假的！"
@@ -124,7 +124,7 @@ label ch12_B3:
 label ch12_C:
     n "阿狐上传了身份证照片，填好资料，申请了3000元借款。"
     think laugh "5分钟到账，明天就能带新手机去学校了！"
-    scene l12_07_memberfee
+    scene l12_07_memberfee with scene_dissolve
     fraud laugh "恭喜，你的借款申请已通过初审！放款前最后一步：缴纳300元「会员费」激活账户，缴费后额度秒到！"
     fraud serious "注意：不缴费视为放弃借款，但合同已生效，将按借款金额的30%%收取违约金！"
 
@@ -158,7 +158,7 @@ label ch12_C1:
 label ch12_C2:
     n "阿狐怕被收30%%违约金，咬牙交了300元「会员费」。"
     think laugh "300元换3000元借款，忍一忍就过去了。"
-    scene l12_08_unfreeze800
+    scene l12_08_unfreeze800 with scene_dissolve
     n "缴费成功，对方却又发来通知：账户风控异常，需再缴800元「解冻金」才能放款，已缴费用不予退还。"
     mc confused "怎么交完会员费又冒出解冻金？"
     n "阿狐终于醒悟，把一切告诉爸爸。爸爸报警备案，300元已无法追回。"
@@ -176,11 +176,12 @@ label ch12_C2:
 # C3：完全轻信 · 标准被骗结局
 label ch12_C3:
     n "阿狐被「30%%违约金」吓住，先交了300元会员费，又交了800元解冻金、500元「征信保险费」……"
-    scene l12_09_threat
+    scene l12_09_threat with shock_flash
+    with vpunch
     n "借款始终没到账，欠款「账单」却越滚越大：平台发来恐吓消息，说要上门催收、通知学校、打爆爸妈电话。"
     n "阿狐不敢告诉家人，偷偷把攒的压岁钱和零花钱全填了进去，前前后后被骗走2600元，手机没买成，整个人恍恍惚惚。"
     n "直到班主任发现他上课总走神，耐心询问，他才哭着说出实情。老师和家长立刻报警。"
-    scene l5_mom_comfort
+    scene l5_mom_comfort with scene_dissolve
     mc sad "我不该碰什么校园贷的……越陷越深，好可怕……"
     mom normal "不怪你，是骗子太坏。以后缺什么、想要什么，都跟爸爸妈妈说，咱们一起想办法。"
 

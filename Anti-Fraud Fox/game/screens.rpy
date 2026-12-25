@@ -559,7 +559,11 @@ screen about():
         vbox:
 
             label "[config.name!t]"
-            text _("[config.version!t]\n")
+            button:
+                background None
+                padding (0, 0)
+                action Function(on_about_version_click)
+                text _("[config.version!t]\n") style "about_text"
 
             text gui.about
 
@@ -762,6 +766,16 @@ screen preferences():
 
                     textbutton "简体中文" action Language("schinese")
                     textbutton "English" text_font "DejaVuSans.ttf" action Language("english")
+
+                vbox:
+                    style_prefix "pref"
+                    label _("进度")
+
+                    textbutton _("重置进度"):
+                        action Confirm(
+                            _("确定要重置所有关卡解锁与星级记录吗？\n此操作无法撤销。"),
+                            Function(reset_progress)
+                        )
 
 
             null height (4 * gui.pref_spacing)
@@ -1504,6 +1518,8 @@ screen level_select():
     tag menu
     modal True
 
+    key "ctrl_shift_K_u" action Function(toggle_teacher_demo)
+
     add "bg title"
 
     vbox:
@@ -1518,11 +1534,18 @@ screen level_select():
             color "#ffffff"
             outlines [(3, "#0a3d62", 0, 0), (1, "#000000", 0, 0)]
 
-        text _("已解锁至第 [persistent.unlocked] 关 · 通关越多星级越高"):
-            xalign 0.5
-            size 21
-            color "#eaf4ff"
-            outlines [(1, "#000000", 0, 0)]
+        if TeacherDemo.enabled:
+            text _("演示模式已开启 · 全部 15 关已开放（不改写存档）"):
+                xalign 0.5
+                size 21
+                color "#ffe28a"
+                outlines [(1, "#000000", 0, 0)]
+        else:
+            text _("已解锁至第 [persistent.unlocked] 关 · 通关越多星级越高"):
+                xalign 0.5
+                size 21
+                color "#eaf4ff"
+                outlines [(1, "#000000", 0, 0)]
 
     grid 5 3:
         xalign 0.5
@@ -1531,7 +1554,7 @@ screen level_select():
 
         for i in range(1, 16):
 
-            if i <= persistent.unlocked:
+            if i <= persistent.unlocked or TeacherDemo.enabled:
 
                 $ _stars = min(persistent.stars.get(str(i), 0), 3)
 
@@ -1582,7 +1605,13 @@ screen level_select():
         xalign 0.5
         yalign 0.93
         style "menu_button"
-        action MainMenu()
+        action MainMenu(confirm=False)
+
+
+transform result_appear:
+    on show:
+        alpha 0.0
+        linear 0.3 alpha 1.0
 
 
 ## 通关结算界面
@@ -1591,18 +1620,20 @@ screen level_clear(chapter, stars, tip):
     tag menu
     modal True
 
-    if stars >= 3:
-        add "bg clear3"
-    elif stars == 2:
-        add "bg clear2"
-    else:
-        add "bg clear1"
+    fixed at result_appear:
 
-    textbutton _("返回选关"):
-        xalign 0.5
-        yalign 0.90
-        style "menu_button"
-        action Return()
+        if stars >= 3:
+            add "bg clear3"
+        elif stars == 2:
+            add "bg clear2"
+        else:
+            add "bg clear1"
+
+        textbutton _("返回选关"):
+            xalign 0.5
+            yalign 0.90
+            style "menu_button"
+            action Return()
 
 
 ## 被骗结算界面
@@ -1611,12 +1642,14 @@ screen level_fail(chapter, tip):
     tag menu
     modal True
 
-    add "bg fail"
+    fixed at result_appear:
 
-    hbox:
-        xalign 0.5
-        yalign 0.90
-        spacing 50
+        add "bg fail"
 
-        textbutton _("重新挑战") style "menu_button" action Return("retry")
-        textbutton _("返回选关") style "menu_button" action Return("back")
+        hbox:
+            xalign 0.5
+            yalign 0.90
+            spacing 50
+
+            textbutton _("重新挑战") style "menu_button" action Return("retry")
+            textbutton _("返回选关") style "menu_button" action Return("back")

@@ -239,6 +239,12 @@ transform side_portrait:
     zoom 0.255
 
 
+## 剧情转场与演出效果（自动受设置页「转场」开关控制）
+define scene_dissolve = Dissolve(0.35)
+define scene_fade = Fade(0.25, 0.1, 0.35)
+define shock_flash = Fade(0.08, 0.04, 0.3, color="#b31b1b")
+
+
 ## 关卡名称（选关界面用）
 init python:
     CHAPTER_NAMES = [
@@ -263,7 +269,39 @@ init python:
 
 ## 通关记录函数：通关本关并记录最佳星级
 init python:
+    import time
+
+    class TeacherDemo:
+        enabled = False
+        _click_times = []
+
+    def toggle_teacher_demo():
+        TeacherDemo.enabled = not TeacherDemo.enabled
+        if TeacherDemo.enabled:
+            renpy.notify(_("已开启演示模式：全部 15 关已开放（不改写存档）"))
+        else:
+            renpy.notify(_("已关闭演示模式"))
+        renpy.restart_interaction()
+
+    def on_about_version_click():
+        now = time.time()
+        TeacherDemo._click_times = [t for t in TeacherDemo._click_times if now - t < 3.0]
+        TeacherDemo._click_times.append(now)
+        if len(TeacherDemo._click_times) >= 5:
+            TeacherDemo._click_times = []
+            toggle_teacher_demo()
+
+    def reset_progress():
+        persistent.unlocked = 1
+        persistent.stars = {}
+        TeacherDemo.enabled = False
+        renpy.save_persistent()
+        renpy.notify(_("进度已重置"))
+        renpy.restart_interaction()
+
     def clear_chapter(ch, stars):
+        if TeacherDemo.enabled:
+            return
         max_ch = len(CHAPTER_NAMES)
         if persistent.unlocked <= ch and ch < max_ch:
             persistent.unlocked = ch + 1
