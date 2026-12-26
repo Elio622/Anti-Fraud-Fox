@@ -323,12 +323,28 @@ init python:
         return sum(1 for i in range(1, len(CHAPTER_NAMES) + 1) if str(i) in persistent.stars)
 
 
+## 倒计时施压抉择（试点：第 9、14、15 关高压节点）
+init python:
+    class TimedChoice:
+        total = 0.0
+        timeout_label = None
+
+    def set_timed_choice(seconds, timeout_label):
+        TimedChoice.total = float(seconds)
+        TimedChoice.timeout_label = timeout_label
+
+    def clear_timed_choice():
+        TimedChoice.total = 0.0
+        TimedChoice.timeout_label = None
+
+
 ## 游戏入口：进入选关
 label start:
     jump select_level
 
 
 label select_level:
+    $ clear_timed_choice()
     if renpy.music.get_playing() != "audio/bgm_title.mp3":
         play music "audio/bgm_title.mp3" fadein 1.0 fadeout 1.0
     $ quick_menu = False

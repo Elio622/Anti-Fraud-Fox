@@ -416,6 +416,12 @@ translate english strings:
     old "通关第 [i] 关后收录本关防骗口诀"
     new "Clear Level [i] to unlock this anti-fraud tip"
 
+    old "对方正在催促！剩余 [_sec] 秒"
+    new "They're rushing you! [_sec]s left"
+
+    old "时间到！慌乱之下没来得及冷静判断……"
+    new "Time's up! In the panic, you couldn't think straight..."
+
 
 ## English layout adjustments (prevent overflow for longer English UI & dialogue)
 

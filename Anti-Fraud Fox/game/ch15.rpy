@@ -127,6 +127,7 @@ label ch15_R2:
     think confused "画面有一点点糊，声音也有一点点延迟……可那张脸，确实是王老师的脸啊。"
     l15_teacher serious "怎么，连老师的脸你也要怀疑？视频都跟你打了，还要老师怎么证明？4点半，最后通牒。"
 
+    $ set_timed_choice(8, "ch15_R2b")
     menu:
         "不转账也不撕破脸，先拖住：「我考虑一下，4点半前答复您」":
             jump ch15_R2b
@@ -201,6 +202,7 @@ label ch15_R3:
     else:
         think worried "洗钱？我一个月零花钱才50块……可他连我考第9都知道，会不会真有人盗用我的账号干了坏事？"
 
+    $ set_timed_choice(8, "ch15_R3b")
     menu:
         "APP不敢装，电话也不敢挂——先听听他到底想干什么":
             jump ch15_R3b
@@ -271,6 +273,7 @@ label ch15_R4:
     think worried "妈妈今天和爸爸一起在外面办事……可这个声音，确实分毫不差。"
     l15_cop serious "听见没有？你妈妈都配合了，你还犹豫什么？"
 
+    $ set_timed_choice(8, "ch15_R4b")
     menu:
         "全部挂断！拨妈妈的手机号，先对家庭暗号再说":
             $ l15_score += 1

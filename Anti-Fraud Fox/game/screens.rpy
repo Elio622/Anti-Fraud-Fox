@@ -205,9 +205,113 @@ style input:
 screen choice(items):
     style_prefix "choice"
 
+    default _tc_total = TimedChoice.total
+    default _tc_left = TimedChoice.total
+    default _tc_target = TimedChoice.timeout_label
+
+    if _tc_total > 0 and _tc_target:
+        $ _urgent = (_tc_left <= 3.0)
+        $ _mid = (_tc_left <= 5.0 and not _urgent)
+        $ _bar_color = "#ff3b30" if _urgent else ("#ff8c1a" if _mid else "#ffca28")
+        $ _text_color = "#ff4d4f" if _urgent else ("#ffa940" if _mid else "#ffd54a")
+        $ _sec = ("%.1f" % max(0.1, _tc_left)) if _urgent else str(max(1, int(_tc_left + 0.99)))
+
+        timer 0.05 repeat True action If(
+            _tc_left <= 0.05,
+            true=[Function(clear_timed_choice), Notify(_("时间到！慌乱之下没来得及冷静判断……")), Jump(_tc_target)],
+            false=SetScreenVariable("_tc_left", max(0.0, _tc_left - 0.05))
+        )
+
+        if _urgent:
+            fixed at urgent_edge_pulse:
+                style "empty"
+                add Solid("#ff1a1a18")
+                add Solid("#ff2a2a88", xsize=1280, ysize=8) yalign 0.0
+                add Solid("#ff2a2a88", xsize=1280, ysize=8) yalign 1.0
+                add Solid("#ff2a2a88", xsize=8, ysize=720) xalign 0.0
+                add Solid("#ff2a2a88", xsize=8, ysize=720) xalign 1.0
+
+        frame:
+            style_prefix "timed_choice"
+            style "timed_choice_frame"
+            vbox:
+                style "timed_choice_vbox"
+                fixed:
+                    style "empty"
+                    xsize 684
+                    ysize 38
+                    xalign 0.5
+                    if _urgent:
+                        text _("对方正在催促！剩余 [_sec] 秒") at urgent_text_pulse:
+                            align (0.5, 0.5)
+                            size 25
+                            bold True
+                            color _text_color
+                            outlines [(2, "#000000", 0, 0)]
+                    else:
+                        text _("对方正在催促！剩余 [_sec] 秒"):
+                            align (0.5, 0.5)
+                            size 24
+                            bold True
+                            color _text_color
+                            outlines [(2, "#000000", 0, 0)]
+                frame at (urgent_bar_shake if _urgent else null_transform):
+                    style "empty"
+                    xalign 0.5
+                    padding (2, 2)
+                    background Solid("#ff3b30cc" if _urgent else "#00000099")
+                    bar:
+                        style "timed_choice_bar"
+                        value StaticValue(_tc_left, _tc_total)
+                        xsize 680
+                        ysize 16
+                        left_bar Solid(_bar_color)
+                        right_bar Solid("#00000066")
+
     vbox:
         for i in items:
-            textbutton i.caption action i.action
+            textbutton i.caption action [Function(clear_timed_choice), i.action]
+
+
+transform null_transform:
+    xoffset 0
+
+transform urgent_edge_pulse:
+    alpha 0.35
+    block:
+        ease 0.25 alpha 1.0
+        ease 0.35 alpha 0.35
+        repeat
+
+transform urgent_text_pulse:
+    block:
+        ease 0.14 zoom 1.10
+        ease 0.36 zoom 1.0
+        repeat
+
+transform urgent_bar_shake:
+    block:
+        linear 0.05 xoffset -3
+        linear 0.05 xoffset 3
+        linear 0.05 xoffset -2
+        linear 0.05 xoffset 0
+        pause 0.30
+        repeat
+
+
+style timed_choice_frame is empty:
+    xalign 0.5
+    ypos 64
+    padding (0, 0)
+    background None
+
+style timed_choice_vbox is vbox:
+    xalign 0.5
+    spacing 8
+
+style timed_choice_bar is bar:
+    xalign 0.5
+    ysize 16
 
 
 style choice_vbox is vbox
