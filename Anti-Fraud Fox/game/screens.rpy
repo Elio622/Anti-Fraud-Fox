@@ -1535,13 +1535,13 @@ screen level_select():
             outlines [(3, "#0a3d62", 0, 0), (1, "#000000", 0, 0)]
 
         if TeacherDemo.enabled:
-            text _("演示模式已开启 · 全部 15 关已开放（不改写存档）"):
+            text _("演示模式已开启 · 全部 15 关已开放（不改写存档）· 总星数 [total_stars()] / [len(CHAPTER_NAMES) * 3] ★"):
                 xalign 0.5
                 size 21
                 color "#ffe28a"
                 outlines [(1, "#000000", 0, 0)]
         else:
-            text _("已解锁至第 [persistent.unlocked] 关 · 通关越多星级越高"):
+            text _("已解锁至第 [persistent.unlocked] 关 · 总星数 [total_stars()] / [len(CHAPTER_NAMES) * 3] ★"):
                 xalign 0.5
                 size 21
                 color "#eaf4ff"
@@ -1601,11 +1601,18 @@ screen level_select():
                             size 16
                             color "#6f6f6f"
 
-    textbutton _("返回主菜单"):
+    hbox:
         xalign 0.5
         yalign 0.93
-        style "menu_button"
-        action MainMenu(confirm=False)
+        spacing 36
+
+        textbutton _("防诈口诀手册"):
+            style "result_button"
+            action Show("tips_handbook")
+
+        textbutton _("返回主菜单"):
+            style "result_button"
+            action MainMenu(confirm=False)
 
 
 transform result_appear:
@@ -1614,7 +1621,43 @@ transform result_appear:
         linear 0.3 alpha 1.0
 
 
-## 通关结算界面
+style result_button is button:
+    xsize 260
+    ysize 50
+    background Solid("#0a2540cc")
+    hover_background Solid("#2a9df4dd")
+
+style result_button_text is button_text:
+    size 26
+    xalign 0.5
+    color "#ffffff"
+    hover_color "#ffe28a"
+    outlines [(1, "#000000", 0, 0)]
+
+style result_tip_frame is frame:
+    xalign 0.5
+    yalign 0.81
+    xminimum 760
+    xmaximum 1020
+    padding (28, 14)
+    background Solid("#09223dd8")
+
+style result_tip_title is gui_text:
+    xalign 0.5
+    size 18
+    bold True
+    color "#ffd54a"
+    outlines [(1, "#000000", 0, 0)]
+
+style result_tip_text is gui_text:
+    xalign 0.5
+    text_align 0.5
+    size 22
+    color "#ffffff"
+    outlines [(1, "#000000", 0, 0)]
+
+
+## 通关结算界面（方案A：底部居中半透明口诀横幅 + 下一关/再玩一次/返回选关）
 screen level_clear(chapter, stars, tip):
 
     tag menu
@@ -1629,11 +1672,27 @@ screen level_clear(chapter, stars, tip):
         else:
             add "bg clear1"
 
-        textbutton _("返回选关"):
+        if tip:
+            frame:
+                style "result_tip_frame"
+                vbox:
+                    xalign 0.5
+                    spacing 4
+                    text _("本关防骗口诀") style "result_tip_title"
+                    text __(tip) style "result_tip_text"
+
+        hbox:
             xalign 0.5
-            yalign 0.90
-            style "menu_button"
-            action Return()
+            yalign 0.935
+            spacing 28
+
+            if chapter < len(CHAPTER_NAMES):
+                textbutton _("下一关") style "result_button" action Return(("next", chapter))
+
+            if stars < 3:
+                textbutton _("再玩一次") style "result_button" action Return(("retry", chapter))
+
+            textbutton _("返回选关") style "result_button" action Return(("back", chapter))
 
 
 ## 被骗结算界面
@@ -1646,10 +1705,125 @@ screen level_fail(chapter, tip):
 
         add "bg fail"
 
+        if tip:
+            frame:
+                style "result_tip_frame"
+                vbox:
+                    xalign 0.5
+                    spacing 4
+                    text _("本关防骗口诀") style "result_tip_title"
+                    text __(tip) style "result_tip_text"
+
         hbox:
             xalign 0.5
-            yalign 0.90
-            spacing 50
+            yalign 0.935
+            spacing 36
 
-            textbutton _("重新挑战") style "menu_button" action Return("retry")
-            textbutton _("返回选关") style "menu_button" action Return("back")
+            textbutton _("重新挑战") style "result_button" action Return("retry")
+            textbutton _("返回选关") style "result_button" action Return("back")
+
+
+## 防诈口诀手册（选关页弹窗，收纳已通关关卡口诀）
+screen tips_handbook():
+
+    modal True
+    zorder 150
+
+    key "game_menu" action Hide("tips_handbook")
+
+    add Solid("#000000b8")
+
+    frame at result_appear:
+        xalign 0.5
+        yalign 0.5
+        xysize (1060, 620)
+        padding (32, 24)
+        background Solid("#0b1f36f2")
+
+        vbox:
+            spacing 16
+            xfill True
+            yfill True
+
+            hbox:
+                xfill True
+
+                vbox:
+                    spacing 4
+                    text _("防诈口诀手册"):
+                        size 34
+                        bold True
+                        color "#ffffff"
+                        outlines [(2, "#000000", 0, 0)]
+                    text _("已收录 [unlocked_tip_count()] / [len(CHAPTER_NAMES)] 条"):
+                        size 18
+                        color "#ffd54a"
+
+                textbutton _("关闭"):
+                    xalign 1.0
+                    yalign 0.5
+                    style "result_button"
+                    xsize 140
+                    ysize 44
+                    action Hide("tips_handbook")
+
+            viewport:
+                scrollbars "vertical"
+                mousewheel True
+                draggable True
+                pagekeys True
+                xfill True
+                ysize 480
+
+                vbox:
+                    spacing 12
+                    xfill True
+
+                    for i in range(1, len(CHAPTER_NAMES) + 1):
+                        $ _collected = (str(i) in persistent.stars) or TeacherDemo.enabled
+                        $ _stars = min(persistent.stars.get(str(i), 0), 3)
+
+                        if _collected:
+                            frame:
+                                xfill True
+                                padding (18, 12)
+                                background Solid("#143558e0")
+
+                                vbox:
+                                    spacing 6
+                                    xfill True
+
+                                    hbox:
+                                        xfill True
+                                        text (__("第 [i] 关") + " · " + __(CHAPTER_NAMES[i - 1])):
+                                            size 20
+                                            bold True
+                                            color "#7cc4ff"
+                                        text ("{color=#ffd54a}" + "★" * _stars + "{/color}" + "{color=#778899}" + "☆" * (3 - _stars) + "{/color}"):
+                                            xalign 1.0
+                                            size 18
+
+                                    text __(get_chapter_tip(i)):
+                                        style "handbook_tip_text"
+
+                        else:
+                            frame:
+                                xfill True
+                                padding (18, 12)
+                                background Solid("#0c1a2bcc")
+
+                                vbox:
+                                    spacing 4
+                                    xfill True
+
+                                    text (__("第 [i] 关") + " · " + __(CHAPTER_NAMES[i - 1])):
+                                        size 20
+                                        color "#7f8fa6"
+                                    text _("通关第 [i] 关后收录本关防骗口诀"):
+                                        size 18
+                                        color "#5c6b7c"
+
+
+style handbook_tip_text is gui_text:
+    size 20
+    color "#ffffff"

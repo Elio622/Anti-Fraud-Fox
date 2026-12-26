@@ -351,8 +351,8 @@ translate english strings:
     new "Select Level"
 
     # game/screens.rpy:1519
-    old "已解锁至第 [persistent.unlocked] 关 · 通关越多星级越高"
-    new "Unlocked up to Level [persistent.unlocked] · Clear more for higher stars"
+    old "已解锁至第 [persistent.unlocked] 关 · 总星数 [total_stars()] / [len(CHAPTER_NAMES) * 3] ★"
+    new "Unlocked up to Level [persistent.unlocked] · Stars [total_stars()] / [len(CHAPTER_NAMES) * 3] ★"
 
     # game/screens.rpy:1545
     old "第 [i] 关"
@@ -392,8 +392,29 @@ translate english strings:
     old "已关闭演示模式"
     new "Demo Mode OFF"
 
-    old "演示模式已开启 · 全部 15 关已开放（不改写存档）"
-    new "Demo Mode Active · All 15 levels unlocked (saves unchanged)"
+    old "演示模式已开启 · 全部 15 关已开放（不改写存档）· 总星数 [total_stars()] / [len(CHAPTER_NAMES) * 3] ★"
+    new "Demo Mode Active · All 15 levels unlocked (saves unchanged) · Stars [total_stars()] / [len(CHAPTER_NAMES) * 3] ★"
+
+    old "防诈口诀手册"
+    new "Anti-Fraud Tips"
+
+    old "本关防骗口诀"
+    new "Level Anti-Fraud Tip"
+
+    old "下一关"
+    new "Next Level"
+
+    old "再玩一次"
+    new "Play Again"
+
+    old "关闭"
+    new "Close"
+
+    old "已收录 [unlocked_tip_count()] / [len(CHAPTER_NAMES)] 条"
+    new "Collected [unlocked_tip_count()] / [len(CHAPTER_NAMES)] tips"
+
+    old "通关第 [i] 关后收录本关防骗口诀"
+    new "Clear Level [i] to unlock this anti-fraud tip"
 
 
 ## English layout adjustments (prevent overflow for longer English UI & dialogue)
@@ -414,4 +435,10 @@ translate english style choice_button:
 
 translate english style choice_button_text:
     size 19
+
+translate english style result_tip_text:
+    size 18
+
+translate english style handbook_tip_text:
+    size 18
 

@@ -44,7 +44,7 @@ label ch12_A:
     $ quick_menu = False
     call screen level_clear(12, 3, l12_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # ============ 分支B：好奇试探 · 进入第二轮 ============
@@ -80,7 +80,7 @@ label ch12_B1:
     $ quick_menu = False
     call screen level_clear(12, 3, l12_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # B2：拒绝上传证件 · 及时止损（2星）
@@ -98,7 +98,7 @@ label ch12_B2:
     $ quick_menu = False
     call screen level_clear(12, 2, l12_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # B3：上传证件 · 轻微泄露（1星）
@@ -117,7 +117,7 @@ label ch12_B3:
     $ quick_menu = False
     call screen level_clear(12, 1, l12_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # ============ 分支C：主动上钩 · 进入第三轮 ============
@@ -151,7 +151,7 @@ label ch12_C1:
     $ quick_menu = False
     call screen level_clear(12, 3, l12_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # C2：侥幸妥协 · 轻微受害（1星）
@@ -170,7 +170,7 @@ label ch12_C2:
     $ quick_menu = False
     call screen level_clear(12, 1, l12_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # C3：完全轻信 · 标准被骗结局

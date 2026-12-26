@@ -44,7 +44,7 @@ label ch11_A:
     $ quick_menu = False
     call screen level_clear(11, 3, l11_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # ============ 分支B：好奇试探 · 进入第二轮 ============
@@ -80,7 +80,7 @@ label ch11_B1:
     $ quick_menu = False
     call screen level_clear(11, 3, l11_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # B2：拿钱收手 · 及时止损（2星）
@@ -99,7 +99,7 @@ label ch11_B2:
     $ quick_menu = False
     call screen level_clear(11, 2, l11_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # B3：下载APP做高级任务 · 轻微受害（1星）
@@ -119,7 +119,7 @@ label ch11_B3:
     $ quick_menu = False
     call screen level_clear(11, 1, l11_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # ============ 分支C：主动上钩 · 进入第三轮 ============
@@ -153,7 +153,7 @@ label ch11_C1:
     $ quick_menu = False
     call screen level_clear(11, 3, l11_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # C2：侥幸试探 · 轻微受害（1星）
@@ -173,7 +173,7 @@ label ch11_C2:
     $ quick_menu = False
     call screen level_clear(11, 1, l11_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # C3：完全轻信 · 标准被骗结局

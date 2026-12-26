@@ -337,7 +337,7 @@ label ch15_end3:
     $ quick_menu = False
     call screen level_clear(15, 3, l15_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # ============ 结局：有失有守（2星） ============
@@ -361,7 +361,7 @@ label ch15_end2:
     $ quick_menu = False
     call screen level_clear(15, 2, l15_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # ============ 结局：惊险守门（1星） ============
@@ -386,7 +386,7 @@ label ch15_end1:
     $ quick_menu = False
     call screen level_clear(15, 1, l15_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # ============ 结局：完全沦陷（被骗） ============

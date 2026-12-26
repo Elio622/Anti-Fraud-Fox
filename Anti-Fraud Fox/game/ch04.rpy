@@ -48,7 +48,7 @@ label ch4_A:
     $ quick_menu = False
     call screen level_clear(4, 3, l4_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # ============ 分支B：好奇试探 · 进入第二轮 ============
@@ -85,7 +85,7 @@ label ch4_B1:
     $ quick_menu = False
     call screen level_clear(4, 3, l4_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # B2：要求货到付款 · 及时止损（2星）
@@ -104,7 +104,7 @@ label ch4_B2:
     $ quick_menu = False
     call screen level_clear(4, 2, l4_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # B3：填写信息 · 轻微泄露（1星）
@@ -124,7 +124,7 @@ label ch4_B3:
     $ quick_menu = False
     call screen level_clear(4, 1, l4_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # ============ 分支C：主动上钩 · 进入第三轮 ============
@@ -160,7 +160,7 @@ label ch4_C1:
     $ quick_menu = False
     call screen level_clear(4, 3, l4_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # C2：侥幸试探 · 轻微受害（1星）
@@ -181,7 +181,7 @@ label ch4_C2:
     $ quick_menu = False
     call screen level_clear(4, 1, l4_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # C3：完全轻信 · 标准被骗结局

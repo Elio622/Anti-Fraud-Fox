@@ -311,6 +311,17 @@ init python:
             d[key] = stars
         persistent.stars = d
 
+    def total_stars():
+        return sum(min(int(v), 3) for v in persistent.stars.values())
+
+    def get_chapter_tip(ch):
+        return globals().get("l%d_tip" % ch, "")
+
+    def unlocked_tip_count():
+        if TeacherDemo.enabled:
+            return len(CHAPTER_NAMES)
+        return sum(1 for i in range(1, len(CHAPTER_NAMES) + 1) if str(i) in persistent.stars)
+
 
 ## 游戏入口：进入选关
 label start:
@@ -329,3 +340,16 @@ label select_level:
     # 进入新关卡前清空对话历史，避免上一关的对话残留到下一关（重试同理）
     $ _history_list = []
     jump expression "ch%d" % _level
+
+
+## 通关结算页路由：支持「下一关 / 再玩一次 / 返回选关」
+label after_level_clear:
+    if isinstance(_return, tuple):
+        $ _act, _ch = _return
+        if _act == "next" and _ch < len(CHAPTER_NAMES):
+            $ _history_list = []
+            jump expression "ch%d" % (_ch + 1)
+        elif _act == "retry":
+            $ _history_list = []
+            jump expression "ch%d" % _ch
+    jump select_level

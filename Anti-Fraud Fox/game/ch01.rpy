@@ -55,7 +55,7 @@ label ch1_A:
     call screen level_clear(1, 3, l1_tip)
     stop sound
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # ============ 分支B：好奇试探 · 进入第二幕 ============
@@ -101,7 +101,7 @@ label ch1_B1:
     call screen level_clear(1, 3, l1_tip)
     stop sound
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # B2：好奇点链接 · 及时止损（2星）
@@ -126,7 +126,7 @@ label ch1_B2:
     call screen level_clear(1, 2, l1_tip)
     stop sound
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # B3：填写信息 · 轻微泄露（1星）
@@ -155,7 +155,7 @@ label ch1_B3:
     call screen level_clear(1, 1, l1_tip)
     stop sound
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # ============ 分支C：主动上钩 · 进入第三幕 ============
@@ -204,7 +204,7 @@ label ch1_C1:
     call screen level_clear(1, 3, l1_tip)
     stop sound
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # C2：侥幸试探 · 轻微受害（1星）
@@ -232,7 +232,7 @@ label ch1_C2:
     call screen level_clear(1, 1, l1_tip)
     stop sound
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # C3：完全轻信 · 标准被骗结局

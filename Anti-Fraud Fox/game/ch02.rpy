@@ -75,7 +75,7 @@ label ch2_ask_mom:
     $ quick_menu = False
     call screen level_clear(2, 2, l2_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # ============ 分支1-3：直接划走 · 三星 ============
@@ -91,7 +91,7 @@ label ch2_skip:
     $ quick_menu = False
     call screen level_clear(2, 3, l2_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # ============ 分支2-1：转账垫付 · 被骗 → 第三处选择 ============
@@ -133,7 +133,7 @@ label ch2_ask_teacher:
     $ quick_menu = False
     call screen level_clear(2, 2, l2_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # ============ 分支2-3：拒绝垫付 · 三星 ============
@@ -154,7 +154,7 @@ label ch2_refuse:
     $ quick_menu = False
     call screen level_clear(2, 3, l2_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # ============ 分支3-1：隐瞒家人 · 失败 ============
@@ -200,7 +200,7 @@ label ch2_report:
     $ quick_menu = False
     call screen level_clear(2, 1, l2_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # ============ 分支3-3：告诉班主任 · 一星（被骗但处置正确）============
@@ -221,4 +221,4 @@ label ch2_tell_teacher:
     $ quick_menu = False
     call screen level_clear(2, 1, l2_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear

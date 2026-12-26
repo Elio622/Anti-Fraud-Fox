@@ -45,7 +45,7 @@ label ch5_A:
     $ quick_menu = False
     call screen level_clear(5, 3, l5_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # ============ 分支B：好奇试探 · 进入第二轮 ============
@@ -84,7 +84,7 @@ label ch5_B1:
     $ quick_menu = False
     call screen level_clear(5, 3, l5_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # B2：发现APP异常 · 及时止损（2星）
@@ -104,7 +104,7 @@ label ch5_B2:
     $ quick_menu = False
     call screen level_clear(5, 2, l5_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # B3：下载注册 · 轻微泄露（1星）
@@ -127,7 +127,7 @@ label ch5_B3:
     $ quick_menu = False
     call screen level_clear(5, 1, l5_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # ============ 分支C：主动上钩 · 进入第三轮 ============
@@ -169,7 +169,7 @@ label ch5_C1:
     $ quick_menu = False
     call screen level_clear(5, 3, l5_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # C2：侥幸试探 · 轻微受害（1星）
@@ -191,7 +191,7 @@ label ch5_C2:
     $ quick_menu = False
     call screen level_clear(5, 1, l5_tip)
     $ quick_menu = True
-    jump select_level
+    jump after_level_clear
 
 
 # C3：完全轻信 · 标准被骗结局
