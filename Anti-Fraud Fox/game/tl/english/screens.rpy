@@ -395,6 +395,12 @@ translate english strings:
     old "演示模式已开启 · 全部 15 关已开放（不改写存档）· 总星数 [total_stars()] / [len(CHAPTER_NAMES) * 3] ★"
     new "Demo Mode Active · All 15 levels unlocked (saves unchanged) · Stars [total_stars()] / [len(CHAPTER_NAMES) * 3] ★"
 
+    old "60秒快问快答"
+    new "60s Quick Quiz"
+
+    old "60秒快问快答（3关解锁）"
+    new "60s Quiz (Clear 3 Lvls)"
+
     old "口诀与骗术档案"
     new "Tips & Archive"
 
@@ -450,4 +456,13 @@ translate english style result_tip_text:
 
 translate english style handbook_tip_text:
     size 18
+
+translate english style level_select_bottom_button_text:
+    size 20
+
+translate english style level_select_quiz_button_text:
+    size 20
+
+translate english style level_select_quiz_locked_button_text:
+    size 16
 

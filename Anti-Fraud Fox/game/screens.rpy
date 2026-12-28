@@ -1711,18 +1711,27 @@ screen level_select():
     hbox:
         xalign 0.5
         yalign 0.93
-        spacing 28
+        spacing 18
 
         textbutton _("口诀与骗术档案"):
-            style "result_button"
+            style "level_select_bottom_button"
             action Show("tips_handbook", initial_tab="tips")
 
         textbutton _("段位与勋章墙"):
-            style "result_button"
+            style "level_select_bottom_button"
             action Show("tips_handbook", initial_tab="badges")
 
+        if quiz_is_unlocked():
+            textbutton _("60秒快问快答"):
+                style "level_select_quiz_button"
+                action Function(open_quiz_challenge)
+        else:
+            textbutton _("60秒快问快答（3关解锁）"):
+                style "level_select_quiz_locked_button"
+                action Function(open_quiz_challenge)
+
         textbutton _("返回主菜单"):
-            style "result_button"
+            style "level_select_bottom_button"
             action MainMenu(confirm=False)
 
 
@@ -1743,6 +1752,49 @@ style result_button_text is button_text:
     xalign 0.5
     color "#ffffff"
     hover_color "#ffe28a"
+    outlines [(1, "#000000", 0, 0)]
+
+style level_select_bottom_button is button:
+    xsize 240
+    ysize 48
+    background Solid("#0a2540cc")
+    hover_background Solid("#2a9df4dd")
+
+style level_select_bottom_button_text is button_text:
+    size 22
+    xalign 0.5
+    yalign 0.5
+    color "#ffffff"
+    hover_color "#ffe28a"
+    outlines [(1, "#000000", 0, 0)]
+
+style level_select_quiz_button is button:
+    xsize 248
+    ysize 48
+    background Solid("#b45309dd")
+    hover_background Solid("#f59e0bee")
+
+style level_select_quiz_button_text is button_text:
+    size 22
+    bold True
+    xalign 0.5
+    yalign 0.5
+    color "#fffbeb"
+    hover_color "#ffffff"
+    outlines [(1, "#000000", 0, 0)]
+
+style level_select_quiz_locked_button is button:
+    xsize 248
+    ysize 48
+    background Solid("#0a1c2eaa")
+    hover_background Solid("#1a3550cc")
+
+style level_select_quiz_locked_button_text is button_text:
+    size 18
+    xalign 0.5
+    yalign 0.5
+    color "#9fb3c8"
+    hover_color "#dbeafe"
     outlines [(1, "#000000", 0, 0)]
 
 style result_tip_frame is frame:

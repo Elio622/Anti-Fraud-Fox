@@ -397,6 +397,13 @@ init python:
         persistent.badges = []
         persistent.streak_3star = 0
         persistent.player_name = ""
+        persistent.quiz_best = {
+            "score": 0,
+            "streak": 0,
+            "accuracy": 0,
+            "plays": 0,
+            "correct": 0,
+        }
         TeacherDemo.enabled = False
         renpy.save_persistent()
         renpy.notify(_("进度已重置"))
