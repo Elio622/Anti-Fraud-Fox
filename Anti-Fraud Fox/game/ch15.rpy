@@ -371,6 +371,7 @@ label ch15_end3:
 
     $ clear_chapter(15, 3)
     $ quick_menu = False
+    $ record_ending(15, "ch15_end3")
     call screen level_clear(15, 3, l15_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -395,6 +396,7 @@ label ch15_end2:
 
     $ clear_chapter(15, 2)
     $ quick_menu = False
+    $ record_ending(15, "ch15_end2")
     call screen level_clear(15, 2, l15_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -420,6 +422,7 @@ label ch15_end1:
 
     $ clear_chapter(15, 1)
     $ quick_menu = False
+    $ record_ending(15, "ch15_end1")
     call screen level_clear(15, 1, l15_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -445,6 +448,7 @@ label ch15_R4fail:
     police serious "最后这句总口诀，是这整套连环局的解药——「[l15_tip]」"
 
     $ quick_menu = False
+    $ record_ending(15, "ch15_R4fail")
     call screen level_fail(15, l15_tip)
     $ quick_menu = True
     if _return == "retry":

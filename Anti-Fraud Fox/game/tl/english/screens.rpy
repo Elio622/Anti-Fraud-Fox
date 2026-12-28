@@ -351,8 +351,8 @@ translate english strings:
     new "Select Level"
 
     # game/screens.rpy:1519
-    old "已解锁至第 [persistent.unlocked] 关 · 总星数 [total_stars()] / [len(CHAPTER_NAMES) * 3] ★"
-    new "Unlocked up to Level [persistent.unlocked] · Stars [total_stars()] / [len(CHAPTER_NAMES) * 3] ★"
+    old "已解锁至第 [persistent.unlocked] 关 · 总星数 [total_stars()] / [len(CHAPTER_NAMES) * 3] ★ · 结局 [_end_got]/[_end_total]"
+    new "Unlocked up to Level [persistent.unlocked] · Stars [total_stars()] / [len(CHAPTER_NAMES) * 3] ★ · Endings [_end_got]/[_end_total]"
 
     # game/screens.rpy:1545
     old "第 [i] 关"
@@ -394,6 +394,9 @@ translate english strings:
 
     old "演示模式已开启 · 全部 15 关已开放（不改写存档）· 总星数 [total_stars()] / [len(CHAPTER_NAMES) * 3] ★"
     new "Demo Mode Active · All 15 levels unlocked (saves unchanged) · Stars [total_stars()] / [len(CHAPTER_NAMES) * 3] ★"
+
+    old "口诀与骗术档案"
+    new "Tips & Archive"
 
     old "防诈口诀手册"
     new "Anti-Fraud Tips"

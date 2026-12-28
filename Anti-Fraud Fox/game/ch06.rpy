@@ -43,6 +43,7 @@ label ch6_A:
 
     $ clear_chapter(6, 3)
     $ quick_menu = False
+    $ record_ending(6, "ch6_A")
     call screen level_clear(6, 3, l6_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -82,6 +83,7 @@ label ch6_B1:
 
     $ clear_chapter(6, 3)
     $ quick_menu = False
+    $ record_ending(6, "ch6_B1")
     call screen level_clear(6, 3, l6_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -101,6 +103,7 @@ label ch6_B2:
 
     $ clear_chapter(6, 2)
     $ quick_menu = False
+    $ record_ending(6, "ch6_B2")
     call screen level_clear(6, 2, l6_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -123,6 +126,7 @@ label ch6_B3:
 
     $ clear_chapter(6, 1)
     $ quick_menu = False
+    $ record_ending(6, "ch6_B3")
     call screen level_clear(6, 1, l6_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -162,6 +166,7 @@ label ch6_C1:
 
     $ clear_chapter(6, 3)
     $ quick_menu = False
+    $ record_ending(6, "ch6_C1")
     call screen level_clear(6, 3, l6_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -184,6 +189,7 @@ label ch6_C2:
 
     $ clear_chapter(6, 1)
     $ quick_menu = False
+    $ record_ending(6, "ch6_C2")
     call screen level_clear(6, 1, l6_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -206,6 +212,7 @@ label ch6_C3:
     police serious "喜欢偶像没错，错在没先记住这句顺口溜——「[l6_tip]」"
 
     $ quick_menu = False
+    $ record_ending(6, "ch6_C3")
     call screen level_fail(6, l6_tip)
     $ quick_menu = True
     if _return == "retry":

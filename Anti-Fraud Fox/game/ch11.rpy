@@ -42,6 +42,7 @@ label ch11_A:
 
     $ clear_chapter(11, 3)
     $ quick_menu = False
+    $ record_ending(11, "ch11_A")
     call screen level_clear(11, 3, l11_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -78,6 +79,7 @@ label ch11_B1:
 
     $ clear_chapter(11, 3)
     $ quick_menu = False
+    $ record_ending(11, "ch11_B1")
     call screen level_clear(11, 3, l11_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -97,6 +99,7 @@ label ch11_B2:
 
     $ clear_chapter(11, 2)
     $ quick_menu = False
+    $ record_ending(11, "ch11_B2")
     call screen level_clear(11, 2, l11_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -117,6 +120,7 @@ label ch11_B3:
 
     $ clear_chapter(11, 1)
     $ quick_menu = False
+    $ record_ending(11, "ch11_B3")
     call screen level_clear(11, 1, l11_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -151,6 +155,7 @@ label ch11_C1:
 
     $ clear_chapter(11, 3)
     $ quick_menu = False
+    $ record_ending(11, "ch11_C1")
     call screen level_clear(11, 3, l11_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -171,6 +176,7 @@ label ch11_C2:
 
     $ clear_chapter(11, 1)
     $ quick_menu = False
+    $ record_ending(11, "ch11_C2")
     call screen level_clear(11, 1, l11_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -193,6 +199,7 @@ label ch11_C3:
     police serious "这句顺口溜，是拿真金白银换来的——「[l11_tip]」"
 
     $ quick_menu = False
+    $ record_ending(11, "ch11_C3")
     call screen level_fail(11, l11_tip)
     $ quick_menu = True
     if _return == "retry":

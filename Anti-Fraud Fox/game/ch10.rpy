@@ -56,6 +56,7 @@ label ch10_A:
 
     $ clear_chapter(10, 3)
     $ quick_menu = False
+    $ record_ending(10, "ch10_A")
     call screen level_clear(10, 3, l10_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -93,6 +94,7 @@ label ch10_B1:
 
     $ clear_chapter(10, 3)
     $ quick_menu = False
+    $ record_ending(10, "ch10_B1")
     call screen level_clear(10, 3, l10_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -111,6 +113,7 @@ label ch10_B2:
 
     $ clear_chapter(10, 2)
     $ quick_menu = False
+    $ record_ending(10, "ch10_B2")
     call screen level_clear(10, 2, l10_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -132,6 +135,7 @@ label ch10_B3:
 
     $ clear_chapter(10, 1)
     $ quick_menu = False
+    $ record_ending(10, "ch10_B3")
     call screen level_clear(10, 1, l10_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -187,6 +191,7 @@ label ch10_C1:
 
     $ clear_chapter(10, 3)
     $ quick_menu = False
+    $ record_ending(10, "ch10_C1")
     call screen level_clear(10, 3, l10_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -207,6 +212,7 @@ label ch10_C2:
 
     $ clear_chapter(10, 1)
     $ quick_menu = False
+    $ record_ending(10, "ch10_C2")
     call screen level_clear(10, 1, l10_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -239,6 +245,7 @@ label ch10_C3:
     police serious "这句话不是吓你，是护着你——「[l10_tip]」"
 
     $ quick_menu = False
+    $ record_ending(10, "ch10_C3")
     call screen level_fail(10, l10_tip)
     $ quick_menu = True
     if _return == "retry":

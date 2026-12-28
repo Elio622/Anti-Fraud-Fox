@@ -63,6 +63,7 @@ label ch4_A:
 
     $ clear_chapter(4, 3)
     $ quick_menu = False
+    $ record_ending(4, "ch4_A")
     call screen level_clear(4, 3, l4_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -118,6 +119,7 @@ label ch4_B1:
 
     $ clear_chapter(4, 3)
     $ quick_menu = False
+    $ record_ending(4, "ch4_B1")
     call screen level_clear(4, 3, l4_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -137,6 +139,7 @@ label ch4_B2:
 
     $ clear_chapter(4, 2)
     $ quick_menu = False
+    $ record_ending(4, "ch4_B2")
     call screen level_clear(4, 2, l4_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -157,6 +160,7 @@ label ch4_B3:
 
     $ clear_chapter(4, 1)
     $ quick_menu = False
+    $ record_ending(4, "ch4_B3")
     call screen level_clear(4, 1, l4_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -193,6 +197,7 @@ label ch4_C1:
 
     $ clear_chapter(4, 3)
     $ quick_menu = False
+    $ record_ending(4, "ch4_C1")
     call screen level_clear(4, 3, l4_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -214,6 +219,7 @@ label ch4_C2:
 
     $ clear_chapter(4, 1)
     $ quick_menu = False
+    $ record_ending(4, "ch4_C2")
     call screen level_clear(4, 1, l4_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -247,6 +253,7 @@ label ch4_C3:
     police serious "把这次的教训，压成一句顺口溜——「[l4_tip]」"
 
     $ quick_menu = False
+    $ record_ending(4, "ch4_C3")
     call screen level_fail(4, l4_tip)
     $ quick_menu = True
     if _return == "retry":

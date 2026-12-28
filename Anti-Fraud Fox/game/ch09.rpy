@@ -45,6 +45,7 @@ label ch9_A:
 
     $ clear_chapter(9, 3)
     $ quick_menu = False
+    $ record_ending(9, "ch9_A")
     call screen level_clear(9, 3, l9_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -100,6 +101,7 @@ label ch9_B1:
 
     $ clear_chapter(9, 3)
     $ quick_menu = False
+    $ record_ending(9, "ch9_B1")
     call screen level_clear(9, 3, l9_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -119,6 +121,7 @@ label ch9_B2:
 
     $ clear_chapter(9, 2)
     $ quick_menu = False
+    $ record_ending(9, "ch9_B2")
     call screen level_clear(9, 2, l9_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -140,6 +143,7 @@ label ch9_B3:
 
     $ clear_chapter(9, 1)
     $ quick_menu = False
+    $ record_ending(9, "ch9_B3")
     call screen level_clear(9, 1, l9_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -177,6 +181,7 @@ label ch9_C1:
 
     $ clear_chapter(9, 3)
     $ quick_menu = False
+    $ record_ending(9, "ch9_C1")
     call screen level_clear(9, 3, l9_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -197,6 +202,7 @@ label ch9_C2:
 
     $ clear_chapter(9, 1)
     $ quick_menu = False
+    $ record_ending(9, "ch9_C2")
     call screen level_clear(9, 1, l9_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -219,6 +225,7 @@ label ch9_C3:
     police serious "真警察假警察，一句顺口溜就能分清——「[l9_tip]」"
 
     $ quick_menu = False
+    $ record_ending(9, "ch9_C3")
     call screen level_fail(9, l9_tip)
     $ quick_menu = True
     if _return == "retry":

@@ -40,6 +40,7 @@ label ch7_A:
 
     $ clear_chapter(7, 3)
     $ quick_menu = False
+    $ record_ending(7, "ch7_A")
     call screen level_clear(7, 3, l7_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -76,6 +77,7 @@ label ch7_B1:
 
     $ clear_chapter(7, 3)
     $ quick_menu = False
+    $ record_ending(7, "ch7_B1")
     call screen level_clear(7, 3, l7_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -94,6 +96,7 @@ label ch7_B2:
 
     $ clear_chapter(7, 2)
     $ quick_menu = False
+    $ record_ending(7, "ch7_B2")
     call screen level_clear(7, 2, l7_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -115,6 +118,7 @@ label ch7_B3:
 
     $ clear_chapter(7, 1)
     $ quick_menu = False
+    $ record_ending(7, "ch7_B3")
     call screen level_clear(7, 1, l7_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -154,6 +158,7 @@ label ch7_C1:
 
     $ clear_chapter(7, 3)
     $ quick_menu = False
+    $ record_ending(7, "ch7_C1")
     call screen level_clear(7, 3, l7_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -174,6 +179,7 @@ label ch7_C2:
 
     $ clear_chapter(7, 1)
     $ quick_menu = False
+    $ record_ending(7, "ch7_C2")
     call screen level_clear(7, 1, l7_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -196,6 +202,7 @@ label ch7_C3:
     police serious "账号交出去就收不回，记住这句顺口溜——「[l7_tip]」"
 
     $ quick_menu = False
+    $ record_ending(7, "ch7_C3")
     call screen level_fail(7, l7_tip)
     $ quick_menu = True
     if _return == "retry":

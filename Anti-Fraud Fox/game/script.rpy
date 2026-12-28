@@ -159,75 +159,174 @@ image l15_02_double = Transform("images/l15_02_double.webp", xsize=1280, ysize=7
 image l15_03_video = Transform("images/l15_03_video.webp", xsize=1280, ysize=720)
 
 
+## 角色立绘 ATL 微动画（坐标为缩放前基准，经 side_portrait zoom=0.255 后屏显幅度仅 ±2~9px，绝不遮挡文字）
+transform portrait_normal:
+    subpixel True
+    alpha 0.75
+    yoffset 24
+    parallel:
+        linear 0.14 alpha 1.0
+    parallel:
+        easeout 0.18 yoffset 0
+    block:
+        ease 1.7 yoffset -8
+        ease 1.7 yoffset 0
+        repeat
+
+transform portrait_laugh:
+    subpixel True
+    alpha 0.75
+    yoffset 16
+    parallel:
+        linear 0.12 alpha 1.0
+    parallel:
+        easeout 0.12 yoffset -32
+        easein 0.12 yoffset 0
+        easeout 0.10 yoffset -16
+        easein 0.10 yoffset 0
+    block:
+        ease 0.75 yoffset -12
+        ease 0.75 yoffset 0
+        repeat
+
+transform portrait_serious:
+    subpixel True
+    alpha 0.75
+    yoffset 22
+    zoom 0.97
+    parallel:
+        linear 0.12 alpha 1.0
+    parallel:
+        easeout 0.14 yoffset -6 zoom 1.03
+        easein 0.12 yoffset 0 zoom 1.0
+
+transform portrait_worried:
+    subpixel True
+    alpha 0.75
+    yoffset 14
+    parallel:
+        linear 0.14 alpha 1.0
+    parallel:
+        easeout 0.14 yoffset 0
+    block:
+        linear 0.05 xoffset -10
+        linear 0.05 xoffset 10
+        linear 0.05 xoffset -6
+        linear 0.05 xoffset 6
+        linear 0.05 xoffset 0
+        pause 1.35
+        repeat
+
+transform portrait_sad:
+    subpixel True
+    alpha 0.75
+    yoffset -8
+    parallel:
+        linear 0.18 alpha 1.0
+    parallel:
+        ease 0.35 yoffset 16
+    block:
+        ease 1.9 yoffset 22
+        ease 1.9 yoffset 16
+        repeat
+
+transform portrait_confused:
+    subpixel True
+    rotate_pad False
+    alpha 0.75
+    rotate 0.0
+    yoffset 16
+    parallel:
+        linear 0.14 alpha 1.0
+    parallel:
+        easeout 0.16 yoffset 0
+    ease 0.22 rotate -3.5
+    block:
+        ease 1.6 rotate -1.5
+        ease 1.6 rotate -3.5
+        repeat
+
+transform portrait_suspicious:
+    subpixel True
+    alpha 0.75
+    xoffset -8
+    yoffset 10
+    parallel:
+        linear 0.14 alpha 1.0
+    parallel:
+        easeout 0.22 xoffset 10 yoffset -6
+        ease 0.18 xoffset 6 yoffset -4
+
+
 ## 角色立绘（共用 side 标签，show 时自动替换上一个角色）
 ## 主角小狐狸「阿狐」的表情立绘（已抠透明底）
-image side mc = "images/mc_normal.webp"
-image side mc normal = "images/mc_normal.webp"
-image side mc serious = "images/mc_serious.webp"
-image side mc laugh = "images/mc_laugh.webp"
-image side mc worried = "images/mc_worried.webp"
-image side mc sad = "images/mc_sad.webp"
-image side mc confused = "images/mc_confused.webp"
+image side mc = At("images/mc_normal.webp", portrait_normal)
+image side mc normal = At("images/mc_normal.webp", portrait_normal)
+image side mc serious = At("images/mc_serious.webp", portrait_serious)
+image side mc laugh = At("images/mc_laugh.webp", portrait_laugh)
+image side mc worried = At("images/mc_worried.webp", portrait_worried)
+image side mc sad = At("images/mc_sad.webp", portrait_sad)
+image side mc confused = At("images/mc_confused.webp", portrait_confused)
 
 ## 其他角色的表情立绘（已抠透明底）
 ## 客服（浣熊诈骗犯）
-image side fraud = "images/fraud_normal.webp"
-image side fraud normal = "images/fraud_normal.webp"
-image side fraud serious = "images/fraud_serious.webp"
-image side fraud laugh = "images/fraud_laugh.webp"
-image side fraud worried = "images/fraud_worried.webp"
-image side fraud sad = "images/fraud_sad.webp"
-image side fraud suspicious = "images/fraud_suspicious.webp"
+image side fraud = At("images/fraud_normal.webp", portrait_normal)
+image side fraud normal = At("images/fraud_normal.webp", portrait_normal)
+image side fraud serious = At("images/fraud_serious.webp", portrait_serious)
+image side fraud laugh = At("images/fraud_laugh.webp", portrait_laugh)
+image side fraud worried = At("images/fraud_worried.webp", portrait_worried)
+image side fraud sad = At("images/fraud_sad.webp", portrait_sad)
+image side fraud suspicious = At("images/fraud_suspicious.webp", portrait_suspicious)
 
 ## 妈妈（小狐狸母亲）
-image side mom = "images/mom_normal.webp"
-image side mom normal = "images/mom_normal.webp"
-image side mom serious = "images/mom_serious.webp"
-image side mom laugh = "images/mom_laugh.webp"
-image side mom worried = "images/mom_worried.webp"
-image side mom sad = "images/mom_sad.webp"
-image side mom confused = "images/mom_confused.webp"
+image side mom = At("images/mom_normal.webp", portrait_normal)
+image side mom normal = At("images/mom_normal.webp", portrait_normal)
+image side mom serious = At("images/mom_serious.webp", portrait_serious)
+image side mom laugh = At("images/mom_laugh.webp", portrait_laugh)
+image side mom worried = At("images/mom_worried.webp", portrait_worried)
+image side mom sad = At("images/mom_sad.webp", portrait_sad)
+image side mom confused = At("images/mom_confused.webp", portrait_confused)
 
 ## 爸爸（小狐狸父亲）
-image side dad = "images/dad_normal.webp"
-image side dad normal = "images/dad_normal.webp"
-image side dad serious = "images/dad_serious.webp"
-image side dad laugh = "images/dad_laugh.webp"
-image side dad worried = "images/dad_worried.webp"
-image side dad sad = "images/dad_sad.webp"
-image side dad confused = "images/dad_confused.webp"
+image side dad = At("images/dad_normal.webp", portrait_normal)
+image side dad normal = At("images/dad_normal.webp", portrait_normal)
+image side dad serious = At("images/dad_serious.webp", portrait_serious)
+image side dad laugh = At("images/dad_laugh.webp", portrait_laugh)
+image side dad worried = At("images/dad_worried.webp", portrait_worried)
+image side dad sad = At("images/dad_sad.webp", portrait_sad)
+image side dad confused = At("images/dad_confused.webp", portrait_confused)
 
 ## 老师（猫头鹰老师）
 ## 翅膀展开较宽（原图 2175px），zoom 0.84 时屏显约 155px、右缘 x≈255，仍压住名字框（x=240 起）并逼近正文左界 268；
 ## 再降至 zoom 0.70：屏显约 129px、右缘 x≈229，完全让出名字框与对话正文（正文左界 x=268）。
-image side teacher = Transform("images/teacher_normal.webp", zoom=0.70)
-image side teacher normal = Transform("images/teacher_normal.webp", zoom=0.70)
-image side teacher serious = Transform("images/teacher_serious.webp", zoom=0.70)
-image side teacher laugh = Transform("images/teacher_laugh.webp", zoom=0.70)
-image side teacher worried = Transform("images/teacher_worried.webp", zoom=0.70)
-image side teacher sad = Transform("images/teacher_sad.webp", zoom=0.70)
-image side teacher suspicious = Transform("images/teacher_suspicious.webp", zoom=0.70)
+image side teacher = At(Transform("images/teacher_normal.webp", zoom=0.70), portrait_normal)
+image side teacher normal = At(Transform("images/teacher_normal.webp", zoom=0.70), portrait_normal)
+image side teacher serious = At(Transform("images/teacher_serious.webp", zoom=0.70), portrait_serious)
+image side teacher laugh = At(Transform("images/teacher_laugh.webp", zoom=0.70), portrait_laugh)
+image side teacher worried = At(Transform("images/teacher_worried.webp", zoom=0.70), portrait_worried)
+image side teacher sad = At(Transform("images/teacher_sad.webp", zoom=0.70), portrait_sad)
+image side teacher suspicious = At(Transform("images/teacher_suspicious.webp", zoom=0.70), portrait_suspicious)
 
 ## 反诈警察（狗狗警长）
-image side police = "images/police_normal.webp"
-image side police normal = "images/police_normal.webp"
-image side police serious = "images/police_serious.webp"
-image side police laugh = "images/police_laugh.webp"
-image side police sad = "images/police_sad.webp"
-image side police suspicious = "images/police_suspicious.webp"
-image side police confused = "images/police_confused.webp"
+image side police = At("images/police_normal.webp", portrait_normal)
+image side police normal = At("images/police_normal.webp", portrait_normal)
+image side police serious = At("images/police_serious.webp", portrait_serious)
+image side police laugh = At("images/police_laugh.webp", portrait_laugh)
+image side police sad = At("images/police_sad.webp", portrait_sad)
+image side police suspicious = At("images/police_suspicious.webp", portrait_suspicious)
+image side police confused = At("images/police_confused.webp", portrait_confused)
 
 ## 小兔（阿狐的同学，ch03 冒充同学案受害人）
 ## 小兔耳朵展开特别宽（原图 2265px），附加 zoom 0.81 缩小屏显宽度，
 ## 使其右缘不超过对话文本左界（x=268），避免遮挡文字。
-image side rabbit = Transform("images/rabbit_normal.webp", zoom=0.81)
-image side rabbit normal = Transform("images/rabbit_normal.webp", zoom=0.81)
-image side rabbit serious = Transform("images/rabbit_serious.webp", zoom=0.81)
-image side rabbit laugh = Transform("images/rabbit_laugh.webp", zoom=0.81)
-image side rabbit worried = Transform("images/rabbit_worried.webp", zoom=0.81)
-image side rabbit sad = Transform("images/rabbit_sad.webp", zoom=0.81)
-image side rabbit suspicious = Transform("images/rabbit_suspicious.webp", zoom=0.81)
-image side rabbit confused = Transform("images/rabbit_confused.webp", zoom=0.81)
+image side rabbit = At(Transform("images/rabbit_normal.webp", zoom=0.81), portrait_normal)
+image side rabbit normal = At(Transform("images/rabbit_normal.webp", zoom=0.81), portrait_normal)
+image side rabbit serious = At(Transform("images/rabbit_serious.webp", zoom=0.81), portrait_serious)
+image side rabbit laugh = At(Transform("images/rabbit_laugh.webp", zoom=0.81), portrait_laugh)
+image side rabbit worried = At(Transform("images/rabbit_worried.webp", zoom=0.81), portrait_worried)
+image side rabbit sad = At(Transform("images/rabbit_sad.webp", zoom=0.81), portrait_sad)
+image side rabbit suspicious = At(Transform("images/rabbit_suspicious.webp", zoom=0.81), portrait_suspicious)
+image side rabbit confused = At(Transform("images/rabbit_confused.webp", zoom=0.81), portrait_confused)
 
 
 ## 对话框左侧立绘（缩小、底部对齐）
@@ -294,6 +393,7 @@ init python:
     def reset_progress():
         persistent.unlocked = 1
         persistent.stars = {}
+        persistent.endings = {}
         TeacherDemo.enabled = False
         renpy.save_persistent()
         renpy.notify(_("进度已重置"))

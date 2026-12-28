@@ -1638,6 +1638,7 @@ screen level_select():
             color "#ffffff"
             outlines [(3, "#0a3d62", 0, 0), (1, "#000000", 0, 0)]
 
+        $ _end_got, _end_total = total_ending_counts()
         if TeacherDemo.enabled:
             text _("演示模式已开启 · 全部 15 关已开放（不改写存档）· 总星数 [total_stars()] / [len(CHAPTER_NAMES) * 3] ★"):
                 xalign 0.5
@@ -1645,7 +1646,7 @@ screen level_select():
                 color "#ffe28a"
                 outlines [(1, "#000000", 0, 0)]
         else:
-            text _("已解锁至第 [persistent.unlocked] 关 · 总星数 [total_stars()] / [len(CHAPTER_NAMES) * 3] ★"):
+            text _("已解锁至第 [persistent.unlocked] 关 · 总星数 [total_stars()] / [len(CHAPTER_NAMES) * 3] ★ · 结局 [_end_got]/[_end_total]"):
                 xalign 0.5
                 size 21
                 color "#eaf4ff"
@@ -1661,9 +1662,10 @@ screen level_select():
             if i <= persistent.unlocked or TeacherDemo.enabled:
 
                 $ _stars = min(persistent.stars.get(str(i), 0), 3)
+                $ _eg, _et = chapter_ending_counts(i)
 
                 button:
-                    xysize (170, 94)
+                    xysize (170, 96)
                     action Return(i)
                     background Solid("#000000b0")
                     hover_background Solid("#2a9df4cc")
@@ -1681,15 +1683,15 @@ screen level_select():
                             size 16
                             color "#d9e9ff"
                             outlines [(1, "#000000", 0, 0)]
-                        text ("{color=#ffd54a}" + "★" * _stars + "{/color}" + "{color=#999999}" + "☆" * (3 - _stars) + "{/color}"):
+                        text ("{color=#ffd54a}" + "★" * _stars + "{/color}" + "{color=#999999}" + "☆" * (3 - _stars) + "{/color}  {color=#9fb3c8}" + str(_eg) + "/" + str(_et) + "{/color}"):
                             xalign 0.5
-                            size 15
+                            size 14
                             outlines [(1, "#000000", 0, 0)]
 
             else:
 
                 button:
-                    xysize (170, 94)
+                    xysize (170, 96)
                     action None
                     background Solid("#00000060")
 
@@ -1710,7 +1712,7 @@ screen level_select():
         yalign 0.93
         spacing 36
 
-        textbutton _("防诈口诀手册"):
+        textbutton _("口诀与骗术档案"):
             style "result_button"
             action Show("tips_handbook")
 
@@ -1827,107 +1829,7 @@ screen level_fail(chapter, tip):
             textbutton _("返回选关") style "result_button" action Return("back")
 
 
-## 防诈口诀手册（选关页弹窗，收纳已通关关卡口诀）
-screen tips_handbook():
-
-    modal True
-    zorder 150
-
-    key "game_menu" action Hide("tips_handbook")
-
-    add Solid("#000000b8")
-
-    frame at result_appear:
-        xalign 0.5
-        yalign 0.5
-        xysize (1060, 620)
-        padding (32, 24)
-        background Solid("#0b1f36f2")
-
-        vbox:
-            spacing 16
-            xfill True
-            yfill True
-
-            hbox:
-                xfill True
-
-                vbox:
-                    spacing 4
-                    text _("防诈口诀手册"):
-                        size 34
-                        bold True
-                        color "#ffffff"
-                        outlines [(2, "#000000", 0, 0)]
-                    text _("已收录 [unlocked_tip_count()] / [len(CHAPTER_NAMES)] 条"):
-                        size 18
-                        color "#ffd54a"
-
-                textbutton _("关闭"):
-                    xalign 1.0
-                    yalign 0.5
-                    style "result_button"
-                    xsize 140
-                    ysize 44
-                    action Hide("tips_handbook")
-
-            viewport:
-                scrollbars "vertical"
-                mousewheel True
-                draggable True
-                pagekeys True
-                xfill True
-                ysize 480
-
-                vbox:
-                    spacing 12
-                    xfill True
-
-                    for i in range(1, len(CHAPTER_NAMES) + 1):
-                        $ _collected = (str(i) in persistent.stars) or TeacherDemo.enabled
-                        $ _stars = min(persistent.stars.get(str(i), 0), 3)
-
-                        if _collected:
-                            frame:
-                                xfill True
-                                padding (18, 12)
-                                background Solid("#143558e0")
-
-                                vbox:
-                                    spacing 6
-                                    xfill True
-
-                                    hbox:
-                                        xfill True
-                                        text (__("第 [i] 关") + " · " + __(CHAPTER_NAMES[i - 1])):
-                                            size 20
-                                            bold True
-                                            color "#7cc4ff"
-                                        text ("{color=#ffd54a}" + "★" * _stars + "{/color}" + "{color=#778899}" + "☆" * (3 - _stars) + "{/color}"):
-                                            xalign 1.0
-                                            size 18
-
-                                    text __(get_chapter_tip(i)):
-                                        style "handbook_tip_text"
-
-                        else:
-                            frame:
-                                xfill True
-                                padding (18, 12)
-                                background Solid("#0c1a2bcc")
-
-                                vbox:
-                                    spacing 4
-                                    xfill True
-
-                                    text (__("第 [i] 关") + " · " + __(CHAPTER_NAMES[i - 1])):
-                                        size 20
-                                        color "#7f8fa6"
-                                    text _("通关第 [i] 关后收录本关防骗口诀"):
-                                        size 18
-                                        color "#5c6b7c"
-
-
+## 防诈口诀手册与骗术档案弹窗已迁移至 game/archive_ui.rpy
 style handbook_tip_text is gui_text:
     size 20
     color "#ffffff"

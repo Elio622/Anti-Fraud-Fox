@@ -73,6 +73,7 @@ label ch2_ask_mom:
 
     $ clear_chapter(2, 2)
     $ quick_menu = False
+    $ record_ending(2, "ch2_ask_mom")
     call screen level_clear(2, 2, l2_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -89,6 +90,7 @@ label ch2_skip:
 
     $ clear_chapter(2, 3)
     $ quick_menu = False
+    $ record_ending(2, "ch2_skip")
     call screen level_clear(2, 3, l2_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -131,6 +133,7 @@ label ch2_ask_teacher:
 
     $ clear_chapter(2, 2)
     $ quick_menu = False
+    $ record_ending(2, "ch2_ask_teacher")
     call screen level_clear(2, 2, l2_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -152,6 +155,7 @@ label ch2_refuse:
 
     $ clear_chapter(2, 3)
     $ quick_menu = False
+    $ record_ending(2, "ch2_refuse")
     call screen level_clear(2, 3, l2_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -171,6 +175,7 @@ label ch2_hide:
     police serious "这堂课不便宜，换成一句顺口溜记住它——「[l2_tip]」"
 
     $ quick_menu = False
+    $ record_ending(2, "ch2_hide")
     call screen level_fail(2, l2_tip)
     $ quick_menu = True
     if _return == "retry":
@@ -198,6 +203,7 @@ label ch2_report:
 
     $ clear_chapter(2, 1)
     $ quick_menu = False
+    $ record_ending(2, "ch2_report")
     call screen level_clear(2, 1, l2_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -219,6 +225,7 @@ label ch2_tell_teacher:
 
     $ clear_chapter(2, 1)
     $ quick_menu = False
+    $ record_ending(2, "ch2_tell_teacher")
     call screen level_clear(2, 1, l2_tip)
     $ quick_menu = True
     jump after_level_clear

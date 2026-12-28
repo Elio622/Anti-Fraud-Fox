@@ -52,6 +52,7 @@ label ch3_A:
 
     $ clear_chapter(3, 3)
     $ quick_menu = False
+    $ record_ending(3, "ch3_A")
     call screen level_clear(3, 3, l3_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -94,6 +95,7 @@ label ch3_B1:
 
     $ clear_chapter(3, 3)
     $ quick_menu = False
+    $ record_ending(3, "ch3_B1")
     call screen level_clear(3, 3, l3_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -115,6 +117,7 @@ label ch3_B2:
 
     $ clear_chapter(3, 2)
     $ quick_menu = False
+    $ record_ending(3, "ch3_B2")
     call screen level_clear(3, 2, l3_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -137,6 +140,7 @@ label ch3_B3:
 
     $ clear_chapter(3, 1)
     $ quick_menu = False
+    $ record_ending(3, "ch3_B3")
     call screen level_clear(3, 1, l3_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -176,6 +180,7 @@ label ch3_C1:
 
     $ clear_chapter(3, 3)
     $ quick_menu = False
+    $ record_ending(3, "ch3_C1")
     call screen level_clear(3, 3, l3_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -201,6 +206,7 @@ label ch3_C2:
 
     $ clear_chapter(3, 1)
     $ quick_menu = False
+    $ record_ending(3, "ch3_C2")
     call screen level_clear(3, 1, l3_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -229,6 +235,7 @@ label ch3_C3:
     police serious "同一个坑别栽第二次，记住这句顺口溜——「[l3_tip]」"
 
     $ quick_menu = False
+    $ record_ending(3, "ch3_C3")
     call screen level_fail(3, l3_tip)
     $ quick_menu = True
     if _return == "retry":

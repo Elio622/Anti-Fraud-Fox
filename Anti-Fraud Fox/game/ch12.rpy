@@ -42,6 +42,7 @@ label ch12_A:
 
     $ clear_chapter(12, 3)
     $ quick_menu = False
+    $ record_ending(12, "ch12_A")
     call screen level_clear(12, 3, l12_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -78,6 +79,7 @@ label ch12_B1:
 
     $ clear_chapter(12, 3)
     $ quick_menu = False
+    $ record_ending(12, "ch12_B1")
     call screen level_clear(12, 3, l12_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -96,6 +98,7 @@ label ch12_B2:
 
     $ clear_chapter(12, 2)
     $ quick_menu = False
+    $ record_ending(12, "ch12_B2")
     call screen level_clear(12, 2, l12_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -115,6 +118,7 @@ label ch12_B3:
 
     $ clear_chapter(12, 1)
     $ quick_menu = False
+    $ record_ending(12, "ch12_B3")
     call screen level_clear(12, 1, l12_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -149,6 +153,7 @@ label ch12_C1:
 
     $ clear_chapter(12, 3)
     $ quick_menu = False
+    $ record_ending(12, "ch12_C1")
     call screen level_clear(12, 3, l12_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -168,6 +173,7 @@ label ch12_C2:
 
     $ clear_chapter(12, 1)
     $ quick_menu = False
+    $ record_ending(12, "ch12_C2")
     call screen level_clear(12, 1, l12_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -189,6 +195,7 @@ label ch12_C3:
     police serious "缺钱不可怕，忘了这句话才可怕——「[l12_tip]」"
 
     $ quick_menu = False
+    $ record_ending(12, "ch12_C3")
     call screen level_fail(12, l12_tip)
     $ quick_menu = True
     if _return == "retry":

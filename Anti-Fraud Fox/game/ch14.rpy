@@ -44,6 +44,7 @@ label ch14_A:
 
     $ clear_chapter(14, 3)
     $ quick_menu = False
+    $ record_ending(14, "ch14_A")
     call screen level_clear(14, 3, l14_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -100,6 +101,7 @@ label ch14_B1:
 
     $ clear_chapter(14, 3)
     $ quick_menu = False
+    $ record_ending(14, "ch14_B1")
     call screen level_clear(14, 3, l14_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -121,6 +123,7 @@ label ch14_B2:
 
     $ clear_chapter(14, 2)
     $ quick_menu = False
+    $ record_ending(14, "ch14_B2")
     call screen level_clear(14, 2, l14_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -140,6 +143,7 @@ label ch14_B3:
 
     $ clear_chapter(14, 1)
     $ quick_menu = False
+    $ record_ending(14, "ch14_B3")
     call screen level_clear(14, 1, l14_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -180,6 +184,7 @@ label ch14_C1:
 
     $ clear_chapter(14, 3)
     $ quick_menu = False
+    $ record_ending(14, "ch14_C1")
     call screen level_clear(14, 3, l14_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -200,6 +205,7 @@ label ch14_C2:
 
     $ clear_chapter(14, 1)
     $ quick_menu = False
+    $ record_ending(14, "ch14_C2")
     call screen level_clear(14, 1, l14_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -221,6 +227,7 @@ label ch14_C3:
     police serious "脸能造假、声音能造假，这句话造不了假——「[l14_tip]」"
 
     $ quick_menu = False
+    $ record_ending(14, "ch14_C3")
     call screen level_fail(14, l14_tip)
     $ quick_menu = True
     if _return == "retry":

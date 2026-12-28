@@ -43,6 +43,7 @@ label ch13_A:
 
     $ clear_chapter(13, 3)
     $ quick_menu = False
+    $ record_ending(13, "ch13_A")
     call screen level_clear(13, 3, l13_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -80,6 +81,7 @@ label ch13_B1:
 
     $ clear_chapter(13, 3)
     $ quick_menu = False
+    $ record_ending(13, "ch13_B1")
     call screen level_clear(13, 3, l13_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -99,6 +101,7 @@ label ch13_B2:
 
     $ clear_chapter(13, 2)
     $ quick_menu = False
+    $ record_ending(13, "ch13_B2")
     call screen level_clear(13, 2, l13_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -120,6 +123,7 @@ label ch13_B3:
 
     $ clear_chapter(13, 1)
     $ quick_menu = False
+    $ record_ending(13, "ch13_B3")
     call screen level_clear(13, 1, l13_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -156,6 +160,7 @@ label ch13_C1:
 
     $ clear_chapter(13, 3)
     $ quick_menu = False
+    $ record_ending(13, "ch13_C1")
     call screen level_clear(13, 3, l13_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -176,6 +181,7 @@ label ch13_C2:
 
     $ clear_chapter(13, 1)
     $ quick_menu = False
+    $ record_ending(13, "ch13_C2")
     call screen level_clear(13, 1, l13_tip)
     $ quick_menu = True
     jump after_level_clear
@@ -197,6 +203,7 @@ label ch13_C3:
     police serious "下次弹窗再跳出来，先想想这句顺口溜——「[l13_tip]」"
 
     $ quick_menu = False
+    $ record_ending(13, "ch13_C3")
     call screen level_fail(13, l13_tip)
     $ quick_menu = True
     if _return == "retry":

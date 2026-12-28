@@ -52,6 +52,7 @@ label ch1_A:
     $ quick_menu = False
     stop music fadeout 0.5
     play sound "audio/se_win.wav"
+    $ record_ending(1, "ch1_A")
     call screen level_clear(1, 3, l1_tip)
     stop sound
     $ quick_menu = True
@@ -98,6 +99,7 @@ label ch1_B1:
     $ quick_menu = False
     stop music fadeout 0.5
     play sound "audio/se_win.wav"
+    $ record_ending(1, "ch1_B1")
     call screen level_clear(1, 3, l1_tip)
     stop sound
     $ quick_menu = True
@@ -123,6 +125,7 @@ label ch1_B2:
     $ quick_menu = False
     stop music fadeout 0.5
     play sound "audio/se_flat.wav"
+    $ record_ending(1, "ch1_B2")
     call screen level_clear(1, 2, l1_tip)
     stop sound
     $ quick_menu = True
@@ -152,6 +155,7 @@ label ch1_B3:
     $ quick_menu = False
     stop music fadeout 0.5
     play sound "audio/se_flat.wav"
+    $ record_ending(1, "ch1_B3")
     call screen level_clear(1, 1, l1_tip)
     stop sound
     $ quick_menu = True
@@ -201,6 +205,7 @@ label ch1_C1:
     $ quick_menu = False
     stop music fadeout 0.5
     play sound "audio/se_win.wav"
+    $ record_ending(1, "ch1_C1")
     call screen level_clear(1, 3, l1_tip)
     stop sound
     $ quick_menu = True
@@ -229,6 +234,7 @@ label ch1_C2:
     $ quick_menu = False
     stop music fadeout 0.5
     play sound "audio/se_flat.wav"
+    $ record_ending(1, "ch1_C2")
     call screen level_clear(1, 1, l1_tip)
     stop sound
     $ quick_menu = True
@@ -264,6 +270,7 @@ label ch1_C3:
     $ quick_menu = False
     stop music fadeout 0.5
     play sound "audio/se_fail.wav"
+    $ record_ending(1, "ch1_C3")
     call screen level_fail(1, l1_tip)
     stop sound
     $ quick_menu = True
