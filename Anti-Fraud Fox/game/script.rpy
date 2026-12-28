@@ -364,6 +364,8 @@ init python:
         persistent.stars = {}
     # 早期版本为 5 星制，旧存档可能存了 5 星；统一把星级修正到 3 星以内
     persistent.stars = {k: min(v, 3) for k, v in dict(persistent.stars).items()}
+    if persistent.bonus_96110_stars is None:
+        persistent.bonus_96110_stars = 0
 
 
 ## 通关记录函数：通关本关并记录最佳星级
@@ -404,6 +406,7 @@ init python:
             "plays": 0,
             "correct": 0,
         }
+        persistent.bonus_96110_stars = 0
         TeacherDemo.enabled = False
         renpy.save_persistent()
         renpy.notify(_("进度已重置"))
@@ -436,6 +439,22 @@ init python:
         if TeacherDemo.enabled:
             return len(CHAPTER_NAMES)
         return sum(1 for i in range(1, len(CHAPTER_NAMES) + 1) if str(i) in persistent.stars)
+
+    def bonus_96110_cleared_count():
+        return sum(1 for i in range(1, len(CHAPTER_NAMES) + 1) if str(i) in (persistent.stars or {}))
+
+    def bonus_96110_unlocked():
+        if TeacherDemo.enabled:
+            return True
+        return bonus_96110_cleared_count() >= len(CHAPTER_NAMES)
+
+    def clear_bonus_96110(stars):
+        if TeacherDemo.enabled:
+            return
+        cur = int(persistent.bonus_96110_stars or 0)
+        if stars > cur:
+            persistent.bonus_96110_stars = min(int(stars), 3)
+            renpy.save_persistent()
 
 
 ## 倒计时施压抉择（试点：第 9、14、15 关高压节点）
@@ -470,6 +489,8 @@ label select_level:
         return
     # 进入新关卡前清空对话历史，避免上一关的对话残留到下一关（重试同理）
     $ _history_list = []
+    if _level == "bonus_96110":
+        jump ch_96110
     jump expression "ch%d" % _level
 
 

@@ -466,3 +466,27 @@ translate english style level_select_quiz_button_text:
 translate english style level_select_quiz_locked_button_text:
     size 16
 
+# TODO: Translation updated at 2026-12-28 20:58
+
+translate english strings:
+
+    # game/screens.rpy:1727
+    old "★ 特别番外关：扮演 96110 反诈小小接线员"
+    new "★ Bonus Episode: 96110 Junior Anti-Fraud Operator"
+
+    # game/screens.rpy:1736
+    old "立即上岗 →"
+    new "Start Shift →"
+
+    # game/screens.rpy:1747
+    old "通关全部 15 个主线关卡后，即可解锁「96110 接线员」特别番外关！"
+    new "Clear all 15 main levels to unlock the 96110 Operator Bonus Episode!"
+
+    # game/screens.rpy:1752
+    old "特别番外关：扮演 96110 反诈小小接线员"
+    new "Bonus Episode: 96110 Junior Anti-Fraud Operator"
+
+    # game/screens.rpy:1755
+    old "全通 15 关解锁（当前 [_b96_clr]/15）"
+    new "Clear all 15 levels to unlock ([_b96_clr]/15)"
+

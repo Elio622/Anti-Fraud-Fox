@@ -1655,7 +1655,7 @@ screen level_select():
 
     grid 5 3:
         xalign 0.5
-        yalign 0.52
+        yalign 0.48
         spacing 16
 
         for i in range(1, 16):
@@ -1707,6 +1707,56 @@ screen level_select():
                             xalign 0.5
                             size 16
                             color "#6f6f6f"
+
+    # 特别番外关：扮演 96110 反诈小小接线员（全通 15 关或演示模式解锁）
+    $ _b96_ok = bonus_96110_unlocked()
+    $ _b96_stars = min(int(persistent.bonus_96110_stars or 0), 3)
+    $ _b96_clr = bonus_96110_cleared_count()
+
+    if _b96_ok:
+        button:
+            style "bonus_96110_button"
+            xalign 0.5
+            yalign 0.82
+            action Return("bonus_96110")
+
+            hbox:
+                xfill True
+                yalign 0.5
+                spacing 12
+                text _("★ 特别番外关：扮演 96110 反诈小小接线员"):
+                    style "bonus_96110_title"
+                    yalign 0.5
+                if _b96_stars > 0:
+                    text ("{color=#ffd54a}" + "★" * _b96_stars + "{/color}{color=#8ea8c3}" + "☆" * (3 - _b96_stars) + "{/color}"):
+                        xalign 1.0
+                        yalign 0.5
+                        size 20
+                else:
+                    text _("立即上岗 →"):
+                        xalign 1.0
+                        yalign 0.5
+                        size 18
+                        bold True
+                        color "#ffe28a"
+    else:
+        button:
+            style "bonus_96110_locked_button"
+            xalign 0.5
+            yalign 0.82
+            action Notify(_("通关全部 15 个主线关卡后，即可解锁「96110 接线员」特别番外关！"))
+
+            hbox:
+                xfill True
+                yalign 0.5
+                text _("特别番外关：扮演 96110 反诈小小接线员"):
+                    style "bonus_96110_locked_title"
+                    yalign 0.5
+                text _("全通 15 关解锁（当前 [_b96_clr]/15）"):
+                    xalign 1.0
+                    yalign 0.5
+                    size 16
+                    color "#8ea8c3"
 
     hbox:
         xalign 0.5
@@ -1796,6 +1846,30 @@ style level_select_quiz_locked_button_text is button_text:
     color "#9fb3c8"
     hover_color "#dbeafe"
     outlines [(1, "#000000", 0, 0)]
+
+style bonus_96110_button is button:
+    xsize 914
+    ysize 46
+    padding (24, 0)
+    background Solid("#0c3564e0")
+    hover_background Solid("#1d5fa8ee")
+
+style bonus_96110_title is gui_text:
+    size 20
+    bold True
+    color "#ffffff"
+    outlines [(1, "#000000", 0, 0)]
+
+style bonus_96110_locked_button is button:
+    xsize 914
+    ysize 46
+    padding (24, 0)
+    background Solid("#09192acc")
+    hover_background Solid("#122a44dd")
+
+style bonus_96110_locked_title is gui_text:
+    size 18
+    color "#94a3b8"
 
 style result_tip_frame is frame:
     xalign 0.5
