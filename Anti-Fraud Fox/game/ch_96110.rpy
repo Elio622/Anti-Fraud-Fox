@@ -5,12 +5,8 @@
 
 define l_96110_tip = "96110来电一定接，遇事冷静别慌乱；不点外链不共享，断网留证速报警！"
 
-## 警情三专属新角色：涉险学生家长「周叔叔」（非阿狐爸爸）
-## TODO：待生成新角色立绘 uncle_worried.webp / uncle_laugh.webp 后，将下方 Null() 替换为 At("images/uncle_xxx.webp", portrait_xxx)
+## 警情三专属新角色：涉险学生家长「周叔叔」（梅花鹿，立绘注册于 script.rpy）
 define caller_uncle = Character("周叔叔", who_color="#ffffff", who_outlines=[(2, "#000000", 0, 0)], image="uncle")
-image side uncle = Null()
-image side uncle worried = Null()
-image side uncle laugh = Null()
 
 
 label ch_96110:
@@ -23,7 +19,7 @@ label ch_96110:
     $ op_c3_ok = False
 
     # ======================== 序幕：上岗 96110 预警中心 ========================
-    scene l2_police_station with scene_fade
+    scene l_96110_console with scene_fade
     n "周六下午，顺利通过全部十五关反诈试炼的阿狐，受邀来到市反诈中心参加「96110 一日小小志愿接线员」体验。"
     n "值班大厅里大屏闪烁着实时预警地图，电话座机和接警耳机整齐地摆在桌前。"
 
@@ -47,7 +43,7 @@ label ch_96110:
     )
     $ quick_menu = True
 
-    scene l1_police with scene_dissolve
+    scene l_96110_console with scene_dissolve
     mc serious "您好，这里是 96110 反诈中心志愿坐席，请问您现在遇到什么情况？别着急，慢慢说。"
     rabbit worried "呜呜……是阿狐吗？太好了！我刚才加了一个明星应援群，有个自称「工作室法务」的人私聊我，说我转发了未公开照片已经违法立案了！"
     rabbit sad "他发来一张盖红章的「传票」，说只要我偷偷拿妈妈手机扫个二维码做「清白认证」就撤案，还威胁我绝对不许告诉爸妈和老师，不然要开除我学籍……"
@@ -108,7 +104,7 @@ label ch_96110_c1_weak:
 
 # ======================== 警情二：林老师来电（高仿头像进班级群收资料费） ========================
 label ch_96110_case2:
-    scene l2_police_station with scene_dissolve
+    scene l_96110_console with scene_dissolve
     n "刚记完第一份接警单，二号线路紧跟着响了起来——来电显示是学校班主任林老师！"
 
     $ quick_menu = False
@@ -159,7 +155,7 @@ label ch_96110_c2_good:
 
 label ch_96110_c2_bad:
     mc confused "林老师您先私聊那个假号核实一下，先别在群里发消息，免得家长们慌乱……"
-    scene l1_police with shock_flash
+    scene l_96110_alert with shock_flash
     with vpunch
     teacher worried "不好了！就犹豫这十几秒，群里又多出三位家长付款截图了！"
     police serious "林老师立刻在群里语音加文字喊停！先把假号资料截屏再踢出群，马上通知所有已转钱家长拨打 110 止付！"
@@ -177,7 +173,7 @@ label ch_96110_c2_weak:
 
 # ======================== 警情三（终极高压）：96110 主动外呼劝阻「假公检法 + 屏幕共享」 ========================
 label ch_96110_case3:
-    scene l2_police_station with shock_flash
+    scene l_96110_alert with shock_flash
     with vpunch
     n "突然，反诈中心大屏最上方跳出刺眼的红色高危弹窗！"
     police serious "紧急预警！系统监测到辖区一位学生家长正和境外涉诈号码通话 18 分钟，刚刚安装了屏幕共享软件，随时可能泄露短信验证码！"
@@ -189,13 +185,13 @@ label ch_96110_case3:
         caller="96110 主动外呼 · 周叔叔",
         number="136****8805 · 正在屏幕共享中",
         call_type="safe",
-        avatar=None,  # TODO: 待生成立绘后替换为 "images/uncle_worried.webp"
+        avatar="images/uncle_worried.webp",
         outgoing=True,
         time_str="14:32"
     )
     $ quick_menu = True
 
-    scene l1_police with scene_dissolve
+    scene l_96110_alert with scene_dissolve
     caller_uncle worried "喂……96110？可另一头自称「市公安局张警官」的人正在跟我开屏幕共享呢，他说我银行卡涉嫌洗钱，正催我念出刚收到的短信验证码做「资金清查」……"
     fraud serious "（电话背景里传来焦躁吼声）别接陌生电话！那是干扰线路！验证码马上过期，快念出来，不然立刻冻结你全家账户！"
     caller_uncle worried "哎呀两边都在说话，我脑子全懵了，验证码短信刚弹出来，我到底该信谁啊？！"
@@ -212,7 +208,7 @@ label ch_96110_case3:
             jump ch_96110_c3_wrong
 
 label ch_96110_c3_timeout:
-    scene l1_police with shock_flash
+    scene l_96110_alert with shock_flash
     with vpunch
     police serious "时间紧迫，我切强制扩音！周叔叔立刻捂住嘴别念验证码！对方是境外诈骗犯，立刻挂断并退出屏幕共享！"
     caller_uncle worried "啊——吓死我了！听警长这一嗓子我彻底清醒了，我刚刚把那个假警官挂掉了！"
@@ -220,7 +216,7 @@ label ch_96110_c3_timeout:
     jump ch_96110_c3_followup
 
 label ch_96110_c3_wrong:
-    scene l1_police with shock_flash
+    scene l_96110_alert with shock_flash
     with vpunch
     caller_uncle worried "啊？你也要我身份证号，或者说明天再查？那另一头说现在就冻结我卡啊……"
     police serious "阿狐，紧急劝阻不能拖延，更不能向惊慌的群众索要银行卡号！我来接管！"
@@ -266,7 +262,7 @@ label ch_96110_c3_f_bad:
 
 # ======================== 番外关结算 ========================
 label ch_96110_ending:
-    scene l2_police_station with scene_dissolve
+    scene l_96110_clear with scene_dissolve
     n "夕阳照进反诈中心大厅，三起紧急警情终于全部处置完毕。阿狐摘下耳机，手心还微微出汗。"
 
     if op_score >= 4:

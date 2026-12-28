@@ -158,6 +158,11 @@ image l15_01_morning = Transform("images/l15_01_morning.webp", xsize=1280, ysize
 image l15_02_double = Transform("images/l15_02_double.webp", xsize=1280, ysize=720)
 image l15_03_video = Transform("images/l15_03_video.webp", xsize=1280, ysize=720)
 
+## 96110 番外关专属场景插图
+image l_96110_console = Transform("images/l_96110_console.webp", xsize=1280, ysize=720)
+image l_96110_alert = Transform("images/l_96110_alert.webp", xsize=1280, ysize=720)
+image l_96110_clear = Transform("images/l_96110_clear.webp", xsize=1280, ysize=720)
+
 
 ## 角色立绘 ATL 微动画（坐标为缩放前基准，经 side_portrait zoom=0.255 后屏显幅度仅 ±2~9px，绝不遮挡文字）
 transform portrait_normal:
@@ -327,6 +332,13 @@ image side rabbit worried = At(Transform("images/rabbit_worried.webp", zoom=0.81
 image side rabbit sad = At(Transform("images/rabbit_sad.webp", zoom=0.81), portrait_sad)
 image side rabbit suspicious = At(Transform("images/rabbit_suspicious.webp", zoom=0.81), portrait_suspicious)
 image side rabbit confused = At(Transform("images/rabbit_confused.webp", zoom=0.81), portrait_confused)
+
+## 周叔叔（梅花鹿家长，96110 番外关警情三求助人）
+## 鹿耳展开略宽（595px），附加 zoom 0.88 后右缘 x≈233，完整避开名字框（x=240）与正文左界（x=268）。
+image side uncle = At(Transform("images/uncle_normal.webp", zoom=0.88), portrait_normal)
+image side uncle normal = At(Transform("images/uncle_normal.webp", zoom=0.88), portrait_normal)
+image side uncle worried = At(Transform("images/uncle_worried.webp", zoom=0.88), portrait_worried)
+image side uncle laugh = At(Transform("images/uncle_laugh.webp", zoom=0.88), portrait_laugh)
 
 
 ## 对话框左侧立绘（缩小、底部对齐）
