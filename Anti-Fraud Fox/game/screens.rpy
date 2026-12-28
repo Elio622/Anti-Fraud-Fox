@@ -1639,6 +1639,7 @@ screen level_select():
             outlines [(3, "#0a3d62", 0, 0), (1, "#000000", 0, 0)]
 
         $ _end_got, _end_total = total_ending_counts()
+        $ _rank_name = __(get_current_rank()[0][2])
         if TeacherDemo.enabled:
             text _("演示模式已开启 · 全部 15 关已开放（不改写存档）· 总星数 [total_stars()] / [len(CHAPTER_NAMES) * 3] ★"):
                 xalign 0.5
@@ -1646,7 +1647,7 @@ screen level_select():
                 color "#ffe28a"
                 outlines [(1, "#000000", 0, 0)]
         else:
-            text _("已解锁至第 [persistent.unlocked] 关 · 总星数 [total_stars()] / [len(CHAPTER_NAMES) * 3] ★ · 结局 [_end_got]/[_end_total]"):
+            text _("[_rank_name] · 已解锁第 [persistent.unlocked] 关 · 总星数 [total_stars()]/[len(CHAPTER_NAMES) * 3] ★ · 结局 [_end_got]/[_end_total]"):
                 xalign 0.5
                 size 21
                 color "#eaf4ff"
@@ -1710,11 +1711,15 @@ screen level_select():
     hbox:
         xalign 0.5
         yalign 0.93
-        spacing 36
+        spacing 28
 
         textbutton _("口诀与骗术档案"):
             style "result_button"
-            action Show("tips_handbook")
+            action Show("tips_handbook", initial_tab="tips")
+
+        textbutton _("段位与勋章墙"):
+            style "result_button"
+            action Show("tips_handbook", initial_tab="badges")
 
         textbutton _("返回主菜单"):
             style "result_button"

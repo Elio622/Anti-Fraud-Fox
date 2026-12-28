@@ -234,6 +234,7 @@ init python:
             d[key] = lst
             persistent.endings = d
             renpy.save_persistent()
+        check_badges(notify=True)
 
     def chapter_ending_counts(ch):
         total = len(CHAPTER_ENDINGS.get(ch, []))
@@ -286,51 +287,66 @@ screen tips_handbook(initial_tab="tips"):
     frame at result_appear:
         xalign 0.5
         yalign 0.5
-        xysize (1120, 640)
-        padding (28, 22)
+        xysize (1120, 656)
+        padding (28, 20)
         background Solid("#0b1f36f5")
 
         vbox:
-            spacing 14
+            spacing 12
             xfill True
             yfill True
 
-            # 顶部标题与进度
+            # 顶部标题行 + 关闭按钮
             hbox:
                 xfill True
 
                 vbox:
-                    spacing 4
+                    spacing 3
                     text _("防诈口诀与骗术档案"):
-                        size 30
+                        size 28
                         bold True
                         color "#ffffff"
                         outlines [(2, "#000000", 0, 0)]
                     $ _end_got, _end_total = total_ending_counts()
-                    text _("口诀已收录 [unlocked_tip_count()] / [len(CHAPTER_NAMES)] · 结局已探索 [_end_got] / [_end_total]"):
-                        size 16
+                    $ _bg, _bt = badge_counts()
+                    text _("口诀 [unlocked_tip_count()]/[len(CHAPTER_NAMES)] · 结局 [_end_got]/[_end_total] · 勋章 [_bg]/[_bt]"):
+                        size 15
                         color "#ffd54a"
 
-                hbox:
+                textbutton _("关闭"):
                     xalign 1.0
                     yalign 0.5
-                    spacing 12
+                    style "result_button"
+                    xsize 110
+                    ysize 40
+                    action Hide("tips_handbook")
 
-                    textbutton _("防诈口诀手册"):
-                        style ("archive_tab_active" if _tab == "tips" else "archive_tab_btn")
-                        action SetScreenVariable("_tab", "tips")
+            # 独立全宽四标签切换栏
+            hbox:
+                xfill True
+                spacing 12
 
-                    textbutton _("结局图谱 & 骗术档案"):
-                        style ("archive_tab_active" if _tab == "archive" else "archive_tab_btn")
-                        action SetScreenVariable("_tab", "archive")
+                textbutton _("防诈口诀"):
+                    style ("archive_tab_active" if _tab == "tips" else "archive_tab_btn")
+                    xsize 257
+                    action SetScreenVariable("_tab", "tips")
 
-                    textbutton _("关闭"):
-                        style "result_button"
-                        xsize 108
-                        ysize 42
-                        action Hide("tips_handbook")
+                textbutton _("结局与骗术"):
+                    style ("archive_tab_active" if _tab == "archive" else "archive_tab_btn")
+                    xsize 257
+                    action SetScreenVariable("_tab", "archive")
 
-            # 内容区
+                textbutton _("段位与勋章"):
+                    style ("archive_tab_active" if _tab == "badges" else "archive_tab_btn")
+                    xsize 257
+                    action SetScreenVariable("_tab", "badges")
+
+                textbutton _("能力与证书"):
+                    style ("archive_tab_active" if _tab == "radar" else "archive_tab_btn")
+                    xsize 257
+                    action SetScreenVariable("_tab", "radar")
+
+            # 内容区（统一高度 456px）
             if _tab == "tips":
                 viewport:
                     scrollbars "vertical"
@@ -338,7 +354,7 @@ screen tips_handbook(initial_tab="tips"):
                     draggable True
                     pagekeys True
                     xsize 1064
-                    ysize 506
+                    ysize 456
                     vscrollbar_unscrollable "hide"
                     vscrollbar_xsize 6
                     vscrollbar_base_bar Solid("#162c46")
@@ -401,12 +417,18 @@ screen tips_handbook(initial_tab="tips"):
                                             size 18
                                             color "#5c6b7c"
 
+            elif _tab == "badges":
+                use badges_panel
+
+            elif _tab == "radar":
+                use radar_panel
+
             else:
                 # 双栏：左侧 15 关导航 + 右侧「骗子三板斧」与结局分支图谱
                 hbox:
                     spacing 18
                     xfill True
-                    ysize 506
+                    ysize 456
 
                     # 左栏：关卡列表
                     viewport:
@@ -414,7 +436,7 @@ screen tips_handbook(initial_tab="tips"):
                         mousewheel True
                         draggable True
                         xsize 286
-                        ysize 506
+                        ysize 456
                         vscrollbar_unscrollable "hide"
                         vscrollbar_xsize 6
                         vscrollbar_base_bar Solid("#162c46")
@@ -455,7 +477,7 @@ screen tips_handbook(initial_tab="tips"):
                         mousewheel True
                         draggable True
                         xsize 760
-                        ysize 506
+                        ysize 456
                         vscrollbar_unscrollable "hide"
                         vscrollbar_xsize 6
                         vscrollbar_base_bar Solid("#162c46")

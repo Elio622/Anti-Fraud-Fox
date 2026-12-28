@@ -351,8 +351,8 @@ translate english strings:
     new "Select Level"
 
     # game/screens.rpy:1519
-    old "已解锁至第 [persistent.unlocked] 关 · 总星数 [total_stars()] / [len(CHAPTER_NAMES) * 3] ★ · 结局 [_end_got]/[_end_total]"
-    new "Unlocked up to Level [persistent.unlocked] · Stars [total_stars()] / [len(CHAPTER_NAMES) * 3] ★ · Endings [_end_got]/[_end_total]"
+    old "[_rank_name] · 已解锁第 [persistent.unlocked] 关 · 总星数 [total_stars()]/[len(CHAPTER_NAMES) * 3] ★ · 结局 [_end_got]/[_end_total]"
+    new "[_rank_name] · Unlocked Lv.[persistent.unlocked] · Stars [total_stars()]/[len(CHAPTER_NAMES) * 3] ★ · Endings [_end_got]/[_end_total]"
 
     # game/screens.rpy:1545
     old "第 [i] 关"

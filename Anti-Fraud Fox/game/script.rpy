@@ -394,6 +394,9 @@ init python:
         persistent.unlocked = 1
         persistent.stars = {}
         persistent.endings = {}
+        persistent.badges = []
+        persistent.streak_3star = 0
+        persistent.player_name = ""
         TeacherDemo.enabled = False
         renpy.save_persistent()
         renpy.notify(_("进度已重置"))
@@ -410,6 +413,11 @@ init python:
         if stars > d.get(key, 0):
             d[key] = stars
         persistent.stars = d
+        if stars >= 3:
+            persistent.streak_3star = (persistent.streak_3star or 0) + 1
+        else:
+            persistent.streak_3star = 0
+        check_badges(notify=True)
 
     def total_stars():
         return sum(min(int(v), 3) for v in persistent.stars.values())
