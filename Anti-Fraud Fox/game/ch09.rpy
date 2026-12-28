@@ -13,6 +13,7 @@ label ch9:
     # === 前置剧情 ===
     scene bg_living with scene_fade
     n "周四傍晚，爸爸妈妈还没下班，阿狐独自在家写作业。妈妈手机突然响起，来电显示一串陌生号码。"
+    call screen phone_call("陌生号码", "警号 072156 · 未知归属地", call_type="warning", time_str="18:15")
     n "阿狐帮妈妈接起电话。"
     l9_cop serious "你好，我是市公安局刑侦大队李警官，警号072156。你的手机卡涉嫌一起特大洗钱案，现在需要你配合调查！"
     think confused "洗钱？我只是个小学生呀……可对方连警号都报了，听起来好正经……"
@@ -55,6 +56,23 @@ label ch9_B:
     mc confused "我是个小学生，怎么可能洗钱？到底是什么案子？"
     l9_cop serious "你的身份信息被犯罪团伙冒用，开通的电话卡发送了大量诈骗短信！现在有两条路：一是配合资金清查自证清白，二是明天由当地民警上门逮捕你！"
     n "紧接着，「李警官」发来一张带照片的「刑事拘捕令」，阿狐的名字和照片赫然在列，还盖着鲜红的大印。"
+    call screen phone_chat(
+        "李警官（陌生联系人）",
+        [
+            phone_sys("18:18"),
+            phone_card(
+                "刑事拘捕令（编号：072156）",
+                "涉案人：阿狐\n涉嫌协助特大洗钱案，请立即配合资金清查，否则明日上门拘捕！",
+                sender="李警官",
+                avatar="images/fraud_normal.webp",
+                accent="#d32f2f",
+                tag="市公安局 · 紧急通知"
+            ),
+            phone_left("此案属于国家机密！严禁告诉父母及任何人，否则按泄密罪论处！", sender="李警官", avatar="images/fraud_normal.webp"),
+        ],
+        subtitle="非通讯录好友",
+        time_str="18:18"
+    )
     l9_cop serious "此案属于机密！不准告诉任何人，包括你父母，否则以泄密罪论处！现在开始视频做笔录，全程不许挂断！"
 
     $ set_timed_choice(8, "ch9_B3")

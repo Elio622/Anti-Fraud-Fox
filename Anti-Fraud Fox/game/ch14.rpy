@@ -12,6 +12,7 @@ label ch14:
     scene bg_bedroom with scene_fade
     n "周三晚上，爸爸出差在外地，妈妈加班还没回来，阿狐独自在家写作业。"
     n "八点整，平板突然响起来电铃声——屏幕上跳出「爸爸」的名字和头像，是视频通话。"
+    call screen phone_call("爸爸", "视频通话邀请 · 陌生设备", call_type="video", avatar="images/dad_normal.webp", time_str="20:00")
     n "接通后，画面里出现爸爸的脸，背景看起来像酒店房间。"
     dad serious "阿狐，是爸爸。别开外放，我有急事跟你说。"
 
@@ -54,6 +55,24 @@ label ch14_B:
     mc confused "你在哪个城市？蹭到人了怎么不报警走保险？对方怎么开口就是2万？"
     dad serious "别问那么多！对方是本地混混，报警只会更麻烦，私了最省事！爸爸赶时间，两万块晚一分都不行！"
     n "对方的回答含糊其辞，只会催着转钱。"
+    call screen phone_chat(
+        "爸爸",
+        [
+            phone_sys("20:03"),
+            phone_right("爸，你在哪个城市？怎么不报警走保险呀？"),
+            phone_left("别问那么多！对方是本地混混，私了最省事！", sender="爸爸", avatar="images/dad_normal.webp"),
+            phone_card(
+                "紧急收款账户（私人）",
+                "户名：陈某（对方代理人）\n金额：20,000 元\n备注：千万别告诉你妈，立刻转！",
+                sender="爸爸",
+                avatar="images/dad_normal.webp",
+                accent="#e67e22",
+                tag="催促转账"
+            ),
+        ],
+        subtitle="刚通过新设备登录",
+        time_str="20:03"
+    )
     dad serious "你要是心疼爸爸，就别磨蹭！用妈妈的手机转，账号我现在发给你！"
 
     $ set_timed_choice(8, "ch14_B3")

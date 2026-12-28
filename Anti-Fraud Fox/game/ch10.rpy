@@ -17,6 +17,17 @@ label ch10:
     xiaoyu laugh "阿狐，我们互换一张照片吧，看看对方长什么样呀！我先发我的，你也要发哦！"
     n "对方发来一张小女孩的照片，看起来活泼可爱。"
     think normal "聊了这么久，交换张照片也正常吧……"
+    call screen phone_chat(
+        "小雨",
+        [
+            phone_sys("周六 15:10"),
+            phone_left("阿狐，我们互换一张照片吧！我先发我的，你也要发哦！", sender="小雨", avatar="images/fraud_laugh.webp"),
+            phone_sys("对方发送了一张图片"),
+            phone_left("这张太模糊啦！你发一张穿着睡衣、光着膀子的照片，我们才是真正的好朋友嘛，怕什么呀！", sender="小雨", avatar="images/fraud_laugh.webp"),
+        ],
+        subtitle="游戏好友 · 认识 3 天",
+        time_str="15:12"
+    )
 
     # === 第一轮抉择 ===
     xiaoyu laugh "照片太模糊啦！你发一张穿着睡衣、光着膀子的照片，我们才是真正的好朋友嘛，我都发过了，你怕什么呀！"
@@ -133,6 +144,22 @@ label ch10_C:
     think laugh "她都先发我了，我应该讲义气……"
     xiaoyu laugh "乖~ 再拍一张更隐私的，我就把皮肤账号给你！"
     n "阿狐犹豫着又拍了一张。就在发送成功的下一秒，对方的头像和昵称突然全变了。"
+    call screen phone_chat(
+        "未知用户",
+        [
+            phone_sys("对方已更换头像与昵称"),
+            phone_card(
+                "勒索威胁（限今晚前转账）",
+                "你刚才的照片都在我手里！立刻转 5000 元，不然马上发到你们学校贴吧和班级群，让你没法做人！",
+                sender="未知用户",
+                avatar="images/fraud_serious.webp",
+                accent="#d32f2f",
+                tag="威胁消息"
+            ),
+        ],
+        subtitle="原昵称：小雨",
+        time_str="15:25"
+    )
     xiaoyu serious "小子，看清楚了吧？你刚才的照片都在我手里。给我转5000元，不然我把照片发到你们学校贴吧和班级群，让你没法做人！"
 
     menu:
@@ -191,6 +218,17 @@ label ch10_C3:
     n "阿狐太害怕了，不敢告诉任何人，把零花钱1000元全部转了过去。"
     with shock_flash
     with vpunch
+    call screen phone_chat(
+        "未知用户",
+        [
+            phone_sys("三天后 21:08"),
+            phone_right("1000元零花钱我全部转过去了，求你把照片删掉吧……"),
+            phone_left("1000就想打发我？再转2000，不然明天全班同学都看到！", sender="未知用户", avatar="images/fraud_serious.webp"),
+            phone_sys("对方持续发来威胁消息"),
+        ],
+        subtitle="陌生好友",
+        time_str="21:10"
+    )
     n "对方收了钱，不但没删照片，反而变本加厉，隔三差五发消息威胁：「再转2000，不然全班都看到。」"
     n "阿狐吃不下饭、睡不着觉，成绩一落千丈，天天提心吊胆。一个月后，班主任发现他情绪异常，耐心询问下，他才哭着说出实情。"
     n "老师和家长立刻报警，骗子落网了——但已转走的1000元，只追回了一小部分。"

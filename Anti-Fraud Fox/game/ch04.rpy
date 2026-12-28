@@ -19,6 +19,23 @@ label ch4:
     # === 第一轮抉择 ===
     scene bg_bedroom with scene_dissolve
     n "阿狐扫码加上了一个昵称叫「中奖客服」的人。"
+    call screen phone_chat(
+        "中奖客服",
+        [
+            phone_sys("你已添加「中奖客服」，现在可以开始聊天了"),
+            phone_card(
+                "电商周年庆 · 二等奖领取通知",
+                "奖品：平板电脑一台（价值2999元）\n请缴纳 200 元「好运运费」，今日不领自动作废！",
+                sender="中奖客服",
+                avatar="images/fraud_normal.webp",
+                accent="#f59e0b",
+                tag="中奖通知"
+            ),
+            phone_left("名额有限，今天不领奖品就回收作废了哦！", sender="中奖客服", avatar="images/fraud_normal.webp"),
+        ],
+        subtitle="通过二维码添加",
+        time_str="10:12"
+    )
     fraud laugh "恭喜恭喜！您中了我们周年庆的二等奖，平板电脑一台！只要缴纳200元「好运运费」，奖品立刻包邮到家！"
     fraud serious "名额有限，今天不领，奖品就回收作废了哦！"
 
@@ -57,6 +74,24 @@ label ch4_B:
     mc confused "不是说我中奖了吗？为什么领奖还要我先交钱呀？"
     fraud laugh "这是快递保价费和人工派送费呀，官方补贴了大部分，您只需承担200元！您看，昨天有位阿姨刚领走平板，这是签收图！"
     n "对方发来一张「用户签收」照片，看起来有模有样。"
+    call screen phone_chat(
+        "中奖客服",
+        [
+            phone_sys("10:15"),
+            phone_right("不是说我中奖了吗？为什么领奖还要先交钱呀？"),
+            phone_card(
+                "用户签收凭证（昨日已发）",
+                "收件人：王阿姨（已签收平板电脑 1 台）\n运费保价仅需承担 200 元，官方已补贴大部分！",
+                sender="中奖客服",
+                avatar="images/fraud_normal.webp",
+                accent="#2a9df4",
+                tag="签收截图"
+            ),
+            phone_left("发来姓名、电话、住址，扫码付 200 元运费，今晚就发货！", sender="中奖客服", avatar="images/fraud_normal.webp"),
+        ],
+        subtitle="通过二维码添加",
+        time_str="10:16"
+    )
     fraud serious "您只需提供姓名、电话、收货地址，再扫码付200元运费，平板今晚就发货！"
 
     menu:
@@ -192,6 +227,17 @@ label ch4_C3:
     mc confused "怎么一直要交钱？说好的平板呢？"
     with shock_flash
     with vpunch
+    call screen phone_chat(
+        "中奖客服",
+        [
+            phone_sys("次日 09:20"),
+            phone_left("系统提示：还需再付 500 元「关税押金」，付完连奖品带押金一起退！", sender="中奖客服", avatar="images/fraud_normal.webp"),
+            phone_blocked("怎么一直要交钱？说好的平板呢？", "消息已发出，但被对方拒收了。"),
+            phone_sys("该账号已注销"),
+        ],
+        subtitle="账号状态异常",
+        time_str="09:22"
+    )
     n "阿狐再发消息，页面弹出红色感叹号——已被拉黑，「客服」账号也已注销。"
     think sad "说好的平板电脑呢……我把妈妈给的零花钱全搭进去了……"
     n "阿狐哭着向妈妈承认了错误，妈妈抱了抱他。"

@@ -48,6 +48,24 @@ label ch15:
     rabbit laugh "就知道你会这么说，那我先去逛逛啦！"
     n "小兔下线了。阿狐还不知道，一场为他「量身定做」的连环骗局已经悄悄开场——对方手里，甚至捏着一份他的「档案」。"
     n "上午十点整，两条消息同时弹出。终极试炼，开始了。"
+    call screen phone_chat(
+        "新消息提醒（2条）",
+        [
+            phone_sys("上午 10:00"),
+            phone_card(
+                "游戏周年庆限定礼包 + 888点券",
+                "未成年玩家专属 0 元领取，点击外部链接立即登记，过期清零！",
+                sender="周年庆福利官",
+                avatar="images/fraud_normal.webp",
+                accent="#f59e0b",
+                tag="周年庆福利活动"
+            ),
+            phone_sys("「王老师」请求添加你为好友（陌生账号）"),
+            phone_left("阿狐同学，这次期末考进班级第9名进步很大！学校临时收200元复习资料费，下午5点前转到我这个私人账户，别在群里声张。", sender="王老师", avatar="images/teacher_normal.webp"),
+        ],
+        subtitle="同时收到两条可疑消息",
+        time_str="10:00"
+    )
 
     # === 第一幕：开局双线 ===
     scene l15_02_double with scene_dissolve
@@ -89,6 +107,18 @@ label ch15_R1a:
 label ch15_R1b:
     scene bg_bedroom with scene_dissolve
     n "阿狐没有转账，也没有拉黑，而是把聊天截图发进了班级群：大家有收到「王老师」的资料费通知吗？"
+    call screen phone_chat(
+        "班级交流群 (42)",
+        [
+            phone_sys("上午 10:05"),
+            phone_right("大家有收到「王老师」私信收200元资料费的通知吗？"),
+            phone_left("收到了收到，我刚交完！", sender="班长"),
+            phone_left("我家孩子也交了，王老师办事真高效！", sender="小兔妈妈"),
+            phone_sys("群内 30 秒内连续出现多条附和消息"),
+        ],
+        subtitle="群聊消息",
+        time_str="10:06"
+    )
     n "不到一分钟，群里呼应四起。"
     n "头像是班长的人说：收到了收到，我刚交完。"
     n "头像是小兔妈妈的人说：我家孩子也交了，老师办事真高效。"
@@ -193,6 +223,7 @@ label ch15_R2c2:
 # === 第三幕：假警察 + 假APP ===
 label ch15_R3:
     scene bg_bedroom with scene_dissolve
+    call screen phone_call("市反诈中心 · 李警官", "陌生来电 · 警号 025861", call_type="warning", avatar="images/fraud_normal.webp", time_str="13:30")
     l15_cop serious "我是市反诈中心李警官，警号025861！你名下的游戏账号涉嫌一起洗钱案，涉案金额86000元，现在需要你配合资金清查！"
     n "不等阿狐开口，对方精准报出他的姓名、学校、班级，甚至还有他期末考试的第9名。"
     l15_cop serious "考虑到你是未成年人，可以从轻处理：下载我们反诈中心的「安全防护」APP，开启防护模式，配合完成资金清查，就能自证清白。"
@@ -269,6 +300,7 @@ label ch15_R4:
     n "钓鱼页面率先弹出：检测到账户异常，请输入短信验证码，保护你的点券资产。"
     n "「李警官」的电话里传来一声声倒计时：清查窗口马上关闭，5、4、3……"
     n "就在这时，「妈妈」的QQ语音打了进来——声音、语气，连咳嗽的节奏都和妈妈一模一样。"
+    call screen phone_call("妈妈", "QQ 语音通话 · 陌生群聊发起", call_type="qq", avatar="images/mom_normal.webp", time_str="16:00")
     mom serious "儿子，别怕，是妈妈。警察叔叔已经跟妈妈说清楚了，是虚惊一场。你把手机收到的验证码报给叔叔，让他赶紧结案，别耽误咱们家。"
     think worried "妈妈今天和爸爸一起在外面办事……可这个声音，确实分毫不差。"
     l15_cop serious "听见没有？你妈妈都配合了，你还犹豫什么？"
@@ -290,6 +322,7 @@ label ch15_R4a:
     n "盯着三路同时发难的屏幕，阿狐深吸一口气，做了这一年学到的最重要的动作——全部停下来。"
     think serious "真警察不会电话办案；真妈妈不会在QQ上让我报验证码；领礼包更不需要验证码。三条线同时催我交东西——这不是巧合，是排练好的连环局！"
     n "他没有回复任何一条来路不明的消息，而是拨通了妈妈的真实手机号，接通后先对了一遍家庭暗号。"
+    call screen phone_call("妈妈", "通讯录已存手机号 · 正在核实暗号", call_type="safe", avatar="images/mom_normal.webp", outgoing=True, time_str="16:02")
     mc serious "妈，咱家的暗号是什么？"
     n "电话那头的妈妈一愣，随即笑出了声，报出了只有全家知道的那句话——这才是真妈妈。"
     mom serious "「胡萝卜炖狐狸」！儿子，妈妈在外面办事，手机一刻没离身，什么警察都没联系过我！那些全是假的，一个字都不能给！"
