@@ -47,16 +47,20 @@ init python:
 
 define gui.about = _("""《反诈狐》
 
-一款面向中小学生的反诈宣传剧情游戏。
-你将扮演小狐狸主角，在贴近日常的上网、游戏、消费场景中
-面对各类诈骗套路，通过三选一抉择走向「反诈成功」或「被骗翻车」的不同结局。
+一款面向中小学生的反诈宣传互动剧情游戏。
+你将扮演小狐狸主角，在贴近日常的上网、游戏、消费与社交场景中
+面对各类诈骗套路，通过抉择走向「反诈成功」或「被骗翻车」的不同结局。
 
-玩法：逐关闯关，每关三轮三选一，识别诈骗、守住账号与财产。
+玩法：15 关反诈主线闯关 + 96110 小小接线员番外关 + 60 秒真假消息快问快答。
 核心原则：陌生链接不点、陌生转账不做、隐私信息不给、遇事必找家长老师警察。
 
-【素材来源】
+【素材与开源署名】
 图片：AI 生成
 字体：思源黑体（Source Han Sans CN，SIL Open Font License 开源）
+音乐："Carefree", "Airport Lounge", "Sneaky", "Wholesome"
+by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+https://creativecommons.org/licenses/by/4.0/
 
 【版本】v1.0""")
 
@@ -218,11 +222,13 @@ init python:
     build.classify('**/.**', None)
     build.classify('**/#**', None)
     build.classify('**/thumbs.db', None)
+    build.classify('**.md', None)
 
     ## To archive files, classify them as 'archive'.
 
-    # build.classify('game/**.png', 'archive')
-    # build.classify('game/**.jpg', 'archive')
+    build.classify('game/images/**', 'archive')
+    build.classify('game/audio/**', 'archive')
+    build.classify('game/font/**', 'archive')
 
     ## Files matching documentation patterns are duplicated in a mac app build,
     ## so they appear in both the app and the zip file.
@@ -240,7 +246,7 @@ init python:
 ## The username and project name associated with an itch.io project, separated
 ## by a slash.
 
-define build.itch_project = "renpytom/the-question"
+# define build.itch_project = "username/project"
 
 
 ## 控制台（按 Shift+O 打开的 Python 控制台，按键绑见 renpy/common/00keymap.rpy）
